@@ -4,15 +4,15 @@ Three fields the form asks for, plus everything needed to reproduce them.
 
 | Field | Value |
 | --- | --- |
-| GitHub repository URL | `https://github.com/<your-github-user>/foodmind` — folder is already a git repo with a full commit history; run `./scripts/push_to_github.sh <your-github-user>` to create and push it (this machine has no GitHub credentials) |
-| Pitch deck URL | `<site-link>/deck.html` — 12-slide HTML deck in `submission/deck.html`; a PDF export is not required because the deck is a self-contained page |
-| Demo video URL | `<site-link>/media/demo_en.mp4` — 2 min 13 s, 1280×904, H.264 + AAC, English narration; local copy at `docs/media/demo_en.mp4` |
+| GitHub repository URL | `https://github.com/<your-github-user>/foodmind` — the folder is already a git repo with one commit per module and a clean tree; run `./scripts/push_to_github.sh <your-github-user>` (this machine has no GitHub credentials, so the push is the only step left) |
+| Pitch deck URL | https://foodmind-demo.app.workbuddy.host/deck.html?sharecode=OZLFUSIVSE |
+| Demo video URL | https://foodmind-demo.app.workbuddy.host/media/demo_en.mp4?sharecode=OZLFUSIVSE |
 
-`<site-link>` is the public link returned by the publish step for the `submission/` folder
-(a fresh deploy of that folder; see *Publishing* below). If the sandbox is unavailable and the
-publish cannot complete, the same three files work offline: open `submission/index.html`
-in a browser — deck, video, screenshots and the animated replay are all relative paths,
-so they load from disk with no server.
+Landing page for both links: https://foodmind-demo.app.workbuddy.host/?sharecode=OZLFUSIVSE
+(file `index.html`; the deck and the player are one click away, all assets are relative paths)
+
+The same three artefacts work offline: open `submission/index.html` in a browser — deck,
+video, screenshots and the animated replay all load from disk with no server.
 
 ---
 
@@ -103,7 +103,8 @@ from a browser or exported to PDF with the browser's print dialog.
 python3 -m http.server 8000 --bind 0.0.0.0   # from submission/
 ```
 
-The published link serves `index.html`; `deck.html`, `media/demo_en.mp4`,
+Live now at https://foodmind-demo.app.workbuddy.host/?sharecode=OZLFUSIVSE — the link serves
+`index.html`; `deck.html`, `media/demo_en.mp4`,
 `media/active_session.gif` and `media/shots/*.png` resolve as relative paths.
 
 ## Verification before submitting
