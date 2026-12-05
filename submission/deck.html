@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>FoodMind — pitch deck (EN / 中文)</title>
+<title>FoodMind — deck (EN / 中文)</title>
 <style>
 :root{
   --ink:#0E2A1E; --ink-2:#33513F; --ink-3:#6B8177;
@@ -28,53 +28,59 @@ body{background:#0B1F16;color:var(--ink);font-family:var(--sans);overflow:hidden
   text-transform:uppercase;color:var(--ink-3)}
 .top .dot{width:9px;height:9px;border-radius:3px;background:var(--green)}
 .top b{color:var(--ink);letter-spacing:0;text-transform:none;font-size:clamp(11px,1.05vw,13px)}
+.top span{text-transform:none;letter-spacing:.04em}
 .kicker{font-size:clamp(10px,1.1vw,12.5px);letter-spacing:.1em;text-transform:uppercase;color:var(--green);font-weight:700}
 h1{font-size:clamp(26px,4vw,50px);line-height:1.1;letter-spacing:-.03em;margin:0}
-h2{font-size:clamp(21px,2.9vw,36px);line-height:1.16;letter-spacing:-.022em;margin:0}
+h2{font-size:clamp(20px,2.7vw,34px);line-height:1.16;letter-spacing:-.022em;margin:0;text-wrap:balance}
 .zh{font-size:clamp(12px,1.45vw,17.5px);line-height:1.62;color:var(--ink-3);margin-top:8px;letter-spacing:.01em}
 p{margin:0;color:var(--ink-2);font-size:clamp(12px,1.35vw,16.5px);line-height:1.62}
 .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+/* secondary Chinese inside an English line */
+.zh-in{display:block;margin-top:5px;font-size:clamp(9.5px,1.03vw,12.4px);font-weight:400;
+  color:var(--ink-3);line-height:1.55;letter-spacing:.01em}
 .foot{position:absolute;left:clamp(28px,3.8vw,62px);right:clamp(28px,3.8vw,62px);bottom:clamp(14px,1.6vw,24px);
   display:flex;justify-content:space-between;font-size:clamp(9px,.9vw,11.5px);color:#8CA396;
   border-top:1px solid var(--line);padding-top:9px}
 
-.body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,1.9vw,26px);min-height:0;position:relative;z-index:1}
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(12px,1.6vw,22px);min-height:0;position:relative;z-index:1}
 .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1vw,14px)}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.3vw,18px)}
-.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:clamp(13px,1.55vw,22px)}
-.card h3{font-size:clamp(13px,1.45vw,17.5px);margin:0 0 7px;font-weight:700}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:clamp(12px,1.45vw,20px)}
+.card h3{font-size:clamp(13px,1.4vw,17px);margin:0 0 6px;font-weight:700}
 .card h3 span{color:var(--ink-3);font-weight:600}
-.card p{font-size:clamp(11px,1.2vw,14.5px);line-height:1.62}
-.num{font-family:var(--mono);font-size:clamp(26px,3.5vw,45px);font-weight:600;letter-spacing:-.02em;line-height:1}
+.card p{font-size:clamp(11px,1.16vw,14px);line-height:1.58;text-wrap:pretty}
+.num{font-family:var(--mono);font-size:clamp(25px,3.3vw,42px);font-weight:600;letter-spacing:-.02em;line-height:1}
 .num small{font-size:clamp(10px,1.05vw,13px);font-weight:400;color:var(--ink-3);margin-left:5px}
-.lbl{font-size:clamp(11px,1.15vw,14px);color:var(--ink-2);font-weight:600;margin-top:7px}
-.lbl .zh{display:block;margin-top:2px;font-weight:400;font-size:clamp(9px,1vw,12px);color:var(--ink-3)}
-.hint{font-size:clamp(10px,1.1vw,13px);color:var(--ink-3);margin-top:3px;line-height:1.6}
+.lbl{font-size:clamp(11px,1.12vw,13.6px);color:var(--ink-2);font-weight:600;margin-top:7px}
+.lbl .zh,.lbl .zh-in{display:block;margin-top:3px;font-weight:400;font-size:clamp(9px,.98vw,11.8px);color:var(--ink-3);line-height:1.5}
+.hint{font-size:clamp(10px,1.06vw,12.6px);color:var(--ink-3);margin-top:3px;line-height:1.58}
+.hint .zh-in{margin-top:3px}
 
-.dark{background:#0E2A1E;border-radius:14px;padding:clamp(12px,1.6vw,22px);color:#DDEAE2}
-.dark pre{margin:0;font-family:var(--mono);font-size:clamp(10px,1.12vw,14px);line-height:2;
+.dark{background:#0E2A1E;border-radius:14px;padding:clamp(12px,1.5vw,20px);color:#DDEAE2}
+.dark pre{margin:0;font-family:var(--mono);font-size:clamp(10px,1.08vw,13.5px);line-height:1.95;
   color:#B9E3CC;white-space:pre}
 .dark .cm{color:#7A9587}
 
-table{width:100%;border-collapse:collapse;font-size:clamp(10.5px,1.16vw,14.5px)}
-th{text-align:left;font-size:clamp(9px,.98vw,12.5px);letter-spacing:.04em;color:var(--ink-3);
-  font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line);background:#F3F7F4;white-space:nowrap}
-th .zh{display:block;margin-top:1px;font-size:clamp(8px,.82vw,10px);letter-spacing:0;font-weight:400}
-td{padding:9px 10px;border-bottom:1px solid var(--line);color:var(--ink);white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:clamp(10px,1.1vw,13.6px)}
+th{text-align:left;font-size:clamp(9px,.95vw,12px);letter-spacing:.04em;color:var(--ink-3);
+  font-weight:600;padding:7px 9px;border-bottom:1px solid var(--line);background:#F3F7F4;white-space:nowrap}
+th .zh{display:block;margin-top:1px;font-size:clamp(8px,.8vw,9.8px);letter-spacing:0;font-weight:400}
+td{padding:7px 9px;border-bottom:1px solid var(--line);color:var(--ink);white-space:nowrap;vertical-align:top}
+td .zh-in{margin-top:1px;font-size:clamp(8px,.84vw,10.2px);line-height:1.35}
 td.mono{font-family:var(--mono)}
 td.hi{font-weight:700;color:var(--green-d)}
+tr:last-child td{border-bottom:none}
 .tbl{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 
-.split{display:grid;grid-template-columns:1.18fr .82fr;gap:clamp(12px,1.5vw,20px);align-items:center}
+.split{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(12px,1.5vw,20px);align-items:center}
 .shot{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;padding:5px}
 .shot img{width:100%;display:block;border-radius:6px}
 .phone{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#0E2A1E;padding:5px;
   justify-self:center}
-.phone img{width:100%;height:auto;display:block;border-radius:12px;
-  max-height:min(52vh,430px);object-fit:cover;object-position:top center}
-.quote{border-left:3px solid var(--green);padding-left:12px;color:var(--ink);font-size:clamp(11px,1.15vw,14px)}
+.phone img{height:min(50vh,420px);width:auto;max-width:100%;display:block;border-radius:12px}
+.quote{border-left:3px solid var(--green);padding-left:12px;color:var(--ink);font-size:clamp(11px,1.12vw,13.6px);line-height:1.55}
 .pillrow{display:flex;flex-wrap:wrap;gap:8px}
-.pill{font-size:clamp(9px,.98vw,11.5px);border:1px solid var(--line);background:#fff;border-radius:999px;
+.pill{font-size:clamp(9px,.95vw,11.2px);border:1px solid var(--line);background:#fff;border-radius:999px;
   padding:3px 10px;color:var(--ink-2)}
 .pill b{color:var(--ink)}
 a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,74,.35)}
@@ -105,7 +111,7 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
 <section class="slide on">
   <div class="canvas">
     <div class="stepmark">01</div>
-    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· 个人饮食 agent · 2026</span></div>
+    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· personal food agent · 个人饮食 agent</span></div>
     <div class="body">
       <div>
         <div class="kicker">Step 01 / 06 · 需求解析 Intent</div>
@@ -115,27 +121,32 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
       <div class="row3">
         <div class="card">
           <h3>Pick <span>选餐</span></h3>
-          <p>用 68 单历史和附近 36 道菜排序，先给出今天该吃哪道。</p>
+          <p>68 past orders and 36 nearby dishes, ranked down to one pick.
+            <span class="zh-in">用 68 单历史和附近 36 道菜排序，先给出今天该吃哪道。</span></p>
         </div>
         <div class="card">
           <h3>Compare <span>比价</span></h3>
-          <p>选定之后，同一道菜在三个平台的实付价并排摆出来。</p>
+          <p>After you choose, the same dish priced on three platforms.
+            <span class="zh-in">选定之后，同一道菜在三个平台的实付价并排摆出来。</span></p>
         </div>
         <div class="card">
           <h3>Track <span>健康</span></h3>
-          <p>每餐写进营养表，蛋白和纤维差多少，当天就能看到。</p>
+          <p>Every meal lands in a nutrition table, gaps shown the same day.
+            <span class="zh-in">每餐写进营养表，蛋白和纤维差多少，当天就能看到。</span></p>
         </div>
       </div>
       <div class="card">
-        <div class="kicker">输入一句话 One sentence in</div>
-        <div class="quote" style="margin-top:8px">午饭没想好，预算三十到四十，最近辣的吃太多</div>
-        <div class="mono" style="margin-top:10px;font-size:clamp(10px,1.1vw,13.5px);color:var(--green-d)">
-          scene=lunch · budget=¥30–40 · taste=少辣 · goal=清淡
+        <div class="kicker">One sentence in · 输入一句话</div>
+        <div class="quote" style="margin-top:7px">午饭没想好，预算三十到四十，最近辣的吃太多
+          <span class="zh-in" style="font-style:italic">“Lunch undecided, thirty to forty, too much spice lately.”</span></div>
+        <div class="mono" style="margin-top:8px;font-size:clamp(10px,1.06vw,13px);color:var(--green-d)">
+          scene=lunch · budget=¥30–40 · taste=less-spicy · goal=light
         </div>
-        <div class="hint">预算解析成区间，不说成一个数。五种说法五条路：30–40、30 左右、不超过 25、至少 40、没说。</div>
+        <div class="hint" style="margin-top:6px">Budget stays a band, not a number: 30–40, around 30, under 25, at least 40, unstated.
+          <span class="zh-in">预算解析成区间：五种说法五条路，不进区间直接剔除。</span></div>
       </div>
     </div>
-    <div class="foot"><span>Purpose + Step 1 · <a href="index.html">case page</a></span><span>01 / 06</span></div>
+    <div class="foot"><span>Purpose + Step 1 · 目的与第一步 · <a href="index.html">case page 案例页</a></span><span>01 / 06</span></div>
   </div>
 </section>
 
@@ -143,7 +154,7 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
 <section class="slide">
   <div class="canvas">
     <div class="stepmark">02</div>
-    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· 饮食记忆</span></div>
+    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· dietary memory · 饮食记忆</span></div>
     <div class="body">
       <div>
         <div class="kicker">Step 02 / 06 · 饮食记忆 Memory</div>
@@ -153,22 +164,26 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
       <div class="row3">
         <div class="card">
           <div class="num">68<small>orders</small></div>
-          <div class="lbl">60 天 · 31 种菜 · 客单 ¥26.9<span class="zh">重复率 54.4%，均距 2.1 km</span></div>
+          <div class="lbl">60 days · 31 dishes · ¥26.9 per order
+            <span class="zh-in">重复率 54.4%，均距 2.1 km</span></div>
         </div>
         <div class="card">
           <div class="num">33.8<small>%</small></div>
-          <div class="lbl">川湘占比，近 7 天 37.5%<span class="zh">7 天里 3 顿辣，疲劳 F 记到 0.75</span></div>
+          <div class="lbl">Sichuan &amp; Hunan share, 37.5% in the last 7 days
+            <span class="zh-in">7 天里 3 顿辣，疲劳项 F 记到 0.75</span></div>
         </div>
         <div class="card">
           <div class="num">47<small>/100</small></div>
-          <div class="lbl">饮食结构分<span class="zh">蔬菜占 19.5%，纤维 3.3 g/天</span></div>
+          <div class="lbl">Diet structure score
+            <span class="zh-in">蔬菜占 19.5%，纤维 3.3 g/天</span></div>
         </div>
       </div>
       <div class="dark"><pre>U_c = 0.5·L + 0.3·S + 0.2·C − 0.15·F
-<span class="cm">L 长期偏好 · S 近 7 天 · C 与这次需求的冲突 · F 疲劳</span></pre></div>
-      <p class="hint">六个标签都带阈值，不靠感觉：重油 0.62/1.0、夜宵 7 单、早餐规律 22%、价格敏感 ¥26.9。</p>
+<span class="cm">L long-term · S last 7 days · C conflict with this request · F fatigue
+L 长期偏好 · S 近 7 天 · C 与这次需求的冲突 · F 疲劳</span></pre></div>
+      <p class="hint">Six labels, each printed with its threshold<span class="zh-in">重油 0.62/1.0、夜宵 7 单、早餐规律 22%、价格敏感 ¥26.9 —— 标签不靠感觉，都带阈值。</span></p>
     </div>
-    <div class="foot"><span>Step 2 · Memory</span><span>02 / 06</span></div>
+    <div class="foot"><span>Step 2 · Memory · 饮食记忆</span><span>02 / 06</span></div>
   </div>
 </section>
 
@@ -176,7 +191,7 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
 <section class="slide">
   <div class="canvas">
     <div class="stepmark">03</div>
-    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· 环境感知</span></div>
+    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· screen perception · 环境感知</span></div>
     <div class="body">
       <div>
         <div class="kicker">Step 03 / 06 · 环境感知 Perception</div>
@@ -187,22 +202,25 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
         <div class="row2">
           <div class="card">
             <h3>Ambient <span>伴随</span></h3>
-            <p>11 次读屏得 9 条唯一，字段完整度 36%。评分和距离常常缺。</p>
+            <p>11 reads → 9 unique dishes, fields complete only 36% of the time.
+              <span class="zh-in">11 次读屏得 9 条唯一，评分和距离常常缺。</span></p>
           </div>
           <div class="card">
             <h3>Active <span>主动</span></h3>
-            <p>8 步操作、6 屏、13 条，去重 6 条，每条 6 个字段齐全。</p>
+            <p>8 actions, 6 screens, 13 listings, all six fields filled.
+              <span class="zh-in">8 步操作、6 屏、13 条，去重 6 条字段齐全。</span></p>
           </div>
           <div class="card" style="grid-column:1 / -1">
-            <h3>So: sweep, then fill <span>先扫面，再补齐</span></h3>
-            <p>白天读屏把候选池铺开，决策那一刻补价格、评分、距离。两条路归到同一份 schema，STEP 4 不关心这道菜从哪来。</p>
+            <h3>Sweep, then fill <span>先扫面，再补齐</span></h3>
+            <p>Ambient widens the pool by day; active fills price, rating and distance at the moment you decide. Both land in one schema.
+              <span class="zh-in">白天读屏铺开候选，决策那一刻补价格、评分、距离；两条路归一，STEP 4 不问来源。</span></p>
           </div>
         </div>
-        <div class="phone"><img src="media/active_session.gif" alt="agent 操作外卖 App 的回放" /></div>
+        <div class="phone"><img src="media/active_session.gif" alt="回放：agent 操作外卖 App / agent operating a delivery app" /></div>
       </div>
-      <p class="hint">回放是预录的模拟机操作，界面带「仿真界面」水印。真机控制要 Appium 或无障碍服务。</p>
+      <p class="hint">Replay is a recorded simulated phone, watermarked as simulated<span class="zh-in">真机控制要 Appium 或无障碍服务。</span></p>
     </div>
-    <div class="foot"><span>Step 3 · Perception</span><span>03 / 06</span></div>
+    <div class="foot"><span>Step 3 · Perception · 环境感知</span><span>03 / 06</span></div>
   </div>
 </section>
 
@@ -210,7 +228,7 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
 <section class="slide">
   <div class="canvas">
     <div class="stepmark">04</div>
-    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· 个性化推荐</span></div>
+    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· ranking · 个性化推荐</span></div>
     <div class="body">
       <div>
         <div class="kicker">Step 04 / 06 · 个性化推荐 Ranking</div>
@@ -230,26 +248,49 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
             <th>Top pick<span class="zh">第一名</span></th>
           </tr></thead>
           <tbody>
-            <tr><td>口味优先</td><td class="mono">34%</td><td class="mono">26%</td><td class="mono">10%</td><td class="mono">4%</td><td class="mono">10%</td><td class="mono">16%</td><td>广式鸡肉蔬菜饭 <span class="mono">81.9</span></td></tr>
-            <tr><td>综合</td><td class="mono">22%</td><td class="mono">24%</td><td class="mono">14%</td><td class="mono">10%</td><td class="mono">12%</td><td class="mono">18%</td><td>滑蛋牛肉饭 <span class="mono">81.3</span></td></tr>
-            <tr><td class="hi">营养优先</td><td class="mono">10%</td><td class="mono">12%</td><td class="mono">10%</td><td class="mono">6%</td><td class="mono">10%</td><td class="mono">52%</td><td class="hi">藜麦虾仁碗 <span class="mono">89.0</span></td></tr>
-            <tr><td>省钱优先</td><td class="mono">12%</td><td class="mono">12%</td><td class="mono">10%</td><td class="mono">8%</td><td class="mono">48%</td><td class="mono">10%</td><td>滑蛋牛肉饭 <span class="mono">89.6</span></td></tr>
+            <tr>
+              <td>Taste<span class="zh-in">口味优先</span></td>
+              <td class="mono">34%</td><td class="mono">26%</td><td class="mono">10%</td>
+              <td class="mono">4%</td><td class="mono">10%</td><td class="mono">16%</td>
+              <td>Cantonese chicken &amp; vegetable rice <span class="mono">81.9</span><span class="zh-in">广式鸡肉蔬菜饭</span></td>
+            </tr>
+            <tr>
+              <td>Balanced<span class="zh-in">综合</span></td>
+              <td class="mono">22%</td><td class="mono">24%</td><td class="mono">14%</td>
+              <td class="mono">10%</td><td class="mono">12%</td><td class="mono">18%</td>
+              <td>Beef &amp; egg rice <span class="mono">81.3</span><span class="zh-in">滑蛋牛肉饭</span></td>
+            </tr>
+            <tr>
+              <td class="hi">Nutrition<span class="zh-in">营养优先</span></td>
+              <td class="mono">10%</td><td class="mono">12%</td><td class="mono">10%</td>
+              <td class="mono">6%</td><td class="mono">10%</td><td class="mono">52%</td>
+              <td class="hi">Quinoa shrimp bowl <span class="mono">89.0</span><span class="zh-in">藜麦虾仁碗</span></td>
+            </tr>
+            <tr>
+              <td>Cheapest<span class="zh-in">省钱优先</span></td>
+              <td class="mono">12%</td><td class="mono">12%</td><td class="mono">10%</td>
+              <td class="mono">8%</td><td class="mono">48%</td><td class="mono">10%</td>
+              <td>Beef &amp; egg rice <span class="mono">89.6</span><span class="zh-in">滑蛋牛肉饭</span></td>
+            </tr>
           </tbody>
         </table>
       </div>
       <div class="row2">
         <div class="card">
-          <div class="num">89.0<small>分</small></div>
-          <div class="lbl">营养优先换掉第一名<span class="zh">藜麦虾仁碗领先综合模式第一名 7.7 分</span></div>
+          <div class="num">89.0<small>pts</small></div>
+          <div class="lbl">Nutrition mode takes the top spot
+            <span class="zh-in">藜麦虾仁碗领先综合模式第一名 7.7 分</span></div>
         </div>
         <div class="card">
-          <div class="num">1.6<small>分</small></div>
-          <div class="lbl">省钱优先的领先幅度<span class="zh">滑蛋牛肉饭 89.6，第二名鸡胸肉杂粮轻食 88.0</span></div>
+          <div class="num">1.6<small>pts</small></div>
+          <div class="lbl">Margin in cheapest mode
+            <span class="zh-in">滑蛋牛肉饭 89.6，第二名鸡胸肉杂粮轻食 88.0</span></div>
         </div>
       </div>
-      <p class="hint">预算当区间用：带内因子 1.0，低于区间 0.92，超上限按超出比例扣；同菜系重复再乘 0.9。区间外直接剔除。</p>
+      <p class="hint">Budget is a band: 1.0 inside, 0.92 below, above the cap scaled by the overshoot; a repeated cuisine ×0.9.
+        <span class="zh-in">区间外直接剔除，不参与排序。</span></p>
     </div>
-    <div class="foot"><span>Step 4 · Ranking</span><span>04 / 06</span></div>
+    <div class="foot"><span>Step 4 · Ranking · 个性化推荐</span><span>04 / 06</span></div>
   </div>
 </section>
 
@@ -257,7 +298,7 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
 <section class="slide">
   <div class="canvas">
     <div class="stepmark">05</div>
-    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· 三平台比价</span></div>
+    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· price compare · 三平台比价</span></div>
     <div class="body">
       <div>
         <div class="kicker">Step 05 / 06 · 三平台比价 Price</div>
@@ -269,44 +310,46 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
       <div class="tbl">
         <table>
           <thead><tr>
-            <th>平台 Platform</th>
-            <th>商品 Item</th>
-            <th>优惠 Promo</th>
-            <th>配送 Delivery</th>
-            <th>包装 Packaging</th>
-            <th>实付 Payable</th>
-            <th>到达 ETA</th>
+            <th>Platform<span class="zh">平台</span></th>
+            <th>Item<span class="zh">商品</span></th>
+            <th>Promo<span class="zh">优惠</span></th>
+            <th>Delivery<span class="zh">配送</span></th>
+            <th>Packaging<span class="zh">包装</span></th>
+            <th>Payable<span class="zh">实付</span></th>
+            <th>ETA<span class="zh">到达</span></th>
           </tr></thead>
           <tbody>
-            <tr><td>美团</td><td class="mono">28.8</td><td class="mono">−5.0</td><td class="mono">+2.0</td><td class="mono">+1.0</td><td class="mono">26.8</td><td class="mono">26 分</td></tr>
-            <tr><td class="hi">淘宝闪购</td><td class="mono">28.8</td><td class="mono">−6.0</td><td class="mono">+0.0</td><td class="mono">+1.0</td><td class="hi mono">23.8</td><td class="mono">30 分</td></tr>
-            <tr><td>京东外卖</td><td class="mono">28.8</td><td class="mono">−3.0</td><td class="mono">+3.0</td><td class="mono">+1.0</td><td class="mono">29.8</td><td class="mono">28 分</td></tr>
+            <tr><td>Meituan<span class="zh-in">美团</span></td><td class="mono">28.8</td><td class="mono">−5.0</td><td class="mono">+2.0</td><td class="mono">+1.0</td><td class="mono">26.8</td><td class="mono">26 min</td></tr>
+            <tr><td class="hi">Taobao Shangou<span class="zh-in">淘宝闪购</span></td><td class="mono">28.8</td><td class="mono">−6.0</td><td class="mono">+0.0</td><td class="mono">+1.0</td><td class="hi mono">23.8</td><td class="mono">30 min</td></tr>
+            <tr><td>JD NOW<span class="zh-in">京东外卖</span></td><td class="mono">28.8</td><td class="mono">−3.0</td><td class="mono">+3.0</td><td class="mono">+1.0</td><td class="mono">29.8</td><td class="mono">28 min</td></tr>
           </tbody>
         </table>
       </div>
       <div class="card" style="margin-top:clamp(8px,1vw,12px)">
-        <div class="lbl" style="margin-top:0">这 6 块从哪来</div>
-        <div class="mono" style="margin-top:6px;font-size:clamp(10px,1.08vw,13px);color:var(--ink-2);line-height:1.9">
-          淘宝闪购 23.8 → 京东外卖 29.8<br>
-          <span class="cm" style="color:var(--ink-3)">优惠差 3.0（6 对 3）＋ 配送差 3.0（0 对 3）＝ 6.0</span>
+        <div class="lbl" style="margin-top:0">Where the ¥6 goes<span class="zh-in">这 6 块从哪来</span></div>
+        <div class="mono" style="margin-top:5px;font-size:clamp(10px,1.06vw,13px);color:var(--ink-2);line-height:1.85">
+          Taobao Shangou 23.8 → JD NOW 29.8<br>
+          <span class="cm" style="color:var(--ink-3)">promo 3.0 (6 vs 3) + delivery 3.0 (0 vs 3) = 6.0<br>
+          优惠差 3.0 ＋ 配送差 3.0 ＝ 6.0</span>
         </div>
       </div>
       </div>
         <div>
           <div class="card">
-            <div class="num">23.8<small>元</small></div>
-            <div class="lbl">最低实付<span class="zh">淘宝闪购，比最贵那家省 6.0</span></div>
+            <div class="num">23.8<small>CNY</small></div>
+            <div class="lbl">Lowest payable<span class="zh-in">淘宝闪购，比最贵那家省 6.0</span></div>
           </div>
           <div class="card" style="margin-top:clamp(8px,1vw,12px)">
-            <div class="num">26<small>分</small></div>
-            <div class="lbl">最快送达<span class="zh">美团，比最低价贵 3.0</span></div>
+            <div class="num">26<small>min</small></div>
+            <div class="lbl">Fastest delivery<span class="zh-in">美团，比最低价贵 3.0</span></div>
           </div>
         </div>
       </div>
-      <p>比价放在选定之后，只算一次。变的是优惠和配送费，菜价不变，所以三家摆同一道菜就能对齐。</p>
-      <p class="hint">实付 = 商品价 − 优惠 + 配送 + 包装。差 6 块的时候，最便宜那家慢 4 分钟，这 4 分钟也写在表里。</p>
+      <p>Price compare runs once, after you pick. Only promo and delivery move; the item price does not.
+        <span class="zh-in">三家摆同一道菜就能对齐。</span></p>
+      <p class="hint">Payable = item − promo + delivery + packaging<span class="zh-in">差 6 块的时候，最便宜那家慢 4 分钟，这 4 分钟也写在表里。</span></p>
     </div>
-    <div class="foot"><span>Step 5 · Price</span><span>05 / 06</span></div>
+    <div class="foot"><span>Step 5 · Price · 三平台比价</span><span>05 / 06</span></div>
   </div>
 </section>
 
@@ -314,7 +357,7 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
 <section class="slide">
   <div class="canvas">
     <div class="stepmark">06</div>
-    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· 健康与反馈</span></div>
+    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· health &amp; feedback · 健康与反馈</span></div>
     <div class="body">
       <div>
         <div class="kicker">Step 06 / 06 · 健康与反馈 Health</div>
@@ -324,41 +367,43 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
       <div class="row3">
         <div class="card">
           <div class="num">1730<small>kcal</small></div>
-          <div class="lbl">今日 3 餐<span class="zh">早、午两顿都在账上</span></div>
+          <div class="lbl">Today, 3 meals<span class="zh-in">早、午两顿都在账上</span></div>
         </div>
         <div class="card">
           <div class="num">72<small>/75 g</small></div>
-          <div class="lbl">蛋白还差 3 g<span class="zh">缺口直接进下一轮排序</span></div>
+          <div class="lbl">Protein, 3 g short<span class="zh-in">缺口直接进下一轮排序</span></div>
         </div>
         <div class="card">
           <div class="num">14<small>g</small></div>
-          <div class="lbl">今日纤维<span class="zh">7 天覆盖：主食 7、肉蛋 6、蔬菜 4、水果 2、豆类 3、奶类 1</span></div>
+          <div class="lbl">Fibre today<span class="zh-in">7 天覆盖：主食 7、肉蛋 6、蔬菜 4、水果 2、豆类 3、奶类 1</span></div>
         </div>
       </div>
-      <div class="dark"><pre>prior      a=6, b=4   → P = 60.0%
-喜欢一次   a=7, b=4   → P = 63.6%
-不喜欢一次 a=6, b=5   → P = 54.5%
-<span class="cm">P 进历史权重 → 历史进分数 → STEP 4 下次打开就重排</span></pre></div>
-      <p class="hint">边界写清楚：自动下单没做，选哪道、付不付都留给人。模拟数据在界面标了来源。自检 28 项、MCP 8 个工具。</p>
+      <div class="dark"><pre>prior        a=6, b=4  →  P = 60.0%
+one like     a=7, b=4  →  P = 63.6%
+one dislike  a=6, b=5  →  P = 54.5%
+<span class="cm">P → history weight → score → Step 4 re-ranks
+P 进历史权重，历史进分数，下次打开就重排</span></pre></div>
+      <p class="hint">Boundaries: no automatic ordering; dish and payment stay with the person. Simulated data is labelled. 28 self-tests, 8 MCP tools.
+        <span class="zh-in">选哪道、付不付都留给人；模拟数据在界面标了来源。</span></p>
       <div class="pillrow">
-        <span class="pill"><a href="index.html">case page</a></span>
-        <span class="pill"><a href="media/demo_en.mp4">demo video · 2:13</a></span>
-        <span class="pill"><a href="script.html">script EN / 中文</a></span>
+        <span class="pill"><a href="index.html">case page 案例页</a></span>
+        <span class="pill"><a href="media/demo_en.mp4">demo video 演示视频 · 2:13</a></span>
+        <span class="pill"><a href="script.html">script 文字稿 EN / 中文</a></span>
         <span class="pill"><b>MIT</b> licensed</span>
       </div>
     </div>
-    <div class="foot"><span>Step 6 · Health</span><span>06 / 06</span></div>
+    <div class="foot"><span>Step 6 · Health · 健康与反馈</span><span>06 / 06</span></div>
   </div>
 </section>
 
 </div>
 
 <div class="nav">
-  <button type="button" id="prev">← Prev</button>
+  <button type="button" id="prev">← Prev 上一页</button>
   <div class="dots" id="dots"></div>
   <span class="count mono" id="count">1 / 6</span>
-  <button type="button" id="next">Next →</button>
-  <span class="hintkey">← → keys · click dots · F for fullscreen</span>
+  <button type="button" id="next">Next 下一页 →</button>
+  <span class="hintkey">← → 翻页 · 点圆点 · F 全屏</span>
 </div>
 
 <script>
