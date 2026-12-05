@@ -4,7 +4,7 @@ Three fields the form asks for, plus everything needed to reproduce them.
 
 | Field | Value |
 | --- | --- |
-| GitHub repository URL | `https://github.com/<your-github-user>/foodmind` — the folder is already a git repo with one commit per module and a clean tree; run `./scripts/push_to_github.sh <your-github-user>` (this machine has no GitHub credentials, so the push is the only step left) |
+| GitHub repository URL | https://github.com/printstream-cell/foodmind |
 | Pitch deck URL | https://foodmind-demo.app.workbuddy.host/deck.html?sharecode=OZLFUSIVSE |
 | Demo video URL | https://foodmind-demo.app.workbuddy.host/media/demo_en.mp4?sharecode=OZLFUSIVSE |
 
@@ -19,21 +19,29 @@ video, screenshots and the animated replay all load from disk with no server.
 
 ## 1. GitHub repository
 
-The folder `foodmind/` is a ready-to-push repository (`main`, one semantic commit per module, clean tree).
+Live at **https://github.com/printstream-cell/foodmind** (`main`, one semantic commit per module,
+clean tree). To run it from a fresh clone:
 
 ```bash
+git clone https://github.com/printstream-cell/foodmind.git
 cd foodmind
-./scripts/push_to_github.sh <your-github-user>          # with gh CLI: creates the repo and pushes
-# or, without gh:
-#   create an empty repo at https://github.com/new?name=foodmind
-#   git remote add origin git@github.com:<your-github-user>/foodmind.git
-#   git push -u origin main
+python3 -m pip install -r requirements.txt
+python3 -m streamlit run app.py
 ```
 
 **Commit history** (read top-down for the build order):
 
 ```
-docs: submission package and form fields
+docs(media): 2:13 walkthrough, replay GIF/WebM and bilingual subtitles
+docs(media): twelve six-step screenshots served by the case page
+refactor: keep every media asset inside the submission bundle
+docs: bilingual (EN / 中文) script aligned to the video and the deck
+docs: record the live submission links
+docs: regenerate screenshots and English walkthrough after the date re-anchor fix
+fix(memory): re-anchor demo meals when the calendar day rolls over
+docs: stable wording for commit history
+docs: correct commit count in submission package
+docs: submission package with the three form fields and reproduction steps
 chore: one-shot GitHub push helper
 docs+submission: screenshots, replay media, landing page, pitch deck
 docs: README and demo script in English (Chinese kept alongside)
@@ -46,6 +54,7 @@ feat(data): 68 deterministic orders, 36 nearby candidates, 3-platform quotes
 feat(core): per-dish nutrition estimate and cross-platform payable price
 feat(intent): parse free text into scene, budget band, taste and goal
 chore: project scaffold (deps, MIT license, Streamlit config, CI)
+Initial commit
 ```
 
 **What a reviewer finds at the root**
