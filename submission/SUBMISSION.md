@@ -4,7 +4,7 @@ Three fields the form asks for, plus everything needed to reproduce them.
 
 | Field | Value |
 | --- | --- |
-| GitHub repository URL | `https://github.com/<your-github-user>/foodmind` — folder is already a git repo with 13 commits; run `./scripts/push_to_github.sh <your-github-user>` to create and push it (this machine has no GitHub credentials) |
+| GitHub repository URL | `https://github.com/<your-github-user>/foodmind` — folder is already a git repo with a full commit history; run `./scripts/push_to_github.sh <your-github-user>` to create and push it (this machine has no GitHub credentials) |
 | Pitch deck URL | `<site-link>/deck.html` — 12-slide HTML deck in `submission/deck.html`; a PDF export is not required because the deck is a self-contained page |
 | Demo video URL | `<site-link>/media/demo_en.mp4` — 2 min 13 s, 1280×904, H.264 + AAC, English narration; local copy at `docs/media/demo_en.mp4` |
 
@@ -18,7 +18,7 @@ so they load from disk with no server.
 
 ## 1. GitHub repository
 
-The folder `foodmind/` is a ready-to-push repository (`main`, 13 semantic commits, clean tree).
+The folder `foodmind/` is a ready-to-push repository (`main`, one semantic commit per module, clean tree).
 
 ```bash
 cd foodmind
