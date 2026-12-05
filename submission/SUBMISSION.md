@@ -91,7 +91,7 @@ the sidebar reset returns to a clean state.
 
 ## 2. Pitch deck
 
-`submission/deck.html` — 12 slides, arrow-key navigation, self-contained CSS/JS, no build step.
+`submission/deck.html` — 6 slides, one per step, English headline plus 中文 line; arrow-key navigation, self-contained CSS/JS, no build step.
 Narrative: the stuck decision → why existing apps cannot answer it → the six-step loop →
 the formulas → dual perception → the demo → honest boundaries → roadmap.
 It embeds two screenshots and the 9-second replay animation, so it can be presented straight

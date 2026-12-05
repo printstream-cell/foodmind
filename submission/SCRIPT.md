@@ -1,7 +1,7 @@
 # FoodMind — bilingual script
 
 Everything below is aligned to two artefacts: the recorded walkthrough
-(`media/demo_en.mp4`, 2 min 13 s) and the deck (`deck.html`, 12 slides).
+(`media/demo_en.mp4`, 2 min 13 s) and the deck (`deck.html`, 6 slides).
 English and Chinese are paired sentence by sentence, so the same page works as
 a teleprompter, a subtitle source, or a handout.
 
@@ -98,104 +98,55 @@ Video: `media/demo_en.mp4` · 1280×904 · 2:12.7 · eight chapters.
 
 ## Part B · The deck, slide by slide
 
-12 slides · about 25 seconds each · roughly 5 minutes if you take every optional line.
+6 slides · about 40 seconds each · roughly 4 minutes if you take every optional line.
 
-### Slide 01 · Cover — “It never asks where to buy”
+### Slide 01 · Purpose + Step 1 — “One agent for the meal, the price and the health record”
 
-**On screen** — title, one-line positioning, four chips: OpenClaw Skill + MCP, SQLite local memory, ambient + active perception, six computed steps.
+**On screen** — three cards: pick / compare / track; the one-sentence input; four parsed fields; five budget parses.
 
-> FoodMind is a personal food butler. It remembers what you ate, it sees what is actually around you, and only then does it compare prices. The whole demo runs today, on your laptop.
+> FoodMind is one agent for three things: which dish, what it costs on each platform, and what it does to your week. You say one sentence — lunch, thirty to forty, too much spice lately — and it comes back as four fields: scene, budget band, taste, goal. Budget stays a band, not a number: thirty to forty, around thirty, under twenty-five, at least forty, or nothing said. Five parses, five different filters.
 
-> FoodMind 是一个私人饮食管家。它记得你吃过什么，看得清附近真实有什么，最后才去比价。整个演示今天就能跑起来，就在你的笔记本上。
+> FoodMind 是一个 agent，管三件事：吃哪道、三个平台各多少钱、这一周营养记成什么样。你只说一句话：午饭没想好，预算三十到四十，最近辣的吃太多。它落成四个字段：场景、预算区间、口味、目标。预算按区间处理，不是一个数：三十到四十、三十左右、不超过二十五、至少四十、没说。五种说法，五种过滤。
 
-### Slide 02 · Problem — three things, no single app
+### Slide 02 · Memory — “68 orders over 60 days, cut into three numbers”
 
-**On screen** — three columns: your history / nearby supply / today's gap; the ten-minute loop underneath.
+**On screen** — 68 orders / 60 days / 31 dishes / ¥26.9; Sichuan & Hunan 33.8%, fatigue 0.75; structure score 47/100; U = 0.5L + 0.3S + 0.2C − 0.15F; six labels with thresholds.
 
-> Three things decide this meal: your history, the nearby supply, and today's nutrition gap. No single app holds all three. So the loop becomes: open three apps, scroll, compare by feel, order the same few dishes — ten minutes a day, and the sixty-day trend gets worse.
+> Sixty-eight orders, sixty days, thirty-one dishes, 26.9 yuan a meal. Sichuan and Hunan take 33.8% of them, and three of the last seven meals were spicy, so the fatigue term sits at 0.75. Vegetables are 19.5% of main meals, fibre is 3.3 grams a day, and the structure score is 47 out of 100. The score you rank on is 0.5 long-term plus 0.3 last week plus 0.2 conflict with this request minus 0.15 fatigue. Six labels, each one printed with the number behind it.
 
-> 决定这一餐的有三件事：你的历史、附近的真实供给、今天的营养缺口。没有任何一个 App 同时具备。于是流程变成：打开三个 App、滑动、凭感觉比较、又点了老几样——每天十分钟，六十天的趋势越来越差。
+> 六十八单、六十天、三十一种菜，客单二十六块九。川湘占 33.8%，最近七顿里有三顿是辣的，疲劳项记到 0.75。蔬菜占主餐的 19.5%，每天纤维 3.3 克，结构分 47。排序用的分数是 0.5 长期加 0.3 近七天加 0.2 与本次需求的冲突，再减 0.15 疲劳。六个标签，每个都印着算出它的那个数。
 
-### Slide 03 · Insight — conversion versus trajectory
+### Slide 03 · Perception — “Two ways to read the phone. One is broad, one is exact”
 
-**On screen** — what ranking rewards vs what the user needs; the bet line.
+**On screen** — ambient: 11 reads → 9 unique, 36% complete; active: 8 actions / 6 screens / 13 dishes; sweep, then fill; same schema for both paths; replay is a recorded session.
 
-> The feed optimises conversion. The more fried and spicy you order, the more it pushes. What you need is a decision that holds last month's taste, last week's fatigue and today's nutrition gap at once — and then a price check, not a price hunt.
+> Ambient screen reading runs in the background: eleven reads give nine unique dishes, and every field is filled only 36% of the time. An agent driving the phone is exact: eight actions across six screens, thirteen dishes, six of them unique with all six fields. Ambient widens the pool during the day; active fills price, rating and distance at the moment you decide. Both land in one schema, so the ranking never asks where a dish came from.
 
-> 信息流优化的是转化率：你越点重油重辣，它越推重油重辣。你真正需要的，是一个能同时装下上月口味、上周疲劳和今天营养缺口的决定——然后是比价，而不是找价。
+> 伴随读屏在后台跑：十一次读到九条唯一菜品，字段完整度只有 36%。主动感知直接操作手机：八步、六屏、十三条，去重六条，六个字段齐全。白天靠读屏把候选池铺开，决策那一刻补价格、评分和距离。两条路归一成同一份数据，排序不关心这道菜是从哪来的。
 
-### Slide 04 · The loop — six steps, all computed
+### Slide 04 · Ranking — “36 candidates, four weight sets, four different winners”
 
-**On screen** — six numbered steps with their formula tags.
+**On screen** — weight table, four modes; winners: 81.9 / 81.3 / 89.0 / 89.6; budget band price factor; same-cuisine penalty.
 
-> Six steps. Intent, memory, perception, ranking, comparison, learning. Every number on screen is computed — none of it is written into the copy. The MCP layer exposes the same pipeline as eight tools, so an agent can run it without the UI.
+> Thirty-six candidates, four weight sets. Taste first puts a Cantonese chicken-and-vegetable rice on top with 81.9. Balanced gives the beef-and-egg rice 81.3. Nutrition hands 52% of the weight to nutrition, and the quinoa shrimp bowl jumps to 89.0, 7.7 ahead of the balanced winner. Cheapest gives 48% to price, and the beef-and-egg rice comes back at 89.6. Budget stays a band: 1.0 inside, 0.92 below, above the cap scaled by how far it overshoots; a repeated cuisine is multiplied by 0.9.
 
-> 六步：意图、记忆、感知、排序、比价、学习。屏幕上每个数字都是算出来的，没有一个是写死的文案。同一套链路通过 MCP 以八个工具暴露，Agent 不用界面也能跑。
+> 三十六道候选，四组权重。口味优先时广式鸡肉蔬菜饭第一，81.9。综合模式下滑蛋牛肉饭 81.3。营养优先把 52% 的权重给营养，藜麦虾仁碗跳到 89.0，比综合模式的第一名高 7.7 分。省钱优先把 48% 给价格，滑蛋牛肉饭回到 89.6。预算按区间算：带内 1.0，低于区间 0.92，超上限按超出比例扣，同菜系重复再乘 0.9。
 
-### Slide 05 · Memory — what six weeks actually say
+### Slide 05 · Price — “Same dish, same item price, ¥6 apart at checkout”
 
-**On screen** — 68 orders / 34% Sichuan-Hunan / 47 out of 100; U_c formula; the label list.
+**On screen** — item price 28.8 on all three; promo / delivery / packaging split; payable 26.8 · 23.8 · 29.8; cheapest is 4 minutes slower.
 
-> Sixty-eight orders, sixty days, thirty-one distinct dishes, fifty-four percent repeats. Sichuan and Hunan is thirty-four percent — and three of the last seven orders, so fatigue is already inside the formula. Health score forty-seven out of a hundred: vegetables in twenty percent of main meals, three point three grams of fibre a day.
+> The dish costs 28.8 on all three platforms. Meituan takes 5 off, charges 2 for delivery and 1 for packaging: 26.8. Taobao Shangou takes 6 off and charges nothing for delivery: 23.8. JD takes 3 off but charges 3 for delivery: 29.8. Six yuan apart on the same dish, and the cheapest one is four minutes slower. That trade-off is printed on the table; the choice stays with the person.
 
-> 六十八单、六十天、三十一种菜，复购五成四。川湘菜占三成四，而且最近七单里有三单，所以疲劳已经进了公式。结构健康分四十七：正餐里含蔬菜的只有两成，膳食纤维每天三点三克。
+> 同一道菜，三家商品价都是 28.8。美团优惠 5、配送 2、包装 1，实付 26.8。淘宝闪购优惠 6、配送 0、包装 1，实付 23.8。京东优惠 3、配送 3、包装 1，实付 29.8。同一道菜差六块，最便宜那家慢四分钟。这个取舍就印在表里，选哪家留给人。
 
-### Slide 06 · Algorithm — weighting you can open up
+### Slide 06 · Health & feedback — “One like, and tomorrow's ranking differs”
 
-**On screen** — the four formulas, then the weight table for four modes.
+**On screen** — 1730 kcal · 72 of 75 g protein · 14 g fibre; seven-day category coverage; Beta posterior 60.0 → 63.6; no automatic ordering.
 
-> Preference is a weighted sum, not a label: long-term taste, last seven days, a conflict term for this request, minus a fatigue penalty. Switching mode swaps the whole weight vector, so re-ranking is instant and reproducible — no patched-up ifs.
+> Today: three meals, 1730 kcal, 72 of 75 grams of protein, 14 grams of fibre, and seven days of coverage across staples, meat and eggs, vegetables, fruit, beans and dairy. One like moves Cantonese from 60.0 to 63.6 percent; one dislike drops it to 54.5. That posterior feeds the history weight, the history weight feeds the score, and the next ranking you open is different. What we did not build: automatic ordering. Dish and payment stay with the person.
 
-> 偏好是一个加权和，不是标签：长期口味、近七天、与本次需求的冲突项，再减去疲劳惩罚。切换模式是整组权重一起换，所以重排即时且可复现——不是打补丁的 if。
-
-### Slide 07 · Budget as a band
-
-**On screen** — the five parse modes; the live effect numbers.
-
-> “Around thirty-five” and “under thirty-five” are different constraints. A single number forces the price factor to chase the minimum: you get cheap, not right. A band rewards the inside and still filters absurd outliers — at the default band, twelve of thirty-six candidates qualify and one is cut above the cap.
-
-> “三十五左右”和“不超过三十五”是两种不同的约束。一个数字会逼着价格因子去追最低价：你得到的是便宜，不是合适。区间奖励带内、也过滤离谱的越界——默认区间下三十六道里十二道合格，一道因超上限被剔除。
-
-### Slide 08 · Perception — two senses, deliberately different
-
-**On screen** — ambient box and active box; the replay animation above.
-
-> Ambient sensing reads screens in the background: zero friction, spans apps, but ratings and distance are usually missing. Active sensing drives the phone itself: eight actions, six screens, thirteen dishes, six fields each — precise, but intrusive. So we sweep first, then complete.
-
-> 伴随感知在后台读屏：零打扰、能跨 App，但通常缺评分和距离。主动感知直接驱动手机：八个动作、六屏、十三个菜品、每条六个字段——精确,但有打扰。所以先扫面，再补齐。
-
-### Slide 09 · Recommendation — ranking you can take apart
-
-**On screen** — a recommendation card with its factor breakdown; then the price step.
-
-> Every card exposes its factors: score, where the price sits in your band, the kcal range, protein and fibre, and the two or three reasons that moved it up. Then — and only then — the same dish across three platforms, with the gap to your band stated in yuan.
-
-> 每张卡片都摊开自己的因子：分数、价格在区间里的位置、热量区间、蛋白与纤维，以及把它顶上去的两三条理由。然后——也只有然后——才去比同一道菜在三个平台的价，并把与预算带的差额写成具体金额。
-
-### Slide 10 · Feedback — one tap, different next ranking
-
-**On screen** — prior 60% → 63.6% after one like → 54.5% after one dislike; the note that meals feed nutrition too.
-
-> One like moves Cantonese from sixty to sixty-three point six percent, written into the local database. That posterior feeds the history weight, history feeds the score, and Step 4 reorders on the next render. Confirmed meals write into nutrition from the same record, so the health view and the ranking are not two separate storylines.
-
-> 一次“喜欢”把粤菜从六成推到六成三点六，写进本地库。这个后验喂给历史权重，历史权重喂给分数，Step 4 下一次渲染就重排。确认食用的餐也写进营养，用的是同一条记录——健康视图和排序不是两条各自为政的故事线。
-
-### Slide 11 · Reality check
-
-**On screen** — the capability table with Real / Preset / Mock / Optional / Not built.
-
-> The first question this demo gets is “is this real”. So: intent parsing, profile, ranking, nutrition, payable price and the Bayesian update are computed live — twenty-eight assertions cover them. The orders, quotes, ambient events and the phone session are mock, from a fixed seed, labelled in the UI. Screenshot parsing becomes real with a vision key. Ordering is deliberately not built.
-
-> 这个演示最常被问的是“这是真的吗”。所以：意图解析、画像、排序、营养、实付价、贝叶斯更新都是实时算的，二十八条断言覆盖它们。订单、报价、伴随事件和手机会话是 Mock，固定种子生成，界面上逐处标注。截图解析配了视觉模型就是真的。下单我们刻意不做。
-
-### Slide 12 · Next
-
-**On screen** — three roadmap cards; two-command reproduce line.
-
-> Two more weeks buys three things: Appium on a real device instead of recorded sessions, real coupons and dynamic delivery pricing, and per-account memory with dish fields only — export and erase on demand. Meanwhile it runs from two commands, and the whole thing is MIT licensed.
-
-> 再给两周，能做三件事：用 Appium 上真机，替掉预录会话；接入真实优惠券与动态配送价；把记忆按账户隔离，只留餐品字段，可导出、可清除。眼下它两条命令就能跑，全部 MIT 许可。
-
+> 今天三顿，1730 千卡，蛋白 72 克（目标 75），纤维 14 克；七天覆盖主食、肉蛋、蔬菜、水果、豆类、奶类。点一次喜欢，粤菜从 60.0% 到 63.6%；点一次不喜欢，掉到 54.5%。这个后验进历史权重，历史进分数，下次打开就是新的排序。没做的是自动下单：吃哪道、付不付，都留给人。
 ---
 
 ## Part C · 30-second version (no video, no slides)
