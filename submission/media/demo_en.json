@@ -1,0 +1,65 @@
+{
+  "width": 1280,
+  "height": 904,
+  "duration": 132.68,
+  "marks": [
+    1.29,
+    10.74,
+    29.89,
+    50.24,
+    71.28,
+    88.9,
+    105.47,
+    118.28
+  ],
+  "segments": [
+    {
+      "caption": "It never asks where to buy, only what to eat today",
+      "narration": "This is FoodMind, a delivery assistant that remembers what you have eaten. It does not ask where to buy. It answers what to eat today.",
+      "start": 1.29,
+      "duration": 9.45
+    },
+    {
+      "caption": "Voice in: occasion, budget band, taste, goal",
+      "narration": "One sentence is enough. Lunch is undecided, budget is thirty to forty, and I have had too much spice lately. Speech becomes text, and the agent extracts occasion, budget band, taste and a nutrition goal. Note the budget is a band, not one number.",
+      "start": 10.74,
+      "duration": 19.13
+    },
+    {
+      "caption": "It reads your memory: 68 orders / 60 days / 31 dishes",
+      "narration": "Then it reads your memory: sixty-eight orders across sixty days, thirty-one distinct dishes. Sichuan and Hunan is thirty-four percent, but you have had it three times in the last seven days, so spice fatigue is already inside the formula. It will not simply push spicy food again.",
+      "start": 29.89,
+      "duration": 20.35
+    },
+    {
+      "caption": "Ambient = passive screen reading | Active = agent on the phone",
+      "narration": "What it sees is not a web page, it is a phone screen. On the left, ambient sensing reads screens in the background: broad coverage, incomplete fields. On the right, active sensing drives the phone itself: six screens, thirteen dishes, prices and distances filled in.",
+      "start": 50.24,
+      "duration": 21.04
+    },
+    {
+      "caption": "36 candidates, 6 factors scored live, switch mode and re-rank",
+      "narration": "Thirty-six candidates scored live on six factors. Switch to nutrition first and the quinoa shrimp bowl jumps to the top. Switch to cheapest and the order changes again. Anything outside your budget band is cut, not quietly ranked lower.",
+      "start": 71.28,
+      "duration": 17.61
+    },
+    {
+      "caption": "Compare only after you choose: item, promo, delivery, packaging",
+      "narration": "Only after you choose does it compare prices. For the same dish, each platform's payable price is split into item, discount, delivery and packaging. The cheapest is marked on the spot, so you never do that arithmetic yourself.",
+      "start": 88.9,
+      "duration": 16.57
+    },
+    {
+      "caption": "One tap on like: preference 60% to 63.6%, written locally",
+      "narration": "Tap like when you are done. The Cantonese preference moves from sixty to sixty-three point six percent, written into the local database, and the next ranking changes immediately.",
+      "start": 105.47,
+      "duration": 12.81
+    },
+    {
+      "caption": "Every mock figure is labelled; the decision stays with you",
+      "narration": "Every simulated figure is labelled at the source, nothing pretends to be a live platform feed. The comparison is real, the algorithm is real, the preference learning is real. The decision stays with you.",
+      "start": 118.28,
+      "duration": 14.4
+    }
+  ]
+}

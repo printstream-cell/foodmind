@@ -1,0 +1,99 @@
+1
+00:00:01,410 --> 00:00:06,512
+This is FoodMind, a delivery assistant that remembers what you have eaten.
+
+2
+00:00:06,512 --> 00:00:08,511
+It does not ask where to buy.
+
+3
+00:00:08,511 --> 00:00:10,510
+It answers what to eat today.
+
+4
+00:00:10,860 --> 00:00:12,638
+One sentence is enough.
+
+5
+00:00:12,638 --> 00:00:19,129
+Lunch is undecided, budget is thirty to forty, and I have had too much spice lately.
+
+6
+00:00:19,129 --> 00:00:26,394
+Speech becomes text, and the agent extracts occasion, budget band, taste and a nutrition goal.
+
+7
+00:00:26,394 --> 00:00:29,640
+Note the budget is a band, not one number.
+
+8
+00:00:30,010 --> 00:00:36,629
+Then it reads your memory: sixty-eight orders across sixty days, thirty-one distinct dishes.
+
+9
+00:00:36,629 --> 00:00:47,060
+Sichuan and Hunan is thirty-four percent, but you have had it three times in the last seven days, so spice fatigue is already inside the formula.
+
+10
+00:00:47,060 --> 00:00:50,010
+It will not simply push spicy food again.
+
+11
+00:00:50,360 --> 00:00:54,514
+What it sees is not a web page, it is a phone screen.
+
+12
+00:00:54,514 --> 00:01:02,037
+On the left, ambient sensing reads screens in the background: broad coverage, incomplete fields.
+
+13
+00:01:02,037 --> 00:01:11,050
+On the right, active sensing drives the phone itself: six screens, thirteen dishes, prices and distances filled in.
+
+14
+00:01:11,400 --> 00:01:15,030
+Thirty-six candidates scored live on six factors.
+
+15
+00:01:15,030 --> 00:01:20,215
+Switch to nutrition first and the quinoa shrimp bowl jumps to the top.
+
+16
+00:01:20,215 --> 00:01:23,697
+Switch to cheapest and the order changes again.
+
+17
+00:01:23,697 --> 00:01:28,660
+Anything outside your budget band is cut, not quietly ranked lower.
+
+18
+00:01:29,020 --> 00:01:32,278
+Only after you choose does it compare prices.
+
+19
+00:01:32,278 --> 00:01:39,664
+For the same dish, each platform's payable price is split into item, discount, delivery and packaging.
+
+20
+00:01:39,664 --> 00:01:45,240
+The cheapest is marked on the spot, so you never do that arithmetic yourself.
+
+21
+00:01:45,590 --> 00:01:47,491
+Tap like when you are done.
+
+22
+00:01:47,491 --> 00:01:58,050
+The Cantonese preference moves from sixty to sixty-three point six percent, written into the local database, and the next ranking changes immediately.
+
+23
+00:01:58,400 --> 00:02:04,971
+Every simulated figure is labelled at the source, nothing pretends to be a live platform feed.
+
+24
+00:02:04,971 --> 00:02:10,493
+The comparison is real, the algorithm is real, the preference learning is real.
+
+25
+00:02:10,493 --> 00:02:12,450
+The decision stays with you.
