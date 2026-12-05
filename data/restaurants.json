@@ -1,0 +1,1253 @@
+[
+ {
+  "dish_id": "D01",
+  "cuisine": "其他",
+  "category": "饮品甜品",
+  "dish": "冰美式",
+  "restaurant": "早八咖啡",
+  "price": 13.0,
+  "rating": 4.7,
+  "distance_km": 0.4,
+  "delivery_min": 14,
+  "spicy": 0,
+  "oil": 0,
+  "ingredients": [
+   {
+    "name": "咖啡",
+    "grams": 350
+   }
+  ],
+  "tags": [
+   "提神",
+   "0糖"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D02",
+  "cuisine": "其他",
+  "category": "粥品早餐",
+  "dish": "手抓饼加豆浆",
+  "restaurant": "早安早餐铺",
+  "price": 12.0,
+  "rating": 4.3,
+  "distance_km": 0.5,
+  "delivery_min": 15,
+  "spicy": 0,
+  "oil": 3,
+  "ingredients": [
+   {
+    "name": "全麦面包",
+    "grams": 80
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 50
+   },
+   {
+    "name": "豆浆",
+    "grams": 300
+   },
+   {
+    "name": "食用油",
+    "grams": 12
+   }
+  ],
+  "tags": [
+   "早餐",
+   "便宜"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D03",
+  "cuisine": "轻食",
+  "category": "轻食沙拉",
+  "dish": "全麦鸡胸三明治",
+  "restaurant": "晨食三明治",
+  "price": 19.0,
+  "rating": 4.5,
+  "distance_km": 0.6,
+  "delivery_min": 18,
+  "spicy": 0,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "全麦面包",
+    "grams": 90
+   },
+   {
+    "name": "鸡胸肉",
+    "grams": 80
+   },
+   {
+    "name": "生菜",
+    "grams": 40
+   },
+   {
+    "name": "芝士",
+    "grams": 15
+   }
+  ],
+  "tags": [
+   "早餐",
+   "便携"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D04",
+  "cuisine": "其他",
+  "category": "粥品早餐",
+  "dish": "皮蛋瘦肉粥套餐",
+  "restaurant": "粥全粥到",
+  "price": 17.0,
+  "rating": 4.4,
+  "distance_km": 0.7,
+  "delivery_min": 20,
+  "spicy": 0,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "米饭",
+    "grams": 160
+   },
+   {
+    "name": "猪里脊",
+    "grams": 50
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 40
+   },
+   {
+    "name": "青菜",
+    "grams": 50
+   }
+  ],
+  "tags": [
+   "养胃",
+   "早餐"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D05",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "dish": "番茄鸡蛋面",
+  "restaurant": "家常面馆",
+  "price": 18.0,
+  "rating": 4.7,
+  "distance_km": 0.8,
+  "delivery_min": 22,
+  "spicy": 0,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "面条",
+    "grams": 160
+   },
+   {
+    "name": "番茄",
+    "grams": 100
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 60
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "tags": [
+   "清淡",
+   "便宜"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D06",
+  "cuisine": "粤菜",
+  "category": "盖饭便当",
+  "dish": "滑蛋牛肉饭",
+  "restaurant": "粤膳坊",
+  "price": 29.0,
+  "rating": 4.9,
+  "distance_km": 0.9,
+  "delivery_min": 22,
+  "spicy": 0,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 60
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "tags": [
+   "滑蛋",
+   "高蛋白"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D07",
+  "cuisine": "轻食",
+  "category": "轻食沙拉",
+  "dish": "鸡胸肉杂粮轻食",
+  "restaurant": "轻食研习社",
+  "price": 29.0,
+  "rating": 4.8,
+  "distance_km": 0.9,
+  "delivery_min": 25,
+  "spicy": 0,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "鸡胸肉",
+    "grams": 130
+   },
+   {
+    "name": "杂粮饭",
+    "grams": 180
+   },
+   {
+    "name": "生菜",
+    "grams": 80
+   },
+   {
+    "name": "西兰花",
+    "grams": 70
+   },
+   {
+    "name": "玉米",
+    "grams": 60
+   }
+  ],
+  "tags": [
+   "高蛋白",
+   "低油"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D08",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "dish": "酸辣粉",
+  "restaurant": "渝味小吃",
+  "price": 16.0,
+  "rating": 4.6,
+  "distance_km": 1.1,
+  "delivery_min": 20,
+  "spicy": 3,
+  "oil": 3,
+  "ingredients": [
+   {
+    "name": "米粉",
+    "grams": 130
+   },
+   {
+    "name": "花生酱",
+    "grams": 20
+   },
+   {
+    "name": "青菜",
+    "grams": 50
+   },
+   {
+    "name": "食用油",
+    "grams": 15
+   }
+  ],
+  "tags": [
+   "酸辣",
+   "夜宵"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D09",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "dish": "香辣牛肉盖饭",
+  "restaurant": "牛味儿·湘式盖码",
+  "price": 26.0,
+  "rating": 4.8,
+  "distance_km": 1.2,
+  "delivery_min": 25,
+  "spicy": 3,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "tags": [
+   "牛肉",
+   "香辣"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D10",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "dish": "广式烧腊饭",
+  "restaurant": "陈记烧腊",
+  "price": 28.0,
+  "rating": 4.8,
+  "distance_km": 1.2,
+  "delivery_min": 24,
+  "spicy": 0,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "烧腊",
+    "grams": 140
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   }
+  ],
+  "tags": [
+   "咸香",
+   "招牌"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D11",
+  "cuisine": "轻食",
+  "category": "轻食沙拉",
+  "dish": "牛油果鸡胸沙拉",
+  "restaurant": "Green Bowl",
+  "price": 34.0,
+  "rating": 4.7,
+  "distance_km": 1.3,
+  "delivery_min": 28,
+  "spicy": 0,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "鸡胸肉",
+    "grams": 110
+   },
+   {
+    "name": "牛油果",
+    "grams": 70
+   },
+   {
+    "name": "生菜",
+    "grams": 100
+   },
+   {
+    "name": "玉米",
+    "grams": 50
+   }
+  ],
+  "tags": [
+   "沙拉",
+   "低GI"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D12",
+  "cuisine": "轻食",
+  "category": "轻食沙拉",
+  "dish": "藜麦虾仁碗",
+  "restaurant": "Green Bowl",
+  "price": 36.0,
+  "rating": 4.9,
+  "distance_km": 1.3,
+  "delivery_min": 30,
+  "spicy": 0,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "藜麦",
+    "grams": 120
+   },
+   {
+    "name": "鱼片",
+    "grams": 100
+   },
+   {
+    "name": "西兰花",
+    "grams": 80
+   },
+   {
+    "name": "玉米",
+    "grams": 50
+   }
+  ],
+  "tags": [
+   "藜麦",
+   "高纤"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D13",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "dish": "牛肉丼",
+  "restaurant": "牛丼屋",
+  "price": 28.0,
+  "rating": 4.4,
+  "distance_km": 1.4,
+  "delivery_min": 24,
+  "spicy": 0,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 50
+   }
+  ],
+  "tags": [
+   "甜咸",
+   "快"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D14",
+  "cuisine": "其他",
+  "category": "盖饭便当",
+  "dish": "黄焖鸡米饭",
+  "restaurant": "杨记黄焖鸡",
+  "price": 22.0,
+  "rating": 4.6,
+  "distance_km": 1.4,
+  "delivery_min": 26,
+  "spicy": 1,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 10
+   }
+  ],
+  "tags": [
+   "家常",
+   "下饭"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D15",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "dish": "广式鸡肉蔬菜饭",
+  "restaurant": "煲仔正·广式烧腊",
+  "price": 27.8,
+  "rating": 4.9,
+  "distance_km": 1.5,
+  "delivery_min": 26,
+  "spicy": 0,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "鸡腿肉",
+    "grams": 140
+   },
+   {
+    "name": "青菜",
+    "grams": 100
+   },
+   {
+    "name": "西兰花",
+    "grams": 60
+   }
+  ],
+  "tags": [
+   "荤素搭配",
+   "蒸制少油"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D16",
+  "cuisine": "粤菜",
+  "category": "盖饭便当",
+  "dish": "港式煲仔饭",
+  "restaurant": "煲仔正·广式烧腊",
+  "price": 34.0,
+  "rating": 4.7,
+  "distance_km": 1.5,
+  "delivery_min": 32,
+  "spicy": 0,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "烧腊",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 260
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 50
+   }
+  ],
+  "tags": [
+   "锅巴",
+   "咸香"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D17",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "dish": "酸辣鸡杂饭",
+  "restaurant": "巷子口·酸辣",
+  "price": 27.0,
+  "rating": 4.3,
+  "distance_km": 1.6,
+  "delivery_min": 27,
+  "spicy": 2,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 100
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 70
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "tags": [
+   "酸辣开胃"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D18",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "dish": "牛肉拉面",
+  "restaurant": "兰州·牛肉面",
+  "price": 24.0,
+  "rating": 4.5,
+  "distance_km": 1.6,
+  "delivery_min": 26,
+  "spicy": 1,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 60
+   },
+   {
+    "name": "面条",
+    "grams": 180
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "tags": [
+   "汤面",
+   "咸鲜"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D19",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "dish": "照烧鸡排饭",
+  "restaurant": "鸟烧·日式定食",
+  "price": 30.0,
+  "rating": 4.8,
+  "distance_km": 1.7,
+  "delivery_min": 27,
+  "spicy": 0,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 150
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "西兰花",
+    "grams": 70
+   }
+  ],
+  "tags": [
+   "甜咸",
+   "鸡排"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D20",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "dish": "辣子鸡盖饭",
+  "restaurant": "渝味小馆",
+  "price": 31.0,
+  "rating": 4.9,
+  "distance_km": 1.8,
+  "delivery_min": 29,
+  "spicy": 3,
+  "oil": 3,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 150
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 50
+   },
+   {
+    "name": "食用油",
+    "grams": 22
+   }
+  ],
+  "tags": [
+   "酥脆",
+   "重辣"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D21",
+  "cuisine": "其他",
+  "category": "汉堡炸鸡",
+  "dish": "炸鸡汉堡套餐",
+  "restaurant": "脆皮炸鸡",
+  "price": 33.0,
+  "rating": 4.5,
+  "distance_km": 1.8,
+  "delivery_min": 27,
+  "spicy": 1,
+  "oil": 3,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 150
+   },
+   {
+    "name": "全麦面包",
+    "grams": 90
+   },
+   {
+    "name": "生菜",
+    "grams": 30
+   },
+   {
+    "name": "可乐",
+    "grams": 330
+   },
+   {
+    "name": "食用油",
+    "grams": 20
+   }
+  ],
+  "tags": [
+   "高油",
+   "快乐"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D22",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "dish": "桂林米粉",
+  "restaurant": "阿婆米粉",
+  "price": 20.0,
+  "rating": 4.4,
+  "distance_km": 1.9,
+  "delivery_min": 27,
+  "spicy": 1,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "米粉",
+    "grams": 170
+   },
+   {
+    "name": "猪里脊",
+    "grams": 70
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "tags": [
+   "酸笋",
+   "实惠"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D23",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "dish": "白切鸡饭",
+  "restaurant": "粤膳坊",
+  "price": 30.0,
+  "rating": 4.6,
+  "distance_km": 2.0,
+  "delivery_min": 30,
+  "spicy": 0,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 160
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   }
+  ],
+  "tags": [
+   "清淡",
+   "姜葱"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D24",
+  "cuisine": "日料",
+  "category": "汤面粉面",
+  "dish": "天妇罗乌冬",
+  "restaurant": "面屋·天妇罗",
+  "price": 26.0,
+  "rating": 4.6,
+  "distance_km": 2.0,
+  "delivery_min": 29,
+  "spicy": 0,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "面条",
+    "grams": 160
+   },
+   {
+    "name": "鱼片",
+    "grams": 60
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 12
+   }
+  ],
+  "tags": [
+   "汤面",
+   "油炸"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D25",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "dish": "农家小炒肉饭",
+  "restaurant": "灶台边·湘菜",
+  "price": 25.0,
+  "rating": 4.4,
+  "distance_km": 2.1,
+  "delivery_min": 28,
+  "spicy": 2,
+  "oil": 3,
+  "ingredients": [
+   {
+    "name": "五花肉",
+    "grams": 90
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 16
+   }
+  ],
+  "tags": [
+   "家常",
+   "油多"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D26",
+  "cuisine": "其他",
+  "category": "盖饭便当",
+  "dish": "韩式拌饭",
+  "restaurant": "首尔食堂",
+  "price": 28.0,
+  "rating": 4.7,
+  "distance_km": 2.1,
+  "delivery_min": 30,
+  "spicy": 2,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "牛肉",
+    "grams": 80
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 50
+   }
+  ],
+  "tags": [
+   "拌饭",
+   "蔬菜多"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D27",
+  "cuisine": "粤菜",
+  "category": "汤面粉面",
+  "dish": "港式云吞面",
+  "restaurant": "深水埗面家",
+  "price": 24.0,
+  "rating": 4.5,
+  "distance_km": 2.2,
+  "delivery_min": 28,
+  "spicy": 0,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "云吞",
+    "grams": 120
+   },
+   {
+    "name": "面条",
+    "grams": 150
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "tags": [
+   "清淡",
+   "汤面"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D28",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "dish": "鲜虾云吞面",
+  "restaurant": "深水埗面家",
+  "price": 22.0,
+  "rating": 4.8,
+  "distance_km": 2.2,
+  "delivery_min": 28,
+  "spicy": 0,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "云吞",
+    "grams": 110
+   },
+   {
+    "name": "面条",
+    "grams": 140
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "tags": [
+   "清淡",
+   "鲜"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D29",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "dish": "日式咖喱饭",
+  "restaurant": "咖喱屋·日式简餐",
+  "price": 32.0,
+  "rating": 4.9,
+  "distance_km": 2.3,
+  "delivery_min": 31,
+  "spicy": 1,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "土豆",
+    "grams": 80
+   },
+   {
+    "name": "胡萝卜",
+    "grams": 50
+   },
+   {
+    "name": "咖喱酱",
+    "grams": 60
+   }
+  ],
+  "tags": [
+   "浓郁",
+   "微甜"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D30",
+  "cuisine": "其他",
+  "category": "烧腊卤味",
+  "dish": "潮汕猪脚饭",
+  "restaurant": "卤味铺子",
+  "price": 29.0,
+  "rating": 4.8,
+  "distance_km": 2.3,
+  "delivery_min": 31,
+  "spicy": 1,
+  "oil": 3,
+  "ingredients": [
+   {
+    "name": "五花肉",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "青菜",
+    "grams": 70
+   }
+  ],
+  "tags": [
+   "卤味",
+   "重油"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D31",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "dish": "水煮肉片饭",
+  "restaurant": "蜀香源·川菜小炒",
+  "price": 28.0,
+  "rating": 4.6,
+  "distance_km": 2.4,
+  "delivery_min": 30,
+  "spicy": 3,
+  "oil": 3,
+  "ingredients": [
+   {
+    "name": "猪里脊",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 20
+   }
+  ],
+  "tags": [
+   "下饭",
+   "重油"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D32",
+  "cuisine": "川湘菜",
+  "category": "麻辣烫/香锅",
+  "dish": "麻辣香锅（小份）",
+  "restaurant": "嘿辣·麻辣香锅",
+  "price": 35.0,
+  "rating": 4.7,
+  "distance_km": 2.6,
+  "delivery_min": 34,
+  "spicy": 3,
+  "oil": 3,
+  "ingredients": [
+   {
+    "name": "五花肉",
+    "grams": 80
+   },
+   {
+    "name": "土豆",
+    "grams": 90
+   },
+   {
+    "name": "藕片",
+    "grams": 60
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 18
+   }
+  ],
+  "tags": [
+   "重油重辣",
+   "分量足"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D33",
+  "cuisine": "其他",
+  "category": "烧烤夜宵",
+  "dish": "香辣烤串拼盘",
+  "restaurant": "夜宵烧烤档",
+  "price": 38.0,
+  "rating": 4.6,
+  "distance_km": 2.7,
+  "delivery_min": 35,
+  "spicy": 3,
+  "oil": 3,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 90
+   },
+   {
+    "name": "鸡腿肉",
+    "grams": 90
+   },
+   {
+    "name": "青椒",
+    "grams": 40
+   },
+   {
+    "name": "食用油",
+    "grams": 20
+   }
+  ],
+  "tags": [
+   "夜宵",
+   "重口"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D34",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "dish": "三文鱼饭",
+  "restaurant": "渔·刺身丼",
+  "price": 40.0,
+  "rating": 4.7,
+  "distance_km": 2.8,
+  "delivery_min": 35,
+  "spicy": 0,
+  "oil": 1,
+  "ingredients": [
+   {
+    "name": "三文鱼",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "牛油果",
+    "grams": 50
+   }
+  ],
+  "tags": [
+   "生食",
+   "高蛋白"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D35",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "dish": "剁椒鱼头饭",
+  "restaurant": "湘里人家·剁椒",
+  "price": 32.0,
+  "rating": 4.5,
+  "distance_km": 2.9,
+  "delivery_min": 36,
+  "spicy": 3,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "鱼片",
+    "grams": 150
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 12
+   }
+  ],
+  "tags": [
+   "鲜辣",
+   "鱼"
+  ],
+  "source": "mock"
+ },
+ {
+  "dish_id": "D36",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "dish": "鳗鱼饭",
+  "restaurant": "鳗鱼专门店",
+  "price": 44.0,
+  "rating": 4.9,
+  "distance_km": 3.0,
+  "delivery_min": 38,
+  "spicy": 0,
+  "oil": 2,
+  "ingredients": [
+   {
+    "name": "鳗鱼",
+    "grams": 130
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   }
+  ],
+  "tags": [
+   "甜口",
+   "高价"
+  ],
+  "source": "mock"
+ }
+]

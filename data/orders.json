@@ -1,0 +1,5141 @@
+[
+ {
+  "order_id": "MO1000",
+  "days_ago": 0,
+  "date": "2026-12-04",
+  "weekday": "周五",
+  "hour": 12,
+  "scene": "午餐",
+  "dish": "香辣牛肉盖饭",
+  "brand": "牛味儿·湘式盖码",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 26.0,
+  "promo": 5.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.8,
+  "distance_km": 2.0,
+  "spicy": 3,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 555,
+   "kcal_low": 500,
+   "kcal_high": 640,
+   "protein": 28.8,
+   "carb": 67.4,
+   "fat": 19.2,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 110.0,
+     "kcal": 138
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 60.0,
+     "kcal": 13
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1001",
+  "days_ago": 0,
+  "date": "2026-12-04",
+  "weekday": "周五",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "麻辣香锅（小份）",
+  "brand": "嘿辣·麻辣香锅",
+  "cuisine": "川湘菜",
+  "category": "麻辣烫/香锅",
+  "price": 35.0,
+  "promo": 8.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.7,
+  "distance_km": 2.6,
+  "spicy": 3,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "五花肉",
+    "grams": 80
+   },
+   {
+    "name": "土豆",
+    "grams": 90
+   },
+   {
+    "name": "藕片",
+    "grams": 60
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 18
+   }
+  ],
+  "nutrition": {
+   "kcal": 696,
+   "kcal_low": 630,
+   "kcal_high": 800,
+   "protein": 10.7,
+   "carb": 27.3,
+   "fat": 60.8,
+   "fiber": 2.7,
+   "detail": [
+    {
+     "name": "五花肉",
+     "grams": 80.0,
+     "kcal": 406
+    },
+    {
+     "name": "土豆",
+     "grams": 90.0,
+     "kcal": 69
+    },
+    {
+     "name": "藕片",
+     "grams": 60.0,
+     "kcal": 42
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    },
+    {
+     "name": "食用油",
+     "grams": 18.0,
+     "kcal": 162
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1002",
+  "days_ago": 1,
+  "date": "2026-12-03",
+  "weekday": "周四",
+  "hour": 12,
+  "scene": "午餐",
+  "dish": "广式鸡肉蔬菜饭",
+  "brand": "煲仔正·广式烧腊",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "price": 27.8,
+  "promo": 5.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 2.1,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "鸡腿肉",
+    "grams": 140
+   },
+   {
+    "name": "青菜",
+    "grams": 100
+   },
+   {
+    "name": "西兰花",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 584,
+   "kcal_low": 530,
+   "kcal_high": 670,
+   "protein": 36.3,
+   "carb": 72.0,
+   "fat": 16.7,
+   "fiber": 3.5,
+   "detail": [
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "鸡腿肉",
+     "grams": 140.0,
+     "kcal": 253
+    },
+    {
+     "name": "青菜",
+     "grams": 100.0,
+     "kcal": 20
+    },
+    {
+     "name": "西兰花",
+     "grams": 60.0,
+     "kcal": 20
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1003",
+  "days_ago": 1,
+  "date": "2026-12-03",
+  "weekday": "周四",
+  "hour": 15,
+  "scene": "加餐",
+  "dish": "冰美式",
+  "brand": "早八咖啡",
+  "cuisine": "其他",
+  "category": "饮品甜品",
+  "price": 13.0,
+  "promo": 2.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.7,
+  "distance_km": 1.2,
+  "spicy": 0,
+  "oil": 0,
+  "salt": 0,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "咖啡",
+    "grams": 350
+   }
+  ],
+  "nutrition": {
+   "kcal": 4,
+   "kcal_low": 0,
+   "kcal_high": 0,
+   "protein": 0.4,
+   "carb": 0.0,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "detail": [
+    {
+     "name": "咖啡",
+     "grams": 350.0,
+     "kcal": 4
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1004",
+  "days_ago": 2,
+  "date": "2026-12-02",
+  "weekday": "周三",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "水煮肉片饭",
+  "brand": "蜀香源·川菜小炒",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 28.0,
+  "promo": 5.0,
+  "delivery_fee": 1.0,
+  "platform": "美团",
+  "rating": 4.6,
+  "distance_km": 2.9,
+  "spicy": 3,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "猪里脊",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 20
+   }
+  ],
+  "nutrition": {
+   "kcal": 643,
+   "kcal_low": 580,
+   "kcal_high": 740,
+   "protein": 29.9,
+   "carb": 68.2,
+   "fat": 27.8,
+   "fiber": 1.7,
+   "detail": [
+    {
+     "name": "猪里脊",
+     "grams": 110.0,
+     "kcal": 157
+    },
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    },
+    {
+     "name": "食用油",
+     "grams": 20.0,
+     "kcal": 180
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1005",
+  "days_ago": 3,
+  "date": "2026-12-01",
+  "weekday": "周二",
+  "hour": 12,
+  "scene": "午餐",
+  "dish": "酸辣粉",
+  "brand": "渝味小吃",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "price": 16.0,
+  "promo": 3.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.6,
+  "distance_km": 1.6,
+  "spicy": 3,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "米粉",
+    "grams": 130
+   },
+   {
+    "name": "花生酱",
+    "grams": 20
+   },
+   {
+    "name": "青菜",
+    "grams": 50
+   },
+   {
+    "name": "食用油",
+    "grams": 15
+   }
+  ],
+  "nutrition": {
+   "kcal": 717,
+   "kcal_low": 650,
+   "kcal_high": 830,
+   "protein": 14.8,
+   "carb": 106.9,
+   "fat": 25.8,
+   "fiber": 3.1,
+   "detail": [
+    {
+     "name": "米粉",
+     "grams": 130.0,
+     "kcal": 455
+    },
+    {
+     "name": "花生酱",
+     "grams": 20.0,
+     "kcal": 118
+    },
+    {
+     "name": "青菜",
+     "grams": 50.0,
+     "kcal": 10
+    },
+    {
+     "name": "食用油",
+     "grams": 15.0,
+     "kcal": 135
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1006",
+  "days_ago": 4,
+  "date": "2026-11-30",
+  "weekday": "周一",
+  "hour": 12,
+  "scene": "午餐",
+  "dish": "鸡胸肉杂粮轻食",
+  "brand": "轻食研习社",
+  "cuisine": "轻食",
+  "category": "轻食沙拉",
+  "price": 29.0,
+  "promo": 3.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.8,
+  "distance_km": 1.0,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 1,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "鸡胸肉",
+    "grams": 130
+   },
+   {
+    "name": "杂粮饭",
+    "grams": 180
+   },
+   {
+    "name": "生菜",
+    "grams": 80
+   },
+   {
+    "name": "西兰花",
+    "grams": 70
+   },
+   {
+    "name": "玉米",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 530,
+   "kcal_low": 480,
+   "kcal_high": 610,
+   "protein": 52.6,
+   "carb": 71.9,
+   "fat": 4.8,
+   "fiber": 9.1,
+   "detail": [
+    {
+     "name": "鸡胸肉",
+     "grams": 130.0,
+     "kcal": 173
+    },
+    {
+     "name": "杂粮饭",
+     "grams": 180.0,
+     "kcal": 270
+    },
+    {
+     "name": "生菜",
+     "grams": 80.0,
+     "kcal": 12
+    },
+    {
+     "name": "西兰花",
+     "grams": 70.0,
+     "kcal": 24
+    },
+    {
+     "name": "玉米",
+     "grams": 60.0,
+     "kcal": 52
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1007",
+  "days_ago": 5,
+  "date": "2026-11-29",
+  "weekday": "周日",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "港式煲仔饭",
+  "brand": "煲仔正·广式烧腊",
+  "cuisine": "粤菜",
+  "category": "盖饭便当",
+  "price": 34.0,
+  "promo": 2.0,
+  "delivery_fee": 4.0,
+  "platform": "美团",
+  "rating": 4.7,
+  "distance_km": 1.4,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "烧腊",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 260
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 50
+   }
+  ],
+  "nutrition": {
+   "kcal": 708,
+   "kcal_low": 640,
+   "kcal_high": 810,
+   "protein": 33.2,
+   "carb": 72.4,
+   "fat": 32.4,
+   "fiber": 1.7,
+   "detail": [
+    {
+     "name": "烧腊",
+     "grams": 110.0,
+     "kcal": 319
+    },
+    {
+     "name": "米饭",
+     "grams": 260.0,
+     "kcal": 302
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    },
+    {
+     "name": "鸡蛋",
+     "grams": 50.0,
+     "kcal": 72
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1008",
+  "days_ago": 8,
+  "date": "2026-11-26",
+  "weekday": "周四",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "农家小炒肉饭",
+  "brand": "灶台边·湘菜",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 24.1,
+  "promo": 0.0,
+  "delivery_fee": 4.0,
+  "platform": "美团",
+  "rating": 4.4,
+  "distance_km": 2.5,
+  "spicy": 2,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "五花肉",
+    "grams": 90
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 16
+   }
+  ],
+  "nutrition": {
+   "kcal": 897,
+   "kcal_low": 810,
+   "kcal_high": 1030,
+   "protein": 15.1,
+   "carb": 66.2,
+   "fat": 64.6,
+   "fiber": 1.8,
+   "detail": [
+    {
+     "name": "五花肉",
+     "grams": 90.0,
+     "kcal": 457
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 80.0,
+     "kcal": 18
+    },
+    {
+     "name": "食用油",
+     "grams": 16.0,
+     "kcal": 144
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1009",
+  "days_ago": 8,
+  "date": "2026-11-26",
+  "weekday": "周四",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "港式云吞面",
+  "brand": "深水埗面家",
+  "cuisine": "粤菜",
+  "category": "汤面粉面",
+  "price": 23.2,
+  "promo": 8.0,
+  "delivery_fee": 3.0,
+  "platform": "饿了么",
+  "rating": 4.5,
+  "distance_km": 2.6,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "云吞",
+    "grams": 120
+   },
+   {
+    "name": "面条",
+    "grams": 150
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 672,
+   "kcal_low": 600,
+   "kcal_high": 770,
+   "protein": 25.4,
+   "carb": 115.2,
+   "fat": 12.0,
+   "fiber": 4.9,
+   "detail": [
+    {
+     "name": "云吞",
+     "grams": 120.0,
+     "kcal": 240
+    },
+    {
+     "name": "面条",
+     "grams": 150.0,
+     "kcal": 420
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1010",
+  "days_ago": 9,
+  "date": "2026-11-25",
+  "weekday": "周三",
+  "hour": 13,
+  "scene": "午餐",
+  "dish": "牛肉丼",
+  "brand": "牛丼屋",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "price": 26.2,
+  "promo": 3.0,
+  "delivery_fee": 2.0,
+  "platform": "饿了么",
+  "rating": 4.4,
+  "distance_km": 2.7,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 2,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 50
+   }
+  ],
+  "nutrition": {
+   "kcal": 438,
+   "kcal_low": 390,
+   "kcal_high": 500,
+   "protein": 31.0,
+   "carb": 66.1,
+   "fat": 5.7,
+   "fiber": 1.3,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 120.0,
+     "kcal": 150
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青菜",
+     "grams": 50.0,
+     "kcal": 10
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1011",
+  "days_ago": 10,
+  "date": "2026-11-24",
+  "weekday": "周二",
+  "hour": 20,
+  "scene": "晚餐",
+  "dish": "港式煲仔饭",
+  "brand": "煲仔正·广式烧腊",
+  "cuisine": "粤菜",
+  "category": "盖饭便当",
+  "price": 33.6,
+  "promo": 2.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.7,
+  "distance_km": 1.8,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "烧腊",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 260
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 50
+   }
+  ],
+  "nutrition": {
+   "kcal": 708,
+   "kcal_low": 640,
+   "kcal_high": 810,
+   "protein": 33.2,
+   "carb": 72.4,
+   "fat": 32.4,
+   "fiber": 1.7,
+   "detail": [
+    {
+     "name": "烧腊",
+     "grams": 110.0,
+     "kcal": 319
+    },
+    {
+     "name": "米饭",
+     "grams": 260.0,
+     "kcal": 302
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    },
+    {
+     "name": "鸡蛋",
+     "grams": 50.0,
+     "kcal": 72
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1012",
+  "days_ago": 11,
+  "date": "2026-11-23",
+  "weekday": "周一",
+  "hour": 7,
+  "scene": "早餐",
+  "dish": "全麦鸡胸三明治",
+  "brand": "晨食三明治",
+  "cuisine": "轻食",
+  "category": "轻食沙拉",
+  "price": 18.4,
+  "promo": 0.0,
+  "delivery_fee": 3.0,
+  "platform": "饿了么",
+  "rating": 4.5,
+  "distance_km": 1.9,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "全麦面包",
+    "grams": 90
+   },
+   {
+    "name": "鸡胸肉",
+    "grams": 80
+   },
+   {
+    "name": "生菜",
+    "grams": 40
+   },
+   {
+    "name": "芝士",
+    "grams": 15
+   }
+  ],
+  "nutrition": {
+   "kcal": 383,
+   "kcal_low": 340,
+   "kcal_high": 440,
+   "protein": 37.2,
+   "carb": 41.5,
+   "fat": 8.3,
+   "fiber": 6.8,
+   "detail": [
+    {
+     "name": "全麦面包",
+     "grams": 90.0,
+     "kcal": 221
+    },
+    {
+     "name": "鸡胸肉",
+     "grams": 80.0,
+     "kcal": 106
+    },
+    {
+     "name": "生菜",
+     "grams": 40.0,
+     "kcal": 6
+    },
+    {
+     "name": "芝士",
+     "grams": 15.0,
+     "kcal": 49
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "奶类",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1013",
+  "days_ago": 12,
+  "date": "2026-11-22",
+  "weekday": "周日",
+  "hour": 7,
+  "scene": "早餐",
+  "dish": "酸辣鸡杂饭",
+  "brand": "巷子口·酸辣",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 27.6,
+  "promo": 0.0,
+  "delivery_fee": 2.0,
+  "platform": "饿了么",
+  "rating": 4.3,
+  "distance_km": 1.9,
+  "spicy": 2,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 100
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 70
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 599,
+   "kcal_low": 540,
+   "kcal_high": 690,
+   "protein": 26.3,
+   "carb": 64.3,
+   "fat": 25.9,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "鸡腿肉",
+     "grams": 100.0,
+     "kcal": 181
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青菜",
+     "grams": 70.0,
+     "kcal": 14
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1014",
+  "days_ago": 13,
+  "date": "2026-11-21",
+  "weekday": "周六",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "牛肉拉面",
+  "brand": "兰州·牛肉面",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "price": 22.9,
+  "promo": 0.0,
+  "delivery_fee": 2.0,
+  "platform": "饿了么",
+  "rating": 4.5,
+  "distance_km": 2.1,
+  "spicy": 1,
+  "oil": 1,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 60
+   },
+   {
+    "name": "面条",
+    "grams": 180
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 591,
+   "kcal_low": 530,
+   "kcal_high": 680,
+   "protein": 27.8,
+   "carb": 107.4,
+   "fat": 5.3,
+   "fiber": 4.3,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 60.0,
+     "kcal": 75
+    },
+    {
+     "name": "面条",
+     "grams": 180.0,
+     "kcal": 504
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1015",
+  "days_ago": 14,
+  "date": "2026-11-20",
+  "weekday": "周五",
+  "hour": 18,
+  "scene": "晚餐",
+  "dish": "广式鸡肉蔬菜饭",
+  "brand": "煲仔正·广式烧腊",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "price": 28.3,
+  "promo": 0.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 1.4,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "鸡腿肉",
+    "grams": 140
+   },
+   {
+    "name": "青菜",
+    "grams": 100
+   },
+   {
+    "name": "西兰花",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 584,
+   "kcal_low": 530,
+   "kcal_high": 670,
+   "protein": 36.3,
+   "carb": 72.0,
+   "fat": 16.7,
+   "fiber": 3.5,
+   "detail": [
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "鸡腿肉",
+     "grams": 140.0,
+     "kcal": 253
+    },
+    {
+     "name": "青菜",
+     "grams": 100.0,
+     "kcal": 20
+    },
+    {
+     "name": "西兰花",
+     "grams": 60.0,
+     "kcal": 20
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1016",
+  "days_ago": 14,
+  "date": "2026-11-20",
+  "weekday": "周五",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "三文鱼饭",
+  "brand": "渔·刺身丼",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "price": 40.5,
+  "promo": 0.0,
+  "delivery_fee": 3.0,
+  "platform": "美团",
+  "rating": 4.7,
+  "distance_km": 2.8,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "三文鱼",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "牛油果",
+    "grams": 50
+   }
+  ],
+  "nutrition": {
+   "kcal": 608,
+   "kcal_low": 550,
+   "kcal_high": 700,
+   "protein": 31.2,
+   "carb": 66.7,
+   "fat": 23.8,
+   "fiber": 4.1,
+   "detail": [
+    {
+     "name": "三文鱼",
+     "grams": 120.0,
+     "kcal": 250
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "牛油果",
+     "grams": 50.0,
+     "kcal": 80
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1017",
+  "days_ago": 15,
+  "date": "2026-11-19",
+  "weekday": "周四",
+  "hour": 11,
+  "scene": "午餐",
+  "dish": "番茄鸡蛋面",
+  "brand": "家常面馆",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "price": 19.2,
+  "promo": 2.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.7,
+  "distance_km": 1.9,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "面条",
+    "grams": 160
+   },
+   {
+    "name": "番茄",
+    "grams": 100
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 60
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 564,
+   "kcal_low": 510,
+   "kcal_high": 650,
+   "protein": 22.9,
+   "carb": 99.2,
+   "fat": 8.8,
+   "fiber": 4.8,
+   "detail": [
+    {
+     "name": "面条",
+     "grams": 160.0,
+     "kcal": 448
+    },
+    {
+     "name": "番茄",
+     "grams": 100.0,
+     "kcal": 18
+    },
+    {
+     "name": "鸡蛋",
+     "grams": 60.0,
+     "kcal": 86
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1018",
+  "days_ago": 16,
+  "date": "2026-11-18",
+  "weekday": "周三",
+  "hour": 18,
+  "scene": "晚餐",
+  "dish": "冰美式",
+  "brand": "早八咖啡",
+  "cuisine": "其他",
+  "category": "饮品甜品",
+  "price": 13.6,
+  "promo": 5.0,
+  "delivery_fee": 1.0,
+  "platform": "饿了么",
+  "rating": 4.7,
+  "distance_km": 1.2,
+  "spicy": 0,
+  "oil": 0,
+  "salt": 0,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "咖啡",
+    "grams": 350
+   }
+  ],
+  "nutrition": {
+   "kcal": 4,
+   "kcal_low": 0,
+   "kcal_high": 0,
+   "protein": 0.4,
+   "carb": 0.0,
+   "fat": 0.0,
+   "fiber": 0.0,
+   "detail": [
+    {
+     "name": "咖啡",
+     "grams": 350.0,
+     "kcal": 4
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1019",
+  "days_ago": 17,
+  "date": "2026-11-17",
+  "weekday": "周二",
+  "hour": 21,
+  "scene": "夜宵",
+  "dish": "白切鸡饭",
+  "brand": "粤膳坊",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "price": 31.4,
+  "promo": 2.0,
+  "delivery_fee": 0.0,
+  "platform": "饿了么",
+  "rating": 4.6,
+  "distance_km": 1.7,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 160
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   }
+  ],
+  "nutrition": {
+   "kcal": 584,
+   "kcal_low": 530,
+   "kcal_high": 670,
+   "protein": 37.8,
+   "carb": 64.6,
+   "fat": 18.6,
+   "fiber": 1.7,
+   "detail": [
+    {
+     "name": "鸡腿肉",
+     "grams": 160.0,
+     "kcal": 290
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1020",
+  "days_ago": 18,
+  "date": "2026-11-16",
+  "weekday": "周一",
+  "hour": 9,
+  "scene": "早餐",
+  "dish": "鲜虾云吞面",
+  "brand": "深水埗面家",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "price": 21.7,
+  "promo": 3.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.8,
+  "distance_km": 1.3,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "云吞",
+    "grams": 110
+   },
+   {
+    "name": "面条",
+    "grams": 140
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 624,
+   "kcal_low": 560,
+   "kcal_high": 720,
+   "protein": 23.5,
+   "carb": 107.2,
+   "fat": 11.1,
+   "fiber": 4.6,
+   "detail": [
+    {
+     "name": "云吞",
+     "grams": 110.0,
+     "kcal": 220
+    },
+    {
+     "name": "面条",
+     "grams": 140.0,
+     "kcal": 392
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1021",
+  "days_ago": 19,
+  "date": "2026-11-15",
+  "weekday": "周日",
+  "hour": 18,
+  "scene": "晚餐",
+  "dish": "农家小炒肉饭",
+  "brand": "灶台边·湘菜",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 25.8,
+  "promo": 5.0,
+  "delivery_fee": 1.0,
+  "platform": "美团",
+  "rating": 4.4,
+  "distance_km": 2.0,
+  "spicy": 2,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "五花肉",
+    "grams": 90
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 16
+   }
+  ],
+  "nutrition": {
+   "kcal": 897,
+   "kcal_low": 810,
+   "kcal_high": 1030,
+   "protein": 15.1,
+   "carb": 66.2,
+   "fat": 64.6,
+   "fiber": 1.8,
+   "detail": [
+    {
+     "name": "五花肉",
+     "grams": 90.0,
+     "kcal": 457
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 80.0,
+     "kcal": 18
+    },
+    {
+     "name": "食用油",
+     "grams": 16.0,
+     "kcal": 144
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1022",
+  "days_ago": 20,
+  "date": "2026-11-14",
+  "weekday": "周六",
+  "hour": 22,
+  "scene": "夜宵",
+  "dish": "麻辣香锅（小份）",
+  "brand": "嘿辣·麻辣香锅",
+  "cuisine": "川湘菜",
+  "category": "麻辣烫/香锅",
+  "price": 32.6,
+  "promo": 0.0,
+  "delivery_fee": 3.0,
+  "platform": "饿了么",
+  "rating": 4.7,
+  "distance_km": 2.4,
+  "spicy": 3,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "五花肉",
+    "grams": 80
+   },
+   {
+    "name": "土豆",
+    "grams": 90
+   },
+   {
+    "name": "藕片",
+    "grams": 60
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 18
+   }
+  ],
+  "nutrition": {
+   "kcal": 696,
+   "kcal_low": 630,
+   "kcal_high": 800,
+   "protein": 10.7,
+   "carb": 27.3,
+   "fat": 60.8,
+   "fiber": 2.7,
+   "detail": [
+    {
+     "name": "五花肉",
+     "grams": 80.0,
+     "kcal": 406
+    },
+    {
+     "name": "土豆",
+     "grams": 90.0,
+     "kcal": 69
+    },
+    {
+     "name": "藕片",
+     "grams": 60.0,
+     "kcal": 42
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    },
+    {
+     "name": "食用油",
+     "grams": 18.0,
+     "kcal": 162
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1024",
+  "days_ago": 21,
+  "date": "2026-11-13",
+  "weekday": "周五",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "天妇罗乌冬",
+  "brand": "面屋·天妇罗",
+  "cuisine": "日料",
+  "category": "汤面粉面",
+  "price": 26.7,
+  "promo": 8.0,
+  "delivery_fee": 4.0,
+  "platform": "美团",
+  "rating": 4.6,
+  "distance_km": 2.6,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "面条",
+    "grams": 160
+   },
+   {
+    "name": "鱼片",
+    "grams": 60
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 12
+   }
+  ],
+  "nutrition": {
+   "kcal": 634,
+   "kcal_low": 570,
+   "kcal_high": 730,
+   "protein": 25.0,
+   "carb": 94.6,
+   "fat": 17.0,
+   "fiber": 3.9,
+   "detail": [
+    {
+     "name": "面条",
+     "grams": 160.0,
+     "kcal": 448
+    },
+    {
+     "name": "鱼片",
+     "grams": 60.0,
+     "kcal": 66
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    },
+    {
+     "name": "食用油",
+     "grams": 12.0,
+     "kcal": 108
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1023",
+  "days_ago": 21,
+  "date": "2026-11-13",
+  "weekday": "周五",
+  "hour": 20,
+  "scene": "晚餐",
+  "dish": "香辣牛肉盖饭",
+  "brand": "牛味儿·湘式盖码",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 26.9,
+  "promo": 3.0,
+  "delivery_fee": 4.0,
+  "platform": "饿了么",
+  "rating": 4.8,
+  "distance_km": 3.1,
+  "spicy": 3,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 555,
+   "kcal_low": 500,
+   "kcal_high": 640,
+   "protein": 28.8,
+   "carb": 67.4,
+   "fat": 19.2,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 110.0,
+     "kcal": 138
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 60.0,
+     "kcal": 13
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1025",
+  "days_ago": 22,
+  "date": "2026-11-12",
+  "weekday": "周四",
+  "hour": 18,
+  "scene": "晚餐",
+  "dish": "广式鸡肉蔬菜饭",
+  "brand": "煲仔正·广式烧腊",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "price": 29.8,
+  "promo": 8.0,
+  "delivery_fee": 4.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 2.4,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "鸡腿肉",
+    "grams": 140
+   },
+   {
+    "name": "青菜",
+    "grams": 100
+   },
+   {
+    "name": "西兰花",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 584,
+   "kcal_low": 530,
+   "kcal_high": 670,
+   "protein": 36.3,
+   "carb": 72.0,
+   "fat": 16.7,
+   "fiber": 3.5,
+   "detail": [
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "鸡腿肉",
+     "grams": 140.0,
+     "kcal": 253
+    },
+    {
+     "name": "青菜",
+     "grams": 100.0,
+     "kcal": 20
+    },
+    {
+     "name": "西兰花",
+     "grams": 60.0,
+     "kcal": 20
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1026",
+  "days_ago": 23,
+  "date": "2026-11-11",
+  "weekday": "周三",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "鲜虾云吞面",
+  "brand": "深水埗面家",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "price": 23.2,
+  "promo": 8.0,
+  "delivery_fee": 1.0,
+  "platform": "淘宝闪购",
+  "rating": 4.8,
+  "distance_km": 1.2,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "云吞",
+    "grams": 110
+   },
+   {
+    "name": "面条",
+    "grams": 140
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 624,
+   "kcal_low": 560,
+   "kcal_high": 720,
+   "protein": 23.5,
+   "carb": 107.2,
+   "fat": 11.1,
+   "fiber": 4.6,
+   "detail": [
+    {
+     "name": "云吞",
+     "grams": 110.0,
+     "kcal": 220
+    },
+    {
+     "name": "面条",
+     "grams": 140.0,
+     "kcal": 392
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1027",
+  "days_ago": 24,
+  "date": "2026-11-10",
+  "weekday": "周二",
+  "hour": 9,
+  "scene": "早餐",
+  "dish": "牛油果鸡胸沙拉",
+  "brand": "Green Bowl",
+  "cuisine": "轻食",
+  "category": "轻食沙拉",
+  "price": 36.5,
+  "promo": 8.0,
+  "delivery_fee": 4.0,
+  "platform": "淘宝闪购",
+  "rating": 4.7,
+  "distance_km": 1.6,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 1,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "鸡胸肉",
+    "grams": 110
+   },
+   {
+    "name": "牛油果",
+    "grams": 70
+   },
+   {
+    "name": "生菜",
+    "grams": 100
+   },
+   {
+    "name": "玉米",
+    "grams": 50
+   }
+  ],
+  "nutrition": {
+   "kcal": 316,
+   "kcal_low": 280,
+   "kcal_high": 360,
+   "protein": 38.5,
+   "carb": 17.8,
+   "fat": 12.8,
+   "fiber": 7.4,
+   "detail": [
+    {
+     "name": "鸡胸肉",
+     "grams": 110.0,
+     "kcal": 146
+    },
+    {
+     "name": "牛油果",
+     "grams": 70.0,
+     "kcal": 112
+    },
+    {
+     "name": "生菜",
+     "grams": 100.0,
+     "kcal": 15
+    },
+    {
+     "name": "玉米",
+     "grams": 50.0,
+     "kcal": 43
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1028",
+  "days_ago": 25,
+  "date": "2026-11-09",
+  "weekday": "周一",
+  "hour": 21,
+  "scene": "夜宵",
+  "dish": "牛肉拉面",
+  "brand": "兰州·牛肉面",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "price": 23.4,
+  "promo": 2.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.5,
+  "distance_km": 0.9,
+  "spicy": 1,
+  "oil": 1,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 60
+   },
+   {
+    "name": "面条",
+    "grams": 180
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 591,
+   "kcal_low": 530,
+   "kcal_high": 680,
+   "protein": 27.8,
+   "carb": 107.4,
+   "fat": 5.3,
+   "fiber": 4.3,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 60.0,
+     "kcal": 75
+    },
+    {
+     "name": "面条",
+     "grams": 180.0,
+     "kcal": 504
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1029",
+  "days_ago": 26,
+  "date": "2026-11-08",
+  "weekday": "周日",
+  "hour": 14,
+  "scene": "加餐",
+  "dish": "香辣牛肉盖饭",
+  "brand": "牛味儿·湘式盖码",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 25.8,
+  "promo": 3.0,
+  "delivery_fee": 3.0,
+  "platform": "淘宝闪购",
+  "rating": 4.8,
+  "distance_km": 3.0,
+  "spicy": 3,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 555,
+   "kcal_low": 500,
+   "kcal_high": 640,
+   "protein": 28.8,
+   "carb": 67.4,
+   "fat": 19.2,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 110.0,
+     "kcal": 138
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 60.0,
+     "kcal": 13
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1031",
+  "days_ago": 27,
+  "date": "2026-11-07",
+  "weekday": "周六",
+  "hour": 9,
+  "scene": "早餐",
+  "dish": "潮汕猪脚饭",
+  "brand": "卤味铺子",
+  "cuisine": "其他",
+  "category": "烧腊卤味",
+  "price": 28.8,
+  "promo": 5.0,
+  "delivery_fee": 1.0,
+  "platform": "美团",
+  "rating": 4.8,
+  "distance_km": 1.6,
+  "spicy": 1,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "五花肉",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "青菜",
+    "grams": 70
+   }
+  ],
+  "nutrition": {
+   "kcal": 914,
+   "kcal_low": 820,
+   "kcal_high": 1050,
+   "protein": 18.3,
+   "carb": 66.8,
+   "fat": 64.6,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "五花肉",
+     "grams": 120.0,
+     "kcal": 610
+    },
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "青菜",
+     "grams": 70.0,
+     "kcal": 14
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1030",
+  "days_ago": 27,
+  "date": "2026-11-07",
+  "weekday": "周六",
+  "hour": 11,
+  "scene": "午餐",
+  "dish": "广式鸡肉蔬菜饭",
+  "brand": "煲仔正·广式烧腊",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "price": 27.2,
+  "promo": 8.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 2.4,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "鸡腿肉",
+    "grams": 140
+   },
+   {
+    "name": "青菜",
+    "grams": 100
+   },
+   {
+    "name": "西兰花",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 584,
+   "kcal_low": 530,
+   "kcal_high": 670,
+   "protein": 36.3,
+   "carb": 72.0,
+   "fat": 16.7,
+   "fiber": 3.5,
+   "detail": [
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "鸡腿肉",
+     "grams": 140.0,
+     "kcal": 253
+    },
+    {
+     "name": "青菜",
+     "grams": 100.0,
+     "kcal": 20
+    },
+    {
+     "name": "西兰花",
+     "grams": 60.0,
+     "kcal": 20
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1032",
+  "days_ago": 28,
+  "date": "2026-11-06",
+  "weekday": "周五",
+  "hour": 13,
+  "scene": "午餐",
+  "dish": "日式咖喱饭",
+  "brand": "咖喱屋·日式简餐",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "price": 34.1,
+  "promo": 8.0,
+  "delivery_fee": 3.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 2.5,
+  "spicy": 1,
+  "oil": 2,
+  "salt": 2,
+  "sweet": 2,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "土豆",
+    "grams": 80
+   },
+   {
+    "name": "胡萝卜",
+    "grams": 50
+   },
+   {
+    "name": "咖喱酱",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 661,
+   "kcal_low": 600,
+   "kcal_high": 760,
+   "protein": 32.6,
+   "carb": 89.3,
+   "fat": 18.9,
+   "fiber": 3.6,
+   "detail": [
+    {
+     "name": "鸡腿肉",
+     "grams": 120.0,
+     "kcal": 217
+    },
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "土豆",
+     "grams": 80.0,
+     "kcal": 62
+    },
+    {
+     "name": "胡萝卜",
+     "grams": 50.0,
+     "kcal": 20
+    },
+    {
+     "name": "咖喱酱",
+     "grams": 60.0,
+     "kcal": 72
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1033",
+  "days_ago": 29,
+  "date": "2026-11-05",
+  "weekday": "周四",
+  "hour": 13,
+  "scene": "午餐",
+  "dish": "广式鸡肉蔬菜饭",
+  "brand": "煲仔正·广式烧腊",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "price": 28.6,
+  "promo": 0.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 2.3,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "鸡腿肉",
+    "grams": 140
+   },
+   {
+    "name": "青菜",
+    "grams": 100
+   },
+   {
+    "name": "西兰花",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 584,
+   "kcal_low": 530,
+   "kcal_high": 670,
+   "protein": 36.3,
+   "carb": 72.0,
+   "fat": 16.7,
+   "fiber": 3.5,
+   "detail": [
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "鸡腿肉",
+     "grams": 140.0,
+     "kcal": 253
+    },
+    {
+     "name": "青菜",
+     "grams": 100.0,
+     "kcal": 20
+    },
+    {
+     "name": "西兰花",
+     "grams": 60.0,
+     "kcal": 20
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1034",
+  "days_ago": 30,
+  "date": "2026-11-04",
+  "weekday": "周三",
+  "hour": 22,
+  "scene": "夜宵",
+  "dish": "剁椒鱼头饭",
+  "brand": "湘里人家·剁椒",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 30.2,
+  "promo": 5.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.5,
+  "distance_km": 2.8,
+  "spicy": 3,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "鱼片",
+    "grams": 150
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 12
+   }
+  ],
+  "nutrition": {
+   "kcal": 567,
+   "kcal_low": 510,
+   "kcal_high": 650,
+   "protein": 34.4,
+   "carb": 64.6,
+   "fat": 18.9,
+   "fiber": 1.7,
+   "detail": [
+    {
+     "name": "鱼片",
+     "grams": 150.0,
+     "kcal": 165
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    },
+    {
+     "name": "食用油",
+     "grams": 12.0,
+     "kcal": 108
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1035",
+  "days_ago": 31,
+  "date": "2026-11-03",
+  "weekday": "周二",
+  "hour": 11,
+  "scene": "午餐",
+  "dish": "黄焖鸡米饭",
+  "brand": "杨记黄焖鸡",
+  "cuisine": "其他",
+  "category": "盖饭便当",
+  "price": 20.7,
+  "promo": 3.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.6,
+  "distance_km": 1.6,
+  "spicy": 1,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 10
+   }
+  ],
+  "nutrition": {
+   "kcal": 609,
+   "kcal_low": 550,
+   "kcal_high": 700,
+   "protein": 30.2,
+   "carb": 66.5,
+   "fat": 24.1,
+   "fiber": 1.5,
+   "detail": [
+    {
+     "name": "鸡腿肉",
+     "grams": 120.0,
+     "kcal": 217
+    },
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    },
+    {
+     "name": "食用油",
+     "grams": 10.0,
+     "kcal": 90
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1036",
+  "days_ago": 32,
+  "date": "2026-11-02",
+  "weekday": "周一",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "滑蛋牛肉饭",
+  "brand": "粤膳坊",
+  "cuisine": "粤菜",
+  "category": "盖饭便当",
+  "price": 29.9,
+  "promo": 3.0,
+  "delivery_fee": 2.0,
+  "platform": "饿了么",
+  "rating": 4.9,
+  "distance_km": 2.3,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 60
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 514,
+   "kcal_low": 460,
+   "kcal_high": 590,
+   "protein": 36.9,
+   "carb": 66.8,
+   "fat": 11.3,
+   "fiber": 1.4,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 110.0,
+     "kcal": 138
+    },
+    {
+     "name": "鸡蛋",
+     "grams": 60.0,
+     "kcal": 86
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1037",
+  "days_ago": 33,
+  "date": "2026-11-01",
+  "weekday": "周日",
+  "hour": 8,
+  "scene": "早餐",
+  "dish": "牛肉丼",
+  "brand": "牛丼屋",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "price": 25.9,
+  "promo": 3.0,
+  "delivery_fee": 0.0,
+  "platform": "饿了么",
+  "rating": 4.4,
+  "distance_km": 2.7,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 2,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 50
+   }
+  ],
+  "nutrition": {
+   "kcal": 438,
+   "kcal_low": 390,
+   "kcal_high": 500,
+   "protein": 31.0,
+   "carb": 66.1,
+   "fat": 5.7,
+   "fiber": 1.3,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 120.0,
+     "kcal": 150
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青菜",
+     "grams": 50.0,
+     "kcal": 10
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1038",
+  "days_ago": 34,
+  "date": "2026-10-31",
+  "weekday": "周六",
+  "hour": 12,
+  "scene": "午餐",
+  "dish": "牛油果鸡胸沙拉",
+  "brand": "Green Bowl",
+  "cuisine": "轻食",
+  "category": "轻食沙拉",
+  "price": 32.0,
+  "promo": 5.0,
+  "delivery_fee": 4.0,
+  "platform": "美团",
+  "rating": 4.7,
+  "distance_km": 1.1,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 1,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "鸡胸肉",
+    "grams": 110
+   },
+   {
+    "name": "牛油果",
+    "grams": 70
+   },
+   {
+    "name": "生菜",
+    "grams": 100
+   },
+   {
+    "name": "玉米",
+    "grams": 50
+   }
+  ],
+  "nutrition": {
+   "kcal": 316,
+   "kcal_low": 280,
+   "kcal_high": 360,
+   "protein": 38.5,
+   "carb": 17.8,
+   "fat": 12.8,
+   "fiber": 7.4,
+   "detail": [
+    {
+     "name": "鸡胸肉",
+     "grams": 110.0,
+     "kcal": 146
+    },
+    {
+     "name": "牛油果",
+     "grams": 70.0,
+     "kcal": 112
+    },
+    {
+     "name": "生菜",
+     "grams": 100.0,
+     "kcal": 15
+    },
+    {
+     "name": "玉米",
+     "grams": 50.0,
+     "kcal": 43
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1039",
+  "days_ago": 34,
+  "date": "2026-10-31",
+  "weekday": "周六",
+  "hour": 20,
+  "scene": "晚餐",
+  "dish": "农家小炒肉饭",
+  "brand": "灶台边·湘菜",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 24.4,
+  "promo": 3.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.4,
+  "distance_km": 2.4,
+  "spicy": 2,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "五花肉",
+    "grams": 90
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 16
+   }
+  ],
+  "nutrition": {
+   "kcal": 897,
+   "kcal_low": 810,
+   "kcal_high": 1030,
+   "protein": 15.1,
+   "carb": 66.2,
+   "fat": 64.6,
+   "fiber": 1.8,
+   "detail": [
+    {
+     "name": "五花肉",
+     "grams": 90.0,
+     "kcal": 457
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 80.0,
+     "kcal": 18
+    },
+    {
+     "name": "食用油",
+     "grams": 16.0,
+     "kcal": 144
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1040",
+  "days_ago": 35,
+  "date": "2026-10-30",
+  "weekday": "周五",
+  "hour": 16,
+  "scene": "加餐",
+  "dish": "滑蛋牛肉饭",
+  "brand": "粤膳坊",
+  "cuisine": "粤菜",
+  "category": "盖饭便当",
+  "price": 29.5,
+  "promo": 2.0,
+  "delivery_fee": 4.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 2.3,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 60
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 514,
+   "kcal_low": 460,
+   "kcal_high": 590,
+   "protein": 36.9,
+   "carb": 66.8,
+   "fat": 11.3,
+   "fiber": 1.4,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 110.0,
+     "kcal": 138
+    },
+    {
+     "name": "鸡蛋",
+     "grams": 60.0,
+     "kcal": 86
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1041",
+  "days_ago": 36,
+  "date": "2026-10-29",
+  "weekday": "周四",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "照烧鸡排饭",
+  "brand": "鸟烧·日式定食",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "price": 28.5,
+  "promo": 0.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.8,
+  "distance_km": 3.4,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 2,
+  "sweet": 3,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 150
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "西兰花",
+    "grams": 70
+   }
+  ],
+  "nutrition": {
+   "kcal": 574,
+   "kcal_low": 520,
+   "kcal_high": 660,
+   "protein": 36.7,
+   "carb": 67.1,
+   "fat": 17.5,
+   "fiber": 2.5,
+   "detail": [
+    {
+     "name": "鸡腿肉",
+     "grams": 150.0,
+     "kcal": 272
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "西兰花",
+     "grams": 70.0,
+     "kcal": 24
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1042",
+  "days_ago": 37,
+  "date": "2026-10-28",
+  "weekday": "周三",
+  "hour": 21,
+  "scene": "夜宵",
+  "dish": "酸辣粉",
+  "brand": "渝味小吃",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "price": 16.5,
+  "promo": 5.0,
+  "delivery_fee": 4.0,
+  "platform": "美团",
+  "rating": 4.6,
+  "distance_km": 1.0,
+  "spicy": 3,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "米粉",
+    "grams": 130
+   },
+   {
+    "name": "花生酱",
+    "grams": 20
+   },
+   {
+    "name": "青菜",
+    "grams": 50
+   },
+   {
+    "name": "食用油",
+    "grams": 15
+   }
+  ],
+  "nutrition": {
+   "kcal": 717,
+   "kcal_low": 650,
+   "kcal_high": 830,
+   "protein": 14.8,
+   "carb": 106.9,
+   "fat": 25.8,
+   "fiber": 3.1,
+   "detail": [
+    {
+     "name": "米粉",
+     "grams": 130.0,
+     "kcal": 455
+    },
+    {
+     "name": "花生酱",
+     "grams": 20.0,
+     "kcal": 118
+    },
+    {
+     "name": "青菜",
+     "grams": 50.0,
+     "kcal": 10
+    },
+    {
+     "name": "食用油",
+     "grams": 15.0,
+     "kcal": 135
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1043",
+  "days_ago": 38,
+  "date": "2026-10-27",
+  "weekday": "周二",
+  "hour": 9,
+  "scene": "早餐",
+  "dish": "香辣牛肉盖饭",
+  "brand": "牛味儿·湘式盖码",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 28.0,
+  "promo": 8.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.8,
+  "distance_km": 2.8,
+  "spicy": 3,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 555,
+   "kcal_low": 500,
+   "kcal_high": 640,
+   "protein": 28.8,
+   "carb": 67.4,
+   "fat": 19.2,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 110.0,
+     "kcal": 138
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 60.0,
+     "kcal": 13
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1044",
+  "days_ago": 39,
+  "date": "2026-10-26",
+  "weekday": "周一",
+  "hour": 18,
+  "scene": "晚餐",
+  "dish": "广式烧腊饭",
+  "brand": "陈记烧腊",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "price": 26.3,
+  "promo": 5.0,
+  "delivery_fee": 3.0,
+  "platform": "美团",
+  "rating": 4.8,
+  "distance_km": 2.0,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 2,
+  "ingredients": [
+   {
+    "name": "烧腊",
+    "grams": 140
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   }
+  ],
+  "nutrition": {
+   "kcal": 712,
+   "kcal_low": 640,
+   "kcal_high": 820,
+   "protein": 31.5,
+   "carb": 70.0,
+   "fat": 34.6,
+   "fiber": 1.7,
+   "detail": [
+    {
+     "name": "烧腊",
+     "grams": 140.0,
+     "kcal": 406
+    },
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1045",
+  "days_ago": 40,
+  "date": "2026-10-25",
+  "weekday": "周日",
+  "hour": 8,
+  "scene": "早餐",
+  "dish": "酸辣鸡杂饭",
+  "brand": "巷子口·酸辣",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 29.0,
+  "promo": 3.0,
+  "delivery_fee": 2.0,
+  "platform": "淘宝闪购",
+  "rating": 4.3,
+  "distance_km": 3.3,
+  "spicy": 2,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 100
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 70
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 599,
+   "kcal_low": 540,
+   "kcal_high": 690,
+   "protein": 26.3,
+   "carb": 64.3,
+   "fat": 25.9,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "鸡腿肉",
+     "grams": 100.0,
+     "kcal": 181
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青菜",
+     "grams": 70.0,
+     "kcal": 14
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1046",
+  "days_ago": 40,
+  "date": "2026-10-25",
+  "weekday": "周日",
+  "hour": 23,
+  "scene": "夜宵",
+  "dish": "港式煲仔饭",
+  "brand": "煲仔正·广式烧腊",
+  "cuisine": "粤菜",
+  "category": "盖饭便当",
+  "price": 33.0,
+  "promo": 3.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.7,
+  "distance_km": 1.5,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "烧腊",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 260
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 50
+   }
+  ],
+  "nutrition": {
+   "kcal": 708,
+   "kcal_low": 640,
+   "kcal_high": 810,
+   "protein": 33.2,
+   "carb": 72.4,
+   "fat": 32.4,
+   "fiber": 1.7,
+   "detail": [
+    {
+     "name": "烧腊",
+     "grams": 110.0,
+     "kcal": 319
+    },
+    {
+     "name": "米饭",
+     "grams": 260.0,
+     "kcal": 302
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    },
+    {
+     "name": "鸡蛋",
+     "grams": 50.0,
+     "kcal": 72
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1047",
+  "days_ago": 41,
+  "date": "2026-10-24",
+  "weekday": "周六",
+  "hour": 9,
+  "scene": "早餐",
+  "dish": "番茄鸡蛋面",
+  "brand": "家常面馆",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "price": 17.0,
+  "promo": 2.0,
+  "delivery_fee": 2.0,
+  "platform": "饿了么",
+  "rating": 4.7,
+  "distance_km": 1.6,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "面条",
+    "grams": 160
+   },
+   {
+    "name": "番茄",
+    "grams": 100
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 60
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 564,
+   "kcal_low": 510,
+   "kcal_high": 650,
+   "protein": 22.9,
+   "carb": 99.2,
+   "fat": 8.8,
+   "fiber": 4.8,
+   "detail": [
+    {
+     "name": "面条",
+     "grams": 160.0,
+     "kcal": 448
+    },
+    {
+     "name": "番茄",
+     "grams": 100.0,
+     "kcal": 18
+    },
+    {
+     "name": "鸡蛋",
+     "grams": 60.0,
+     "kcal": 86
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1048",
+  "days_ago": 42,
+  "date": "2026-10-23",
+  "weekday": "周五",
+  "hour": 9,
+  "scene": "早餐",
+  "dish": "酸辣鸡杂饭",
+  "brand": "巷子口·酸辣",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 28.4,
+  "promo": 8.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.3,
+  "distance_km": 2.0,
+  "spicy": 2,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 100
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 70
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 599,
+   "kcal_low": 540,
+   "kcal_high": 690,
+   "protein": 26.3,
+   "carb": 64.3,
+   "fat": 25.9,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "鸡腿肉",
+     "grams": 100.0,
+     "kcal": 181
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青菜",
+     "grams": 70.0,
+     "kcal": 14
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1049",
+  "days_ago": 43,
+  "date": "2026-10-22",
+  "weekday": "周四",
+  "hour": 18,
+  "scene": "晚餐",
+  "dish": "港式云吞面",
+  "brand": "深水埗面家",
+  "cuisine": "粤菜",
+  "category": "汤面粉面",
+  "price": 25.5,
+  "promo": 8.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.5,
+  "distance_km": 1.5,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "云吞",
+    "grams": 120
+   },
+   {
+    "name": "面条",
+    "grams": 150
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 672,
+   "kcal_low": 600,
+   "kcal_high": 770,
+   "protein": 25.4,
+   "carb": 115.2,
+   "fat": 12.0,
+   "fiber": 4.9,
+   "detail": [
+    {
+     "name": "云吞",
+     "grams": 120.0,
+     "kcal": 240
+    },
+    {
+     "name": "面条",
+     "grams": 150.0,
+     "kcal": 420
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1050",
+  "days_ago": 44,
+  "date": "2026-10-21",
+  "weekday": "周三",
+  "hour": 20,
+  "scene": "晚餐",
+  "dish": "剁椒鱼头饭",
+  "brand": "湘里人家·剁椒",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 33.9,
+  "promo": 0.0,
+  "delivery_fee": 3.0,
+  "platform": "美团",
+  "rating": 4.5,
+  "distance_km": 2.6,
+  "spicy": 3,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "鱼片",
+    "grams": 150
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 12
+   }
+  ],
+  "nutrition": {
+   "kcal": 567,
+   "kcal_low": 510,
+   "kcal_high": 650,
+   "protein": 34.4,
+   "carb": 64.6,
+   "fat": 18.9,
+   "fiber": 1.7,
+   "detail": [
+    {
+     "name": "鱼片",
+     "grams": 150.0,
+     "kcal": 165
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    },
+    {
+     "name": "食用油",
+     "grams": 12.0,
+     "kcal": 108
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1051",
+  "days_ago": 45,
+  "date": "2026-10-20",
+  "weekday": "周二",
+  "hour": 11,
+  "scene": "午餐",
+  "dish": "农家小炒肉饭",
+  "brand": "灶台边·湘菜",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 23.5,
+  "promo": 8.0,
+  "delivery_fee": 0.0,
+  "platform": "饿了么",
+  "rating": 4.4,
+  "distance_km": 3.0,
+  "spicy": 2,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "五花肉",
+    "grams": 90
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 16
+   }
+  ],
+  "nutrition": {
+   "kcal": 897,
+   "kcal_low": 810,
+   "kcal_high": 1030,
+   "protein": 15.1,
+   "carb": 66.2,
+   "fat": 64.6,
+   "fiber": 1.8,
+   "detail": [
+    {
+     "name": "五花肉",
+     "grams": 90.0,
+     "kcal": 457
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 80.0,
+     "kcal": 18
+    },
+    {
+     "name": "食用油",
+     "grams": 16.0,
+     "kcal": 144
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1052",
+  "days_ago": 46,
+  "date": "2026-10-19",
+  "weekday": "周一",
+  "hour": 18,
+  "scene": "晚餐",
+  "dish": "香辣牛肉盖饭",
+  "brand": "牛味儿·湘式盖码",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 27.5,
+  "promo": 8.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.8,
+  "distance_km": 2.5,
+  "spicy": 3,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 555,
+   "kcal_low": 500,
+   "kcal_high": 640,
+   "protein": 28.8,
+   "carb": 67.4,
+   "fat": 19.2,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 110.0,
+     "kcal": 138
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 60.0,
+     "kcal": 13
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1053",
+  "days_ago": 47,
+  "date": "2026-10-18",
+  "weekday": "周日",
+  "hour": 7,
+  "scene": "早餐",
+  "dish": "水煮肉片饭",
+  "brand": "蜀香源·川菜小炒",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 28.1,
+  "promo": 5.0,
+  "delivery_fee": 2.0,
+  "platform": "饿了么",
+  "rating": 4.6,
+  "distance_km": 2.3,
+  "spicy": 3,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "猪里脊",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 20
+   }
+  ],
+  "nutrition": {
+   "kcal": 643,
+   "kcal_low": 580,
+   "kcal_high": 740,
+   "protein": 29.9,
+   "carb": 68.2,
+   "fat": 27.8,
+   "fiber": 1.7,
+   "detail": [
+    {
+     "name": "猪里脊",
+     "grams": 110.0,
+     "kcal": 157
+    },
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    },
+    {
+     "name": "食用油",
+     "grams": 20.0,
+     "kcal": 180
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1054",
+  "days_ago": 47,
+  "date": "2026-10-18",
+  "weekday": "周日",
+  "hour": 12,
+  "scene": "午餐",
+  "dish": "辣子鸡盖饭",
+  "brand": "渝味小馆",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 31.8,
+  "promo": 5.0,
+  "delivery_fee": 4.0,
+  "platform": "淘宝闪购",
+  "rating": 4.9,
+  "distance_km": 2.1,
+  "spicy": 3,
+  "oil": 3,
+  "salt": 2,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 150
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 50
+   },
+   {
+    "name": "食用油",
+    "grams": 22
+   }
+  ],
+  "nutrition": {
+   "kcal": 759,
+   "kcal_low": 680,
+   "kcal_high": 870,
+   "protein": 35.2,
+   "carb": 64.7,
+   "fat": 39.3,
+   "fiber": 1.4,
+   "detail": [
+    {
+     "name": "鸡腿肉",
+     "grams": 150.0,
+     "kcal": 272
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 50.0,
+     "kcal": 11
+    },
+    {
+     "name": "食用油",
+     "grams": 22.0,
+     "kcal": 198
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1055",
+  "days_ago": 48,
+  "date": "2026-10-17",
+  "weekday": "周六",
+  "hour": 20,
+  "scene": "晚餐",
+  "dish": "日式咖喱饭",
+  "brand": "咖喱屋·日式简餐",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "price": 29.6,
+  "promo": 3.0,
+  "delivery_fee": 1.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 2.3,
+  "spicy": 1,
+  "oil": 2,
+  "salt": 2,
+  "sweet": 2,
+  "ingredients": [
+   {
+    "name": "鸡腿肉",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "土豆",
+    "grams": 80
+   },
+   {
+    "name": "胡萝卜",
+    "grams": 50
+   },
+   {
+    "name": "咖喱酱",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 661,
+   "kcal_low": 600,
+   "kcal_high": 760,
+   "protein": 32.6,
+   "carb": 89.3,
+   "fat": 18.9,
+   "fiber": 3.6,
+   "detail": [
+    {
+     "name": "鸡腿肉",
+     "grams": 120.0,
+     "kcal": 217
+    },
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "土豆",
+     "grams": 80.0,
+     "kcal": 62
+    },
+    {
+     "name": "胡萝卜",
+     "grams": 50.0,
+     "kcal": 20
+    },
+    {
+     "name": "咖喱酱",
+     "grams": 60.0,
+     "kcal": 72
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1056",
+  "days_ago": 49,
+  "date": "2026-10-16",
+  "weekday": "周五",
+  "hour": 15,
+  "scene": "加餐",
+  "dish": "鳗鱼饭",
+  "brand": "鳗鱼专门店",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "price": 42.5,
+  "promo": 5.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 3.1,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 2,
+  "sweet": 3,
+  "ingredients": [
+   {
+    "name": "鳗鱼",
+    "grams": 130
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   }
+  ],
+  "nutrition": {
+   "kcal": 597,
+   "kcal_low": 540,
+   "kcal_high": 690,
+   "protein": 29.9,
+   "carb": 64.8,
+   "fat": 24.2,
+   "fiber": 0.8,
+   "detail": [
+    {
+     "name": "鳗鱼",
+     "grams": 130.0,
+     "kcal": 307
+    },
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1057",
+  "days_ago": 50,
+  "date": "2026-10-15",
+  "weekday": "周四",
+  "hour": 19,
+  "scene": "晚餐",
+  "dish": "全麦鸡胸三明治",
+  "brand": "晨食三明治",
+  "cuisine": "轻食",
+  "category": "轻食沙拉",
+  "price": 17.5,
+  "promo": 0.0,
+  "delivery_fee": 3.0,
+  "platform": "饿了么",
+  "rating": 4.5,
+  "distance_km": 1.3,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "全麦面包",
+    "grams": 90
+   },
+   {
+    "name": "鸡胸肉",
+    "grams": 80
+   },
+   {
+    "name": "生菜",
+    "grams": 40
+   },
+   {
+    "name": "芝士",
+    "grams": 15
+   }
+  ],
+  "nutrition": {
+   "kcal": 383,
+   "kcal_low": 340,
+   "kcal_high": 440,
+   "protein": 37.2,
+   "carb": 41.5,
+   "fat": 8.3,
+   "fiber": 6.8,
+   "detail": [
+    {
+     "name": "全麦面包",
+     "grams": 90.0,
+     "kcal": 221
+    },
+    {
+     "name": "鸡胸肉",
+     "grams": 80.0,
+     "kcal": 106
+    },
+    {
+     "name": "生菜",
+     "grams": 40.0,
+     "kcal": 6
+    },
+    {
+     "name": "芝士",
+     "grams": 15.0,
+     "kcal": 49
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "奶类",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1058",
+  "days_ago": 51,
+  "date": "2026-10-14",
+  "weekday": "周三",
+  "hour": 12,
+  "scene": "午餐",
+  "dish": "广式鸡肉蔬菜饭",
+  "brand": "煲仔正·广式烧腊",
+  "cuisine": "粤菜",
+  "category": "烧腊卤味",
+  "price": 28.0,
+  "promo": 8.0,
+  "delivery_fee": 4.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 1.8,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "鸡腿肉",
+    "grams": 140
+   },
+   {
+    "name": "青菜",
+    "grams": 100
+   },
+   {
+    "name": "西兰花",
+    "grams": 60
+   }
+  ],
+  "nutrition": {
+   "kcal": 584,
+   "kcal_low": 530,
+   "kcal_high": 670,
+   "protein": 36.3,
+   "carb": 72.0,
+   "fat": 16.7,
+   "fiber": 3.5,
+   "detail": [
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "鸡腿肉",
+     "grams": 140.0,
+     "kcal": 253
+    },
+    {
+     "name": "青菜",
+     "grams": 100.0,
+     "kcal": 20
+    },
+    {
+     "name": "西兰花",
+     "grams": 60.0,
+     "kcal": 20
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1059",
+  "days_ago": 52,
+  "date": "2026-10-13",
+  "weekday": "周二",
+  "hour": 23,
+  "scene": "夜宵",
+  "dish": "手抓饼加豆浆",
+  "brand": "早安早餐铺",
+  "cuisine": "其他",
+  "category": "粥品早餐",
+  "price": 11.3,
+  "promo": 0.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.3,
+  "distance_km": 2.4,
+  "spicy": 0,
+  "oil": 3,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "全麦面包",
+    "grams": 80
+   },
+   {
+    "name": "鸡蛋",
+    "grams": 50
+   },
+   {
+    "name": "豆浆",
+    "grams": 300
+   },
+   {
+    "name": "食用油",
+    "grams": 12
+   }
+  ],
+  "nutrition": {
+   "kcal": 469,
+   "kcal_low": 420,
+   "kcal_high": 540,
+   "protein": 22.7,
+   "carb": 40.1,
+   "fat": 24.6,
+   "fiber": 8.9,
+   "detail": [
+    {
+     "name": "全麦面包",
+     "grams": 80.0,
+     "kcal": 197
+    },
+    {
+     "name": "鸡蛋",
+     "grams": 50.0,
+     "kcal": 72
+    },
+    {
+     "name": "豆浆",
+     "grams": 300.0,
+     "kcal": 93
+    },
+    {
+     "name": "食用油",
+     "grams": 12.0,
+     "kcal": 108
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "豆类"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1060",
+  "days_ago": 53,
+  "date": "2026-10-12",
+  "weekday": "周一",
+  "hour": 8,
+  "scene": "早餐",
+  "dish": "三文鱼饭",
+  "brand": "渔·刺身丼",
+  "cuisine": "日料",
+  "category": "日式简餐",
+  "price": 41.8,
+  "promo": 8.0,
+  "delivery_fee": 1.0,
+  "platform": "美团",
+  "rating": 4.7,
+  "distance_km": 2.8,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 2,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "三文鱼",
+    "grams": 120
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "牛油果",
+    "grams": 50
+   }
+  ],
+  "nutrition": {
+   "kcal": 608,
+   "kcal_low": 550,
+   "kcal_high": 700,
+   "protein": 31.2,
+   "carb": 66.7,
+   "fat": 23.8,
+   "fiber": 4.1,
+   "detail": [
+    {
+     "name": "三文鱼",
+     "grams": 120.0,
+     "kcal": 250
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "牛油果",
+     "grams": 50.0,
+     "kcal": 80
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1061",
+  "days_ago": 53,
+  "date": "2026-10-12",
+  "weekday": "周一",
+  "hour": 13,
+  "scene": "午餐",
+  "dish": "天妇罗乌冬",
+  "brand": "面屋·天妇罗",
+  "cuisine": "日料",
+  "category": "汤面粉面",
+  "price": 26.8,
+  "promo": 5.0,
+  "delivery_fee": 3.0,
+  "platform": "美团",
+  "rating": 4.6,
+  "distance_km": 3.1,
+  "spicy": 0,
+  "oil": 2,
+  "salt": 2,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "面条",
+    "grams": 160
+   },
+   {
+    "name": "鱼片",
+    "grams": 60
+   },
+   {
+    "name": "青菜",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 12
+   }
+  ],
+  "nutrition": {
+   "kcal": 634,
+   "kcal_low": 570,
+   "kcal_high": 730,
+   "protein": 25.0,
+   "carb": 94.6,
+   "fat": 17.0,
+   "fiber": 3.9,
+   "detail": [
+    {
+     "name": "面条",
+     "grams": 160.0,
+     "kcal": 448
+    },
+    {
+     "name": "鱼片",
+     "grams": 60.0,
+     "kcal": 66
+    },
+    {
+     "name": "青菜",
+     "grams": 60.0,
+     "kcal": 12
+    },
+    {
+     "name": "食用油",
+     "grams": 12.0,
+     "kcal": 108
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1062",
+  "days_ago": 54,
+  "date": "2026-10-11",
+  "weekday": "周日",
+  "hour": 12,
+  "scene": "午餐",
+  "dish": "水煮肉片饭",
+  "brand": "蜀香源·川菜小炒",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 26.4,
+  "promo": 0.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.6,
+  "distance_km": 1.9,
+  "spicy": 3,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "猪里脊",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 250
+   },
+   {
+    "name": "青菜",
+    "grams": 80
+   },
+   {
+    "name": "食用油",
+    "grams": 20
+   }
+  ],
+  "nutrition": {
+   "kcal": 643,
+   "kcal_low": 580,
+   "kcal_high": 740,
+   "protein": 29.9,
+   "carb": 68.2,
+   "fat": 27.8,
+   "fiber": 1.7,
+   "detail": [
+    {
+     "name": "猪里脊",
+     "grams": 110.0,
+     "kcal": 157
+    },
+    {
+     "name": "米饭",
+     "grams": 250.0,
+     "kcal": 290
+    },
+    {
+     "name": "青菜",
+     "grams": 80.0,
+     "kcal": 16
+    },
+    {
+     "name": "食用油",
+     "grams": 20.0,
+     "kcal": 180
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1063",
+  "days_ago": 55,
+  "date": "2026-10-10",
+  "weekday": "周六",
+  "hour": 20,
+  "scene": "晚餐",
+  "dish": "藜麦虾仁碗",
+  "brand": "Green Bowl",
+  "cuisine": "轻食",
+  "category": "轻食沙拉",
+  "price": 36.2,
+  "promo": 0.0,
+  "delivery_fee": 3.0,
+  "platform": "美团",
+  "rating": 4.9,
+  "distance_km": 1.4,
+  "spicy": 0,
+  "oil": 1,
+  "salt": 1,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "藜麦",
+    "grams": 120
+   },
+   {
+    "name": "鱼片",
+    "grams": 100
+   },
+   {
+    "name": "西兰花",
+    "grams": 80
+   },
+   {
+    "name": "玉米",
+    "grams": 50
+   }
+  ],
+  "nutrition": {
+   "kcal": 622,
+   "kcal_low": 560,
+   "kcal_high": 720,
+   "protein": 38.8,
+   "carb": 92.1,
+   "fat": 12.1,
+   "fiber": 11.9,
+   "detail": [
+    {
+     "name": "藜麦",
+     "grams": 120.0,
+     "kcal": 442
+    },
+    {
+     "name": "鱼片",
+     "grams": 100.0,
+     "kcal": 110
+    },
+    {
+     "name": "西兰花",
+     "grams": 80.0,
+     "kcal": 27
+    },
+    {
+     "name": "玉米",
+     "grams": 50.0,
+     "kcal": 43
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1064",
+  "days_ago": 56,
+  "date": "2026-10-09",
+  "weekday": "周五",
+  "hour": 9,
+  "scene": "早餐",
+  "dish": "香辣牛肉盖饭",
+  "brand": "牛味儿·湘式盖码",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 25.1,
+  "promo": 5.0,
+  "delivery_fee": 0.0,
+  "platform": "饿了么",
+  "rating": 4.8,
+  "distance_km": 1.9,
+  "spicy": 3,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 555,
+   "kcal_low": 500,
+   "kcal_high": 640,
+   "protein": 28.8,
+   "carb": 67.4,
+   "fat": 19.2,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 110.0,
+     "kcal": 138
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 60.0,
+     "kcal": 13
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1065",
+  "days_ago": 57,
+  "date": "2026-10-08",
+  "weekday": "周四",
+  "hour": 8,
+  "scene": "早餐",
+  "dish": "香辣牛肉盖饭",
+  "brand": "牛味儿·湘式盖码",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 27.8,
+  "promo": 2.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.8,
+  "distance_km": 3.1,
+  "spicy": 3,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 555,
+   "kcal_low": 500,
+   "kcal_high": 640,
+   "protein": 28.8,
+   "carb": 67.4,
+   "fat": 19.2,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 110.0,
+     "kcal": 138
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 60.0,
+     "kcal": 13
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1066",
+  "days_ago": 58,
+  "date": "2026-10-07",
+  "weekday": "周三",
+  "hour": 9,
+  "scene": "早餐",
+  "dish": "香辣牛肉盖饭",
+  "brand": "牛味儿·湘式盖码",
+  "cuisine": "川湘菜",
+  "category": "盖饭便当",
+  "price": 24.7,
+  "promo": 5.0,
+  "delivery_fee": 0.0,
+  "platform": "美团",
+  "rating": 4.8,
+  "distance_km": 2.4,
+  "spicy": 3,
+  "oil": 2,
+  "salt": 3,
+  "sweet": 0,
+  "ingredients": [
+   {
+    "name": "牛肉",
+    "grams": 110
+   },
+   {
+    "name": "米饭",
+    "grams": 240
+   },
+   {
+    "name": "青椒",
+    "grams": 60
+   },
+   {
+    "name": "食用油",
+    "grams": 14
+   }
+  ],
+  "nutrition": {
+   "kcal": 555,
+   "kcal_low": 500,
+   "kcal_high": 640,
+   "protein": 28.8,
+   "carb": 67.4,
+   "fat": 19.2,
+   "fiber": 1.6,
+   "detail": [
+    {
+     "name": "牛肉",
+     "grams": 110.0,
+     "kcal": 138
+    },
+    {
+     "name": "米饭",
+     "grams": 240.0,
+     "kcal": 278
+    },
+    {
+     "name": "青椒",
+     "grams": 60.0,
+     "kcal": 13
+    },
+    {
+     "name": "食用油",
+     "grams": 14.0,
+     "kcal": 126
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "肉蛋类",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ },
+ {
+  "order_id": "MO1067",
+  "days_ago": 59,
+  "date": "2026-10-06",
+  "weekday": "周二",
+  "hour": 15,
+  "scene": "加餐",
+  "dish": "酸辣粉",
+  "brand": "渝味小吃",
+  "cuisine": "粉面",
+  "category": "汤面粉面",
+  "price": 15.0,
+  "promo": 8.0,
+  "delivery_fee": 2.0,
+  "platform": "美团",
+  "rating": 4.6,
+  "distance_km": 1.2,
+  "spicy": 3,
+  "oil": 3,
+  "salt": 3,
+  "sweet": 1,
+  "ingredients": [
+   {
+    "name": "米粉",
+    "grams": 130
+   },
+   {
+    "name": "花生酱",
+    "grams": 20
+   },
+   {
+    "name": "青菜",
+    "grams": 50
+   },
+   {
+    "name": "食用油",
+    "grams": 15
+   }
+  ],
+  "nutrition": {
+   "kcal": 717,
+   "kcal_low": 650,
+   "kcal_high": 830,
+   "protein": 14.8,
+   "carb": 106.9,
+   "fat": 25.8,
+   "fiber": 3.1,
+   "detail": [
+    {
+     "name": "米粉",
+     "grams": 130.0,
+     "kcal": 455
+    },
+    {
+     "name": "花生酱",
+     "grams": 20.0,
+     "kcal": 118
+    },
+    {
+     "name": "青菜",
+     "grams": 50.0,
+     "kcal": 10
+    },
+    {
+     "name": "食用油",
+     "grams": 15.0,
+     "kcal": 135
+    }
+   ],
+   "method": "ingredient_template"
+  },
+  "categories": [
+   "主食",
+   "蔬菜"
+  ],
+  "payment": "mock"
+ }
+]

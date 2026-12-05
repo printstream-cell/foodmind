@@ -1,0 +1,1262 @@
+{
+ "D01": {
+  "美团": {
+   "item_price": 14.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 14,
+   "matched": true,
+   "match_key": "早八咖啡|冰美式|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 14.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 18,
+   "matched": true,
+   "match_key": "早八咖啡|冰美式|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 14.0,
+   "discount": 3.0,
+   "delivery_fee": 1.0,
+   "packaging_fee": 1.0,
+   "eta_min": 16,
+   "matched": true,
+   "match_key": "早八咖啡|冰美式|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D02": {
+  "美团": {
+   "item_price": 13.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 15,
+   "matched": true,
+   "match_key": "早安早餐铺|手抓饼加豆浆|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 13.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 19,
+   "matched": true,
+   "match_key": "早安早餐铺|手抓饼加豆浆|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 13.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 17,
+   "matched": true,
+   "match_key": "早安早餐铺|手抓饼加豆浆|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D03": {
+  "美团": {
+   "item_price": 20.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 18,
+   "matched": true,
+   "match_key": "晨食三明治|全麦鸡胸三明治|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 20.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 22,
+   "matched": true,
+   "match_key": "晨食三明治|全麦鸡胸三明治|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 20.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 20,
+   "matched": true,
+   "match_key": "晨食三明治|全麦鸡胸三明治|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D04": {
+  "美团": {
+   "item_price": 18.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 20,
+   "matched": true,
+   "match_key": "粥全粥到|皮蛋瘦肉粥套餐|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 18.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 24,
+   "matched": true,
+   "match_key": "粥全粥到|皮蛋瘦肉粥套餐|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 18.0,
+   "discount": 2.0,
+   "delivery_fee": 1.0,
+   "packaging_fee": 1.0,
+   "eta_min": 22,
+   "matched": true,
+   "match_key": "粥全粥到|皮蛋瘦肉粥套餐|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D05": {
+  "美团": {
+   "item_price": 19.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 22,
+   "matched": true,
+   "match_key": "家常面馆|番茄鸡蛋面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 19.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 26,
+   "matched": true,
+   "match_key": "家常面馆|番茄鸡蛋面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 19.0,
+   "discount": 2.0,
+   "delivery_fee": 1.0,
+   "packaging_fee": 1.0,
+   "eta_min": 24,
+   "matched": true,
+   "match_key": "家常面馆|番茄鸡蛋面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D06": {
+  "美团": {
+   "item_price": 30.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 22,
+   "matched": true,
+   "match_key": "粤膳坊|滑蛋牛肉饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 30.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 26,
+   "matched": true,
+   "match_key": "粤膳坊|滑蛋牛肉饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 30.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 24,
+   "matched": true,
+   "match_key": "粤膳坊|滑蛋牛肉饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D07": {
+  "美团": {
+   "item_price": 30.0,
+   "discount": 3.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 25,
+   "matched": true,
+   "match_key": "轻食研习社|鸡胸肉杂粮轻食|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 30.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 29,
+   "matched": true,
+   "match_key": "轻食研习社|鸡胸肉杂粮轻食|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 30.0,
+   "discount": 2.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 27,
+   "matched": true,
+   "match_key": "轻食研习社|鸡胸肉杂粮轻食|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D08": {
+  "美团": {
+   "item_price": 17.0,
+   "discount": 3.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 20,
+   "matched": true,
+   "match_key": "渝味小吃|酸辣粉|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 17.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 24,
+   "matched": true,
+   "match_key": "渝味小吃|酸辣粉|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 17.0,
+   "discount": 2.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 22,
+   "matched": true,
+   "match_key": "渝味小吃|酸辣粉|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D09": {
+  "美团": {
+   "item_price": 27.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 25,
+   "matched": true,
+   "match_key": "牛味儿·湘式盖码|香辣牛肉盖饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 27.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 29,
+   "matched": true,
+   "match_key": "牛味儿·湘式盖码|香辣牛肉盖饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 27.0,
+   "discount": 2.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 27,
+   "matched": true,
+   "match_key": "牛味儿·湘式盖码|香辣牛肉盖饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D10": {
+  "美团": {
+   "item_price": 29.0,
+   "discount": 5.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 24,
+   "matched": true,
+   "match_key": "陈记烧腊|广式烧腊饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 29.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 28,
+   "matched": true,
+   "match_key": "陈记烧腊|广式烧腊饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 29.0,
+   "discount": 3.0,
+   "delivery_fee": 1.0,
+   "packaging_fee": 1.0,
+   "eta_min": 26,
+   "matched": true,
+   "match_key": "陈记烧腊|广式烧腊饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D11": {
+  "美团": {
+   "item_price": 35.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 28,
+   "matched": true,
+   "match_key": "Green Bowl|牛油果鸡胸沙拉|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 35.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 32,
+   "matched": true,
+   "match_key": "Green Bowl|牛油果鸡胸沙拉|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 35.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "Green Bowl|牛油果鸡胸沙拉|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D12": {
+  "美团": {
+   "item_price": 37.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "Green Bowl|藜麦虾仁碗|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 37.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 34,
+   "matched": true,
+   "match_key": "Green Bowl|藜麦虾仁碗|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 37.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 32,
+   "matched": true,
+   "match_key": "Green Bowl|藜麦虾仁碗|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D13": {
+  "美团": {
+   "item_price": 29.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 24,
+   "matched": true,
+   "match_key": "牛丼屋|牛肉丼|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 29.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 28,
+   "matched": true,
+   "match_key": "牛丼屋|牛肉丼|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 29.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 26,
+   "matched": true,
+   "match_key": "牛丼屋|牛肉丼|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D14": {
+  "美团": {
+   "item_price": 23.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 26,
+   "matched": true,
+   "match_key": "杨记黄焖鸡|黄焖鸡米饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 23.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "杨记黄焖鸡|黄焖鸡米饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 23.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 28,
+   "matched": true,
+   "match_key": "杨记黄焖鸡|黄焖鸡米饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D15": {
+  "美团": {
+   "item_price": 28.8,
+   "discount": 5.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 26,
+   "matched": true,
+   "match_key": "煲仔正·广式烧腊|广式鸡肉蔬菜饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 28.8,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "煲仔正·广式烧腊|广式鸡肉蔬菜饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 28.8,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 28,
+   "matched": true,
+   "match_key": "煲仔正·广式烧腊|广式鸡肉蔬菜饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D16": {
+  "美团": {
+   "item_price": 35.0,
+   "discount": 3.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 32,
+   "matched": true,
+   "match_key": "煲仔正·广式烧腊|港式煲仔饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 35.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 36,
+   "matched": true,
+   "match_key": "煲仔正·广式烧腊|港式煲仔饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 35.0,
+   "discount": 2.0,
+   "delivery_fee": 1.0,
+   "packaging_fee": 1.0,
+   "eta_min": 34,
+   "matched": true,
+   "match_key": "煲仔正·广式烧腊|港式煲仔饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D17": {
+  "美团": {
+   "item_price": 28.0,
+   "discount": 3.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 27,
+   "matched": true,
+   "match_key": "巷子口·酸辣|酸辣鸡杂饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 28.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 31,
+   "matched": true,
+   "match_key": "巷子口·酸辣|酸辣鸡杂饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 28.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 29,
+   "matched": true,
+   "match_key": "巷子口·酸辣|酸辣鸡杂饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D18": {
+  "美团": {
+   "item_price": 25.0,
+   "discount": 3.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 26,
+   "matched": true,
+   "match_key": "兰州·牛肉面|牛肉拉面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 25.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "兰州·牛肉面|牛肉拉面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 25.0,
+   "discount": 2.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 28,
+   "matched": true,
+   "match_key": "兰州·牛肉面|牛肉拉面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D19": {
+  "美团": {
+   "item_price": 31.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 27,
+   "matched": true,
+   "match_key": "鸟烧·日式定食|照烧鸡排饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 31.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 31,
+   "matched": true,
+   "match_key": "鸟烧·日式定食|照烧鸡排饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 31.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 29,
+   "matched": true,
+   "match_key": "鸟烧·日式定食|照烧鸡排饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D20": {
+  "美团": {
+   "item_price": 32.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 29,
+   "matched": true,
+   "match_key": "渝味小馆|辣子鸡盖饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 32.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 33,
+   "matched": true,
+   "match_key": "渝味小馆|辣子鸡盖饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 32.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 31,
+   "matched": true,
+   "match_key": "渝味小馆|辣子鸡盖饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D21": {
+  "美团": {
+   "item_price": 34.0,
+   "discount": 3.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 27,
+   "matched": true,
+   "match_key": "脆皮炸鸡|炸鸡汉堡套餐|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 34.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 31,
+   "matched": true,
+   "match_key": "脆皮炸鸡|炸鸡汉堡套餐|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 34.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 29,
+   "matched": true,
+   "match_key": "脆皮炸鸡|炸鸡汉堡套餐|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D22": {
+  "美团": {
+   "item_price": 21.0,
+   "discount": 5.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 27,
+   "matched": true,
+   "match_key": "阿婆米粉|桂林米粉|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 21.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 31,
+   "matched": true,
+   "match_key": "阿婆米粉|桂林米粉|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 21.0,
+   "discount": 3.0,
+   "delivery_fee": 1.0,
+   "packaging_fee": 1.0,
+   "eta_min": 29,
+   "matched": true,
+   "match_key": "阿婆米粉|桂林米粉|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D23": {
+  "美团": {
+   "item_price": 31.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "粤膳坊|白切鸡饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 31.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 34,
+   "matched": true,
+   "match_key": "粤膳坊|白切鸡饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 31.0,
+   "discount": 2.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 32,
+   "matched": true,
+   "match_key": "粤膳坊|白切鸡饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D24": {
+  "美团": {
+   "item_price": 27.0,
+   "discount": 5.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 29,
+   "matched": true,
+   "match_key": "面屋·天妇罗|天妇罗乌冬|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 27.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 33,
+   "matched": true,
+   "match_key": "面屋·天妇罗|天妇罗乌冬|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 27.0,
+   "discount": 3.0,
+   "delivery_fee": 1.0,
+   "packaging_fee": 1.0,
+   "eta_min": 31,
+   "matched": true,
+   "match_key": "面屋·天妇罗|天妇罗乌冬|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D25": {
+  "美团": {
+   "item_price": 26.0,
+   "discount": 5.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 28,
+   "matched": true,
+   "match_key": "灶台边·湘菜|农家小炒肉饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 26.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 32,
+   "matched": true,
+   "match_key": "灶台边·湘菜|农家小炒肉饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 26.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "灶台边·湘菜|农家小炒肉饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D26": {
+  "美团": {
+   "item_price": 29.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "首尔食堂|韩式拌饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 29.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 34,
+   "matched": true,
+   "match_key": "首尔食堂|韩式拌饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 29.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 32,
+   "matched": true,
+   "match_key": "首尔食堂|韩式拌饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D27": {
+  "美团": {
+   "item_price": 25.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 28,
+   "matched": true,
+   "match_key": "深水埗面家|港式云吞面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 25.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 32,
+   "matched": true,
+   "match_key": "深水埗面家|港式云吞面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 25.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "深水埗面家|港式云吞面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D28": {
+  "美团": {
+   "item_price": 23.0,
+   "discount": 5.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 28,
+   "matched": true,
+   "match_key": "深水埗面家|鲜虾云吞面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 23.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 32,
+   "matched": true,
+   "match_key": "深水埗面家|鲜虾云吞面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 23.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "深水埗面家|鲜虾云吞面|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D29": {
+  "美团": {
+   "item_price": 33.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 31,
+   "matched": true,
+   "match_key": "咖喱屋·日式简餐|日式咖喱饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 33.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 35,
+   "matched": true,
+   "match_key": "咖喱屋·日式简餐|日式咖喱饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 33.0,
+   "discount": 2.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 33,
+   "matched": true,
+   "match_key": "咖喱屋·日式简餐|日式咖喱饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D30": {
+  "美团": {
+   "item_price": 30.0,
+   "discount": 5.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 31,
+   "matched": true,
+   "match_key": "卤味铺子|潮汕猪脚饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 30.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 35,
+   "matched": true,
+   "match_key": "卤味铺子|潮汕猪脚饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 30.0,
+   "discount": 2.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 33,
+   "matched": true,
+   "match_key": "卤味铺子|潮汕猪脚饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D31": {
+  "美团": {
+   "item_price": 29.0,
+   "discount": 5.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 30,
+   "matched": true,
+   "match_key": "蜀香源·川菜小炒|水煮肉片饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 29.0,
+   "discount": 4.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 34,
+   "matched": true,
+   "match_key": "蜀香源·川菜小炒|水煮肉片饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 29.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 32,
+   "matched": true,
+   "match_key": "蜀香源·川菜小炒|水煮肉片饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D32": {
+  "美团": {
+   "item_price": 36.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 34,
+   "matched": true,
+   "match_key": "嘿辣·麻辣香锅|麻辣香锅（小份）|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 36.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 38,
+   "matched": true,
+   "match_key": "嘿辣·麻辣香锅|麻辣香锅（小份）|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 36.0,
+   "discount": 3.0,
+   "delivery_fee": 1.0,
+   "packaging_fee": 1.0,
+   "eta_min": 36,
+   "matched": true,
+   "match_key": "嘿辣·麻辣香锅|麻辣香锅（小份）|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D33": {
+  "美团": {
+   "item_price": 39.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 35,
+   "matched": true,
+   "match_key": "夜宵烧烤档|香辣烤串拼盘|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 39.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 39,
+   "matched": true,
+   "match_key": "夜宵烧烤档|香辣烤串拼盘|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 39.0,
+   "discount": 3.0,
+   "delivery_fee": 1.0,
+   "packaging_fee": 1.0,
+   "eta_min": 37,
+   "matched": true,
+   "match_key": "夜宵烧烤档|香辣烤串拼盘|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D34": {
+  "美团": {
+   "item_price": 41.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 35,
+   "matched": true,
+   "match_key": "渔·刺身丼|三文鱼饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 41.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 39,
+   "matched": true,
+   "match_key": "渔·刺身丼|三文鱼饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 41.0,
+   "discount": 3.0,
+   "delivery_fee": 1.0,
+   "packaging_fee": 1.0,
+   "eta_min": 37,
+   "matched": true,
+   "match_key": "渔·刺身丼|三文鱼饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D35": {
+  "美团": {
+   "item_price": 33.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 36,
+   "matched": true,
+   "match_key": "湘里人家·剁椒|剁椒鱼头饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 33.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 40,
+   "matched": true,
+   "match_key": "湘里人家·剁椒|剁椒鱼头饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 33.0,
+   "discount": 3.0,
+   "delivery_fee": 2.0,
+   "packaging_fee": 1.0,
+   "eta_min": 38,
+   "matched": true,
+   "match_key": "湘里人家·剁椒|剁椒鱼头饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ },
+ "D36": {
+  "美团": {
+   "item_price": 45.0,
+   "discount": 5.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 38,
+   "matched": true,
+   "match_key": "鳗鱼专门店|鳗鱼饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "淘宝闪购": {
+   "item_price": 45.0,
+   "discount": 6.0,
+   "delivery_fee": 0.0,
+   "packaging_fee": 1.0,
+   "eta_min": 42,
+   "matched": true,
+   "match_key": "鳗鱼专门店|鳗鱼饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  },
+  "京东外卖": {
+   "item_price": 45.0,
+   "discount": 3.0,
+   "delivery_fee": 3.0,
+   "packaging_fee": 1.0,
+   "eta_min": 40,
+   "matched": true,
+   "match_key": "鳗鱼专门店|鳗鱼饭|标准份|1",
+   "source": "mock",
+   "captured_at": "2026-12-04T12:00:00+08:00"
+  }
+ }
+}
