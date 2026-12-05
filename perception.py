@@ -121,8 +121,8 @@ def active_session() -> dict:
         "dishes": dishes,
         "log": log,
         "media": {
-            "gif": str(BASE / "docs" / "media" / "active_session.gif"),
-            "video": str(BASE / "docs" / "media" / "active_session.webm"),
+            "gif": str(BASE / "submission" / "media" / "active_session.gif"),
+            "video": str(BASE / "submission" / "media" / "active_session.webm"),
         },
         "note": raw["session"]["note"],
     }

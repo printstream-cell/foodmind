@@ -1,7 +1,7 @@
 """录一段真实的演示视频：Playwright 操作页面 + 中文 TTS 旁白 + 独立字幕带。
 
 前置：`streamlit run app.py --server.port 8501` 已在跑。
-运行：python3 scripts/make_demo_video.py [--silent] [--out docs/media/demo.mp4]
+运行：python3 scripts/make_demo_video.py [--silent] [--out submission/media/demo_en.mp4]
 
 成片结构
     上部 1280×800 为真实录屏（1440×900 渲染后等比缩放，不裁切内容）
@@ -280,7 +280,7 @@ def main() -> int:
     silent = "--silent" in sys.argv
     out_arg = next((sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == "--out"), None)
     default_name = "demo_en.mp4" if LANG == "en" else "demo.mp4"
-    out = Path(out_arg) if out_arg else BASE / "docs" / "media" / default_name
+    out = Path(out_arg) if out_arg else BASE / "submission" / "media" / default_name
     out.parent.mkdir(parents=True, exist_ok=True)
 
     print("① 合成旁白…")
@@ -352,9 +352,9 @@ def main() -> int:
                           "duration": round(d, 2)}
                          for s, d, t in zip(SEGMENTS, durations, marks)]}
     meta_name = "demo_en.json" if LANG == "en" else "demo.json"
-    (BASE / "docs" / "media" / meta_name).write_text(
+    (BASE / "submission" / "media" / meta_name).write_text(
         json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"   ✅ docs/media/{meta_name}（章节时间轴）")
+    print(f"   ✅ submission/media/{meta_name}（章节时间轴）")
     return 0
 
 

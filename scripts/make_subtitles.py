@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate bilingual subtitles for the demo video.
 
-Reads the recorded segment timeline (docs/media/demo_en.json) and a
+Reads the recorded segment timeline (submission/media/demo_en.json) and a
 hand-written sentence-level translation table, then writes SRF/SRT/VTT
-files into docs/media. Every cue is derived from the same table, so the
+files into submission/media. Every cue is derived from the same table, so the
 subtitle files and the written script can never drift apart.
 """
 from __future__ import annotations
@@ -12,7 +12,7 @@ import json
 import pathlib
 
 BASE = pathlib.Path(__file__).resolve().parent.parent
-MEDIA = BASE / "docs" / "media"
+MEDIA = BASE / "submission" / "media"
 
 # (english, chinese) — one row per spoken sentence, grouped per video segment.
 # Segment boundaries and durations come from the recording, never from this file.

@@ -10,7 +10,7 @@ streamlit run app.py
 1. 侧边栏点「重置全部演示数据」——保证偏好从 60% 起步，反馈记录为 0。
 2. 确认页面停在 Step 1，输入框里是默认那句需求；语音页签的预置音频能播放（0:09）。
 3. 浏览器缩放 100%，窗口高度 ≥ 900px（否则会看不到完整卡片）。
-4. 网络不便时把 `docs/media/active_session.gif` 单独打开作备用——它就是 Step 3 的回放动图。
+4. 网络不便时把 `submission/media/active_session.gif` 单独打开作备用——它就是 Step 3 的回放动图。
 
 ---
 

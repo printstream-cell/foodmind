@@ -65,8 +65,8 @@ skill/SKILL.md         OpenClaw skill manifest
 selftest.py            28 assertions over the whole pipeline
 scripts/               seed data, perception assets, screenshots, demo video, push
 data/                  68 orders, 36 candidates, 3×36 quotes, 2 perception sessions
-docs/                  screenshots, replay GIF/webm, narrated demo MP4
-submission/            landing page, deck, video, this file
+submission/            landing page, deck, this file
+submission/media/      screenshots, replay GIF, narrated demo MP4, subtitles
 ```
 
 Reproduce in three commands:
@@ -90,10 +90,10 @@ from a browser or exported to PDF with the browser's print dialog.
 
 ## 3. Demo video
 
-`docs/media/demo_en.mp4` (also `submission/media/demo_en.mp4`).
+`submission/media/demo_en.mp4`.
 
 - 2 min 13 s, 1280×904 — full UI frame on top, caption band below, Chinese-free narration in English
-- Eight chapters, timestamps in `docs/media/demo_en.json`, mirrored in the landing page player
+- Eight chapters, timestamps in `submission/media/demo_en.json`, mirrored in the landing page player
 - Recorded from the running app with Playwright; narration synthesised locally; frames composited with ffmpeg
 - Chapter starts: 1.4 · 10.8 · 30.0 · 50.3 · 71.3 · 89.0 · 105.5 · 118.3
 
@@ -106,10 +106,10 @@ script and the subtitle files cannot drift apart:
 
 | File | Content |
 | --- | --- |
-| `docs/media/demo_en.srt` | English only, 25 cues |
-| `docs/media/demo_zh.srt` | Chinese only, 25 cues |
-| `docs/media/demo_bilingual.srt` | English above Chinese |
-| `docs/media/demo_bilingual.vtt` | WebVTT, also attached to the player in the landing page |
+| `submission/media/demo_en.srt` | English only, 25 cues |
+| `submission/media/demo_zh.srt` | Chinese only, 25 cues |
+| `submission/media/demo_bilingual.srt` | English above Chinese |
+| `submission/media/demo_bilingual.vtt` | WebVTT, also attached to the player in the landing page |
 
 ## Publishing
 

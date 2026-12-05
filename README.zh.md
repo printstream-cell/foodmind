@@ -59,9 +59,8 @@ foodmind/
 ├── assets/
 │   ├── screens/            # 6 张仿真美团界面（带「仿真界面」水印）
 │   └── voice/              # 预置语音 query_demo.wav（本地 TTS 生成，9 秒）
-├── docs/
-│   ├── media/              # 采集回放 active_session.gif / .webm
-│   └── screenshots/        # 六步截图（含语音输入、伴随感知两张补充图）
+├── submission/             # 英文案例页 + Deck（静态，可离线打开）
+│   └── media/              # 六步截图、采集回放 GIF、演示视频、双语字幕
 ├── scripts/
 │   ├── seed_data.py         # 重新生成 data/orders|restaurants|prices
 │   ├── build_perception_assets.py  # 生成仿真界面、采集会话、回放动图/视频
@@ -133,7 +132,7 @@ Step 3 的两条通路不是同一个东西的两种皮肤，它们解决不同�
 | 定位 | 决策前补齐关键字段 | 决策前扩大候选面 |
 
 Demo 中的主动感知是**预先录制的采集会话**（仿真界面 + 模拟设备），不是实时真机操作；
-页面用 9 秒回放动图（`docs/media/active_session.gif`）+ 会话时间线 + 逐屏截图呈现，
+页面用 9 秒回放动图（`submission/media/active_session.gif`）+ 会话时间线 + 逐屏截图呈现，
 每张仿真界面上都打了「仿真界面」水印，采集会话 JSON 里也写明 `driver` 与 `note`。
 `vision` 通路配置视觉模型后，上传真实截图即为真实解析。
 

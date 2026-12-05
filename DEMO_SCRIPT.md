@@ -13,7 +13,7 @@ streamlit run app.py
 2. Make sure you are on Step 1 with the default query in the box, and that the preset clip in the
    voice tab plays (0:09).
 3. Browser zoom 100%, window height ≥ 900 px, otherwise full cards are cut off.
-4. If the room has no network, open `docs/media/active_session.gif` separately as a backup — it is
+4. If the room has no network, open `submission/media/active_session.gif` separately as a backup — it is
    the Step 3 replay.
 
 ---

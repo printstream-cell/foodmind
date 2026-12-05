@@ -2,8 +2,8 @@
 1. 仿真外卖 App 界面截图（6 屏）      → assets/screens/
 2. 主动感知采集会话数据（步骤/坐标/耗时/抽取结果） → data/meituan_session.json
 3. 伴随感知读屏事件流（零散、字段不全）            → data/ambient_events.json
-4. 采集过程回放视频（webm，Playwright 录制）      → docs/media/active_session.webm
-5. 同名 GIF（PIL 合成，任何浏览器都能播）          → docs/media/active_session.gif
+4. 采集过程回放视频（webm，Playwright 录制）      → submission/media/active_session.webm
+5. 同名 GIF（PIL 合成，任何浏览器都能播）          → submission/media/active_session.gif
 
 运行: python3 scripts/build_perception_assets.py
 说明: 界面为自绘仿真页，不含真实美团素材；会话数据为预先录制的模拟采集，非实时真机操作。
@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw, ImageFont
 BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE))
 SCREENS = BASE / "assets" / "screens"
-MEDIA = BASE / "docs" / "media"
+MEDIA = BASE / "submission" / "media"
 DATA = BASE / "data"
 
 FONT_PATH = "/System/Library/Fonts/Hiragino Sans GB.ttc"

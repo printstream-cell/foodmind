@@ -65,10 +65,8 @@ foodmind/
 ├── assets/
 │   ├── screens/              # 6 simulated delivery-app screens, watermarked
 │   └── voice/                # preset query clip (local TTS, 9 s)
-├── docs/
-│   ├── media/                # capture replay GIF / WebM, demo video (MP4)
-│   └── screenshots/          # six-step screenshots
 ├── submission/               # English case page + pitch deck (static, self-contained)
+│   └── media/                # screenshots, replay GIF, demo video (MP4), subtitles
 ├── scripts/                  # seed data, perception assets, UI test, screenshots, video
 ├── selftest.py               # end-to-end algorithm self-test
 └── foodmind.db               # SQLite: preferences / feedback / recorded meals
@@ -136,7 +134,7 @@ Step 3's two paths are not the same thing twice — they solve different problem
 | Role | Completes key fields before deciding | Widens the pool before deciding |
 
 The active path in this demo is a **pre-recorded capture session** (simulated screens, simulated
-device), not live phone control. The UI shows a 9-second replay (`docs/media/active_session.gif`), a
+device), not live phone control. The UI shows a 9-second replay (`submission/media/active_session.gif`), a
 session timeline, and per-screen screenshots; every simulated screen carries a watermark and the
 session JSON states its `driver` and `note`. The `vision` path is genuine once a vision model is
 configured and you upload a real screenshot.
@@ -237,10 +235,11 @@ falls back to a boxed glyph.
 
 - `submission/index.html` — English case page (what it does, formulas, dual perception, video, screenshots, boundaries)
 - `submission/deck.html` — 12-slide English pitch deck (arrow keys / F for fullscreen)
-- `docs/media/demo_en.mp4` — 2:13 walkthrough, English narration and captions
-- `docs/media/demo.mp4` — same walkthrough with Chinese narration
+- `submission/media/demo_en.mp4` — 2:13 walkthrough, English narration and captions
+  (the earlier Chinese-narration cut is not shipped: it was recorded before the date
+  re-anchor fix and showed an empty "today"; use `demo_zh.srt` with the English video instead)
 - `DEMO_SCRIPT.md` — 2.5–3 minute live demo script (English); `DEMO_SCRIPT.zh.md` for Chinese
 - `submission/SCRIPT.md` — bilingual (EN / 中文) script aligned to the video timecodes and the deck slides
-- `docs/media/demo_*.srt`, `demo_bilingual.vtt` — bilingual subtitles, rebuilt by `scripts/make_subtitles.py`
+- `submission/media/demo_*.srt`, `demo_bilingual.vtt` — bilingual subtitles, rebuilt by `scripts/make_subtitles.py`
 
 MIT licensed.
