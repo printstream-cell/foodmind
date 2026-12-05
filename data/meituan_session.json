@@ -1,0 +1,239 @@
+{
+ "session": {
+  "id": "MT-2026-12-04-1132",
+  "platform": "美团",
+  "app_version": "12.28.0（仿真）",
+  "device": "Pixel 7 · Android 14 · 模拟设备",
+  "driver": "Open-AutoGLM + 无障碍服务（AccessibilityNodeInfo + 截图视觉）",
+  "location": "北京市海淀区中关村大街 27 号",
+  "started_at": "2026-12-04T11:32:14+08:00",
+  "duration_s": 96,
+  "mode": "active",
+  "recorded": true,
+  "note": "预先录制的采集会话：界面为自绘仿真页，操作序列与抽取结果固化为 JSON。它证明的是「Agent 能按步骤操作手机并抽取结构化字段」这条链路，不是实时真机操作。"
+ },
+ "screens": [
+  {
+   "id": "mt_1",
+   "title": "启动 App · 确认定位",
+   "file": "assets/screens/mt_1.png"
+  },
+  {
+   "id": "mt_2",
+   "title": "首页 · 进入附近美食",
+   "file": "assets/screens/mt_2.png"
+  },
+  {
+   "id": "mt_3",
+   "title": "列表页 · 逐屏滑动",
+   "file": "assets/screens/mt_3.png"
+  },
+  {
+   "id": "mt_4",
+   "title": "筛选 · 快餐便当 + 3km",
+   "file": "assets/screens/mt_4.png"
+  },
+  {
+   "id": "mt_5",
+   "title": "商家详情 · 抽取菜名价格",
+   "file": "assets/screens/mt_5.png"
+  },
+  {
+   "id": "mt_6",
+   "title": "采集结束 · 回退列表",
+   "file": "assets/screens/mt_6.png"
+  }
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "t": "11:32:14",
+   "action": "launch_app",
+   "target": "美团",
+   "coord": null,
+   "ms": 820,
+   "screen": "mt_1",
+   "result": "冷启动完成，跳过开屏广告",
+   "fields": 0
+  },
+  {
+   "n": 2,
+   "t": "11:32:17",
+   "action": "tap",
+   "target": "确认配送地址",
+   "coord": [
+    195,
+    782
+   ],
+   "ms": 410,
+   "screen": "mt_1",
+   "result": "定位：中关村大街 27 号（3km 内 128 家）",
+   "fields": 2
+  },
+  {
+   "n": 3,
+   "t": "11:32:19",
+   "action": "tap",
+   "target": "外卖 Tab",
+   "coord": [
+    74,
+    812
+   ],
+   "ms": 380,
+   "screen": "mt_2",
+   "result": "进入首页，识别 5 个品类入口",
+   "fields": 5
+  },
+  {
+   "n": 4,
+   "t": "11:32:22",
+   "action": "tap",
+   "target": "附近美食",
+   "coord": [
+    62,
+    236
+   ],
+   "ms": 460,
+   "screen": "mt_2",
+   "result": "列表页加载，首屏 4 张商家卡片",
+   "fields": 12
+  },
+  {
+   "n": 5,
+   "t": "11:32:26",
+   "action": "swipe",
+   "target": "列表上滑 2 屏",
+   "coord": [
+    195,
+    620
+   ],
+   "ms": 1240,
+   "screen": "mt_3",
+   "result": "累计 6 张卡片，去重 1 条重复",
+   "fields": 18
+  },
+  {
+   "n": 6,
+   "t": "11:32:31",
+   "action": "tap",
+   "target": "品类筛选：快餐便当",
+   "coord": [
+    58,
+    168
+   ],
+   "ms": 520,
+   "screen": "mt_4",
+   "result": "筛选后 41 家，保留同款可比商家",
+   "fields": 21
+  },
+  {
+   "n": 7,
+   "t": "11:32:36",
+   "action": "tap",
+   "target": "商家卡片：煲仔正",
+   "coord": [
+    195,
+    300
+   ],
+   "ms": 640,
+   "screen": "mt_5",
+   "result": "进入店铺页，抽取 4 个单品与价格",
+   "fields": 26
+  },
+  {
+   "n": 8,
+   "t": "11:32:44",
+   "action": "back",
+   "target": "返回列表",
+   "coord": [
+    24,
+    60
+   ],
+   "ms": 300,
+   "screen": "mt_6",
+   "result": "回退到列表页，会话结束，全程未下单",
+   "fields": 26
+  }
+ ],
+ "captured": [
+  {
+   "dish": "广式鸡肉蔬菜饭",
+   "restaurant": "煲仔正·广式烧腊",
+   "price": 27.8,
+   "rating": 4.9,
+   "distance_km": 1.5,
+   "delivery_min": 26,
+   "cuisine": "粤菜",
+   "screen": "mt_3",
+   "ocr_conf": 0.88
+  },
+  {
+   "dish": "广式烧腊饭",
+   "restaurant": "陈记烧腊",
+   "price": 28.5,
+   "rating": 4.8,
+   "distance_km": 1.2,
+   "delivery_min": 24,
+   "cuisine": "粤菜",
+   "screen": "mt_3",
+   "ocr_conf": 0.92
+  },
+  {
+   "dish": "港式煲仔饭",
+   "restaurant": "煲仔正·广式烧腊",
+   "price": 34.0,
+   "rating": 4.7,
+   "distance_km": 1.5,
+   "delivery_min": 32,
+   "cuisine": "粤菜",
+   "screen": "mt_5",
+   "ocr_conf": 0.96
+  },
+  {
+   "dish": "滑蛋牛肉饭",
+   "restaurant": "粤膳坊",
+   "price": 29.5,
+   "rating": 4.9,
+   "distance_km": 0.9,
+   "delivery_min": 22,
+   "cuisine": "粤菜",
+   "screen": "mt_5",
+   "ocr_conf": 0.88
+  },
+  {
+   "dish": "黄焖鸡米饭",
+   "restaurant": "杨记黄焖鸡",
+   "price": 22.0,
+   "rating": 4.6,
+   "distance_km": 1.4,
+   "delivery_min": 26,
+   "cuisine": "其他",
+   "screen": "mt_5",
+   "ocr_conf": 0.92
+  },
+  {
+   "dish": "香辣牛肉盖饭",
+   "restaurant": "牛味儿·湘式盖码",
+   "price": 26.5,
+   "rating": 4.8,
+   "distance_km": 1.2,
+   "delivery_min": 25,
+   "cuisine": "川湘菜",
+   "screen": "mt_5",
+   "ocr_conf": 0.96
+  }
+ ],
+ "stats": {
+  "screens": 6,
+  "cards_seen": 6,
+  "dishes_seen": 13,
+  "dedup_removed": 4,
+  "in_pool": 6,
+  "fields_per_dish": 6,
+  "missing_fields": [
+   "辣度",
+   "食材",
+   "营养"
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "mode": "ambient",
+ "window": "近 3 天",
+ "events": [
+  {
+   "ts": "2026-12-03T12:41:02",
+   "app": "美团",
+   "page": "订单列表",
+   "scene": "被动",
+   "dish": "陈记烧腊 · 广式烧腊饭",
+   "fields": [
+    "dish",
+    "price"
+   ],
+   "price": 28.0,
+   "complete": 0.33
+  },
+  {
+   "ts": "2026-12-03T12:41:05",
+   "app": "美团",
+   "page": "订单列表",
+   "scene": "被动",
+   "dish": "陈记烧腊 · 广式烧腊饭",
+   "fields": [
+    "dish",
+    "price",
+    "rating"
+   ],
+   "price": 28.0,
+   "complete": 0.5
+  },
+  {
+   "ts": "2026-12-03T18:22:41",
+   "app": "美团",
+   "page": "附近美食",
+   "scene": "被动",
+   "dish": "渝味小馆 · 辣子鸡盖饭",
+   "fields": [
+    "dish",
+    "rating"
+   ],
+   "price": null,
+   "complete": 0.33
+  },
+  {
+   "ts": "2026-12-03T18:22:46",
+   "app": "美团",
+   "page": "附近美食",
+   "scene": "被动",
+   "dish": "渝味小馆 · 辣子鸡盖饭",
+   "fields": [
+    "dish",
+    "rating",
+    "distance"
+   ],
+   "price": null,
+   "complete": 0.5
+  },
+  {
+   "ts": "2026-12-04T08:11:20",
+   "app": "美团",
+   "page": "早餐频道",
+   "scene": "被动",
+   "dish": "粥全粥到 · 皮蛋瘦肉粥套餐",
+   "fields": [
+    "dish",
+    "price"
+   ],
+   "price": 17.0,
+   "complete": 0.33
+  },
+  {
+   "ts": "2026-12-04T08:11:33",
+   "app": "美团",
+   "page": "早餐频道",
+   "scene": "被动",
+   "dish": "早安早餐铺 · 手抓饼加豆浆",
+   "fields": [
+    "dish"
+   ],
+   "price": null,
+   "complete": 0.17
+  },
+  {
+   "ts": "2026-12-04T12:05:10",
+   "app": "美团",
+   "page": "附近美食",
+   "scene": "被动",
+   "dish": "轻食研习社 · 鸡胸肉杂粮轻食",
+   "fields": [
+    "dish",
+    "rating",
+    "distance"
+   ],
+   "price": null,
+   "complete": 0.5
+  },
+  {
+   "ts": "2026-12-04T12:05:18",
+   "app": "饿了么",
+   "page": "附近美食",
+   "scene": "被动",
+   "dish": "Green Bowl · 牛油果鸡胸沙拉",
+   "fields": [
+    "dish",
+    "price"
+   ],
+   "price": 33.0,
+   "complete": 0.33
+  },
+  {
+   "ts": "2026-12-04T12:06:02",
+   "app": "饿了么",
+   "page": "店铺详情",
+   "scene": "被动",
+   "dish": "Green Bowl · 藜麦虾仁碗",
+   "fields": [
+    "dish",
+    "price",
+    "rating"
+   ],
+   "price": 35.0,
+   "complete": 0.5
+  },
+  {
+   "ts": "2026-12-04T21:40:12",
+   "app": "美团",
+   "page": "夜宵频道",
+   "scene": "被动",
+   "dish": "夜宵烧烤档 · 香辣烤串拼盘",
+   "fields": [
+    "dish",
+    "price"
+   ],
+   "price": 38.0,
+   "complete": 0.33
+  },
+  {
+   "ts": "2026-12-04T21:40:30",
+   "app": "美团",
+   "page": "夜宵频道",
+   "scene": "被动",
+   "dish": "渝味小吃 · 酸辣粉",
+   "fields": [
+    "dish"
+   ],
+   "price": null,
+   "complete": 0.17
+  }
+ ],
+ "unique": 9,
+ "note": "伴随感知走的是读屏通道：用户自己刷 App 时被动记录，不主动点击、不跳转页面。代价是字段残缺（平均完整度 35%）、同一餐品重复出现，需要主动感知补齐。",
+ "stats": {
+  "events": 11,
+  "unique": 9,
+  "avg_complete": 0.36
+ }
+}
