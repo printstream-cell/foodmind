@@ -61,7 +61,7 @@ comparison.py          payable price across Meituan / Ele.me / Taobao Shangou
 nutrition.py           per-dish nutrition estimate from ingredients
 mcp_server.py          MCP stdio server, 8 tools, zero dependencies
 skill/SKILL.md         OpenClaw skill manifest
-selftest.py            27 assertions over the whole pipeline
+selftest.py            28 assertions over the whole pipeline
 scripts/               seed data, perception assets, screenshots, demo video, push
 data/                  68 orders, 36 candidates, 3×36 quotes, 2 perception sessions
 docs/                  screenshots, replay GIF/webm, narrated demo MP4
@@ -72,7 +72,7 @@ Reproduce in three commands:
 
 ```bash
 python3 -m pip install -r requirements.txt
-python3 selftest.py              # 27/27
+python3 selftest.py              # 28/28
 streamlit run app.py             # http://localhost:8501
 ```
 
@@ -110,7 +110,7 @@ The published link serves `index.html`; `deck.html`, `media/demo_en.mp4`,
 
 | Check | Result |
 | --- | --- |
-| `python3 selftest.py` | 27/27 assertions |
+| `python3 selftest.py` | 28/28 assertions |
 | `python3 mcp_server.py --selftest` | 8/8 protocol requests |
 | `python3 scripts/test_ui.py` | six steps, pick → compare → feedback, no exceptions |
 | Database state | 0 feedback rows, Cantonese preference 60%, 3 meals 1730 kcal today |

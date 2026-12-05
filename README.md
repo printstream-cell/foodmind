@@ -38,7 +38,7 @@ python3 scripts/test_ui.py               # headless six-step UI walkthrough
 python3 scripts/screenshot.py /tmp/shots # Playwright step screenshots (server must be running)
 ```
 
-Latest run: `selftest 27/27`, `MCP 8/8`, UI walkthrough passes all six steps.
+Latest run: `selftest 28/28`, `MCP 8/8`, UI walkthrough passes all six steps.
 
 ---
 

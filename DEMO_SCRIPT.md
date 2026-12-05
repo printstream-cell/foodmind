@@ -97,4 +97,4 @@ a business and legal question, not an algorithmic one.
 | Nutrition & feedback | kcal range, coverage, Bayesian | ✅ `nutrition.py` + SQLite feedback table |
 | Streamlit | six modules, one continuous flow | ✅ single page, six steps, sidebar navigation, voice tab |
 | Perception demo | active / ambient paths + visualisation | ✅ 6 simulated screens, 8-step session, 9-second replay GIF/WebM, screen-read event stream |
-| Tests | end-to-end walkthrough | ✅ algorithms 27/27, MCP 8/8, UI six steps, every screenshot reviewed |
+| Tests | end-to-end walkthrough | ✅ algorithms 28/28, MCP 8/8, UI six steps, every screenshot reviewed |

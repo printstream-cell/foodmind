@@ -82,6 +82,15 @@ def init_db(conn: sqlite3.Connection) -> None:
         _seed_demo_meals(conn)
         conn.execute("INSERT OR REPLACE INTO meta VALUES ('seed_version', ?)", (SEED_VERSION,))
         conn.commit()
+    else:
+        # 日期滚动：种子数据锚定在「运行当天」，跨天后今日摄入页会空白，
+        # 所以一旦发现最新记录不是今天，就把演示记录整体重锚一次。
+        newest = conn.execute(
+            "SELECT MAX(date(ts)) FROM meals WHERE user_id=?", (USER_ID,)).fetchone()[0]
+        if newest and newest != date.today().isoformat():
+            conn.execute("DELETE FROM meals WHERE user_id=? AND source='mock'", (USER_ID,))
+            conn.commit()
+            _seed_demo_meals(conn)
 
 
 def _seed_demo_meals(conn: sqlite3.Connection) -> None:
