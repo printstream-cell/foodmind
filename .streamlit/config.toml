@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#16A34A"
+backgroundColor = "#FBFCFB"
+secondaryBackgroundColor = "#F2F7F3"
+textColor = "#17331F"
+font = "sans serif"
+
+[server]
+headless = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+# 演示时隐藏 Streamlit 自带的 Deploy 工具条，画面更干净
+[client]
+toolbarMode = "viewer"
+showErrorDetails = false

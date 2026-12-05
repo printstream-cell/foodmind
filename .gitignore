@@ -1,0 +1,21 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- Local runtime state ----
+foodmind.db
+foodmind.db-journal
+.streamlit/secrets.toml
+output/
+*.log
+
+# ---- Recording / screenshot scratch ----
+/tmp_shots/
+/docs/media/raw/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db

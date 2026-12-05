@@ -1,0 +1,9 @@
+# Runtime dependencies for the FoodMind demo (kept intentionally small)
+streamlit>=1.40
+plotly>=5.18
+pandas>=2.0
+
+# Only needed to rebuild screenshots, recordings and perception assets;
+# the demo itself does not require them.
+# playwright>=1.40
+# imageio-ffmpeg>=0.5   # required to export mp4 (bundles ffmpeg with libx264)
