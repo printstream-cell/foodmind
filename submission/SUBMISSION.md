@@ -5,7 +5,7 @@ Three fields the form asks for, plus everything needed to reproduce them.
 | Field | Value |
 | --- | --- |
 | GitHub repository URL | https://github.com/printstream-cell/foodmind |
-| Pitch deck URL | https://foodmind-demo.app.workbuddy.host/deck.html?sharecode=OZLFUSIVSE |
+| Pitch deck URL | https://foodmind-demo.app.workbuddy.host/deck.html?sharecode=OZLFUSIVSE · PDF: https://foodmind-demo.app.workbuddy.host/deck.pdf?sharecode=OZLFUSIVSE |
 | Demo video URL | https://foodmind-demo.app.workbuddy.host/media/demo_en.mp4?sharecode=OZLFUSIVSE |
 
 Bilingual script (EN / 中文): https://foodmind-demo.app.workbuddy.host/script.html?sharecode=OZLFUSIVSE
@@ -91,7 +91,7 @@ the sidebar reset returns to a clean state.
 
 ## 2. Pitch deck
 
-`submission/deck.html` — 6 slides, one per step, English headline plus 中文 line; arrow-key navigation, self-contained CSS/JS, no build step.
+`submission/deck.html` — 6 slides, one per step, every line paired EN / 中文; arrow-key navigation, self-contained CSS/JS, no build step. `submission/deck.pdf` is the same six pages, 16:9, print-ready.
 Narrative: the stuck decision → why existing apps cannot answer it → the six-step loop →
 the formulas → dual perception → the demo → honest boundaries → roadmap.
 It embeds two screenshots and the 9-second replay animation, so it can be presented straight

@@ -234,7 +234,7 @@ falls back to a boxed glyph.
 ## Demo materials
 
 - `submission/index.html` — English case page (what it does, formulas, dual perception, video, screenshots, boundaries)
-- `submission/deck.html` — 6-slide deck, one slide per step, English headline with 中文 underneath (arrow keys / F for fullscreen)
+- `submission/deck.html` — 6-slide deck, one slide per step, every line in English with 中文 underneath (arrow keys / F for fullscreen); `submission/deck.pdf` for handing in
 - `submission/media/demo_en.mp4` — 2:13 walkthrough, English narration and captions
   (the earlier Chinese-narration cut is not shipped: it was recorded before the date
   re-anchor fix and showed an empty "today"; use `demo_zh.srt` with the English video instead)

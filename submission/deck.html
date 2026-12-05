@@ -102,6 +102,18 @@ a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(20,128,
 .count{color:#8CA396;font-family:var(--mono);font-size:11.5px;min-width:44px;text-align:center}
 .hintkey{color:#5E7A6A;font-size:11px}
 @media(max-width:760px){.hintkey{display:none}}
+@media print{
+  @page{size:13.333in 7.5in;margin:0}
+  html,body{height:auto;background:var(--cream);overflow:visible}
+  .deck{position:static;display:block}
+  .slide{position:relative;inset:auto;display:block!important;width:13.333in;height:7.5in;
+    break-after:page;page-break-after:always;overflow:hidden}
+  .slide:last-child{break-after:auto;page-break-after:auto}
+  .slide .canvas{width:100%;height:100%;animation:none!important}
+  .nav{display:none}
+  .slide.on .canvas{animation:none}
+}
+
 </style>
 </head>
 <body>
@@ -389,6 +401,7 @@ P 进历史权重，历史进分数，下次打开就重排</span></pre></div>
         <span class="pill"><a href="index.html">case page 案例页</a></span>
         <span class="pill"><a href="media/demo_en.mp4">demo video 演示视频 · 2:13</a></span>
         <span class="pill"><a href="script.html">script 文字稿 EN / 中文</a></span>
+        <span class="pill"><a href="deck.pdf">deck PDF 演示文稿</a></span>
         <span class="pill"><b>MIT</b> licensed</span>
       </div>
     </div>
