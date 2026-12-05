@@ -1,0 +1,126 @@
+WEBVTT
+
+1
+00:00:01.410 --> 00:00:06.512
+This is FoodMind, a delivery assistant that remembers what you have eaten.
+这是 FoodMind，一个记得你吃过什么的点外卖助手。
+
+2
+00:00:06.512 --> 00:00:08.511
+It does not ask where to buy.
+它不问你去哪里买。
+
+3
+00:00:08.511 --> 00:00:10.510
+It answers what to eat today.
+它只回答今天吃什么。
+
+4
+00:00:10.860 --> 00:00:12.638
+One sentence is enough.
+一句话就够了。
+
+5
+00:00:12.638 --> 00:00:19.129
+Lunch is undecided, budget is thirty to forty, and I have had too much spice lately.
+午饭还没想好，预算三十到四十，最近辣的吃太多了。
+
+6
+00:00:19.129 --> 00:00:26.394
+Speech becomes text, and the agent extracts occasion, budget band, taste and a nutrition goal.
+语音变成文字，Agent 从中抽出场景、预算区间、口味和营养目标。
+
+7
+00:00:26.394 --> 00:00:29.640
+Note the budget is a band, not one number.
+注意，预算是区间，不是一个数。
+
+8
+00:00:30.010 --> 00:00:36.629
+Then it reads your memory: sixty-eight orders across sixty days, thirty-one distinct dishes.
+然后它去读你的记忆：六十天、六十八单、三十一种菜。
+
+9
+00:00:36.629 --> 00:00:47.060
+Sichuan and Hunan is thirty-four percent, but you have had it three times in the last seven days, so spice fatigue is already inside the formula.
+川湘菜占三成四，但最近七天已经吃了三次，所以辣度疲劳已经算进公式里了。
+
+10
+00:00:47.060 --> 00:00:50.010
+It will not simply push spicy food again.
+它不会再把辣的推给你。
+
+11
+00:00:50.360 --> 00:00:54.514
+What it sees is not a web page, it is a phone screen.
+它看到的不是一个网页，而是一块手机屏幕。
+
+12
+00:00:54.514 --> 00:01:02.037
+On the left, ambient sensing reads screens in the background: broad coverage, incomplete fields.
+左边是伴随感知，在后台读屏：覆盖面广，但字段残缺。
+
+13
+00:01:02.037 --> 00:01:11.050
+On the right, active sensing drives the phone itself: six screens, thirteen dishes, prices and distances filled in.
+右边是主动感知，直接驱动手机：六屏、十三个菜品，价格和距离都补齐了。
+
+14
+00:01:11.400 --> 00:01:15.030
+Thirty-six candidates scored live on six factors.
+三十六道候选，六个因子实时打分。
+
+15
+00:01:15.030 --> 00:01:20.215
+Switch to nutrition first and the quinoa shrimp bowl jumps to the top.
+切到营养优先，藜麦虾仁碗立刻跳到第一。
+
+16
+00:01:20.215 --> 00:01:23.697
+Switch to cheapest and the order changes again.
+切到省钱优先，排序又变了。
+
+17
+00:01:23.697 --> 00:01:28.660
+Anything outside your budget band is cut, not quietly ranked lower.
+预算区间之外的直接剔除，而不是悄悄排在后面。
+
+18
+00:01:29.020 --> 00:01:32.278
+Only after you choose does it compare prices.
+你选定之后，它才去比价。
+
+19
+00:01:32.278 --> 00:01:39.664
+For the same dish, each platform's payable price is split into item, discount, delivery and packaging.
+同一道菜，每个平台的实付价拆成商品、优惠、配送、包装四项。
+
+20
+00:01:39.664 --> 00:01:45.240
+The cheapest is marked on the spot, so you never do that arithmetic yourself.
+最低价当场标出来，这笔账不用你自己算。
+
+21
+00:01:45.590 --> 00:01:47.491
+Tap like when you are done.
+吃完点个喜欢。
+
+22
+00:01:47.491 --> 00:01:58.050
+The Cantonese preference moves from sixty to sixty-three point six percent, written into the local database, and the next ranking changes immediately.
+粤菜偏好从六成走到六成三，写进本地数据库，下一次排序立刻不同。
+
+23
+00:01:58.400 --> 00:02:04.971
+Every simulated figure is labelled at the source, nothing pretends to be a live platform feed.
+每个模拟数字都标了来源，没有假装成平台的实时数据。
+
+24
+00:02:04.971 --> 00:02:10.493
+The comparison is real, the algorithm is real, the preference learning is real.
+比价是真的、算法是真的、偏好学习是真的。
+
+25
+00:02:10.493 --> 00:02:12.450
+The decision stays with you.
+决策权始终留给你。

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FoodMind — bilingual script (EN / 中文)</title>
+<style>
+:root{
+  --ink:#0E2A1E; --ink-2:#33513F; --ink-3:#6B8177;
+  --green:#14804A; --green-d:#0B5C36; --green-l:#E9F4EE;
+  --cream:#FBFAF5; --card:#FFFFFF; --line:#DDE6DF;
+  --amber:#9A6B14; --amber-l:#FBF1DC;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Inter,system-ui,sans-serif;
+  --max:1080px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;line-height:1.3;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 26px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,245,.9);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:16px;height:58px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700}
+.logo{width:24px;height:24px;border-radius:7px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700}
+.hd nav{margin-left:auto;display:flex;gap:16px;font-size:13px}
+.hd nav a{color:var(--ink-2)}
+@media(max-width:760px){.hd nav{display:none}}
+
+.hero{padding:44px 0 30px}
+.eyebrow{display:inline-flex;gap:8px;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--green-d);background:var(--green-l);border:1px solid #CFE4D8;padding:4px 10px;border-radius:999px}
+.hero h1{font-size:clamp(26px,3.6vw,38px);margin-top:16px;font-weight:800}
+.lede{margin-top:12px;color:var(--ink-2);max-width:660px;font-size:15px}
+
+.usage{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+@media(max-width:760px){.usage{grid-template-columns:1fr}}
+.u{background:#fff;border:1px solid var(--line);border-radius:11px;padding:13px 15px;font-size:13.2px}
+.u b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3);margin-bottom:5px;font-weight:600}
+.u code{font-family:var(--mono);font-size:12.2px;color:var(--green-d);background:var(--green-l);padding:1px 5px;border-radius:4px}
+
+section{padding:38px 0;border-top:1px solid var(--line);scroll-margin-top:70px}
+.shead{display:flex;align-items:baseline;gap:12px}
+.snum{font-family:var(--mono);font-size:11.5px;color:var(--green);letter-spacing:.06em}
+.shead h2{font-size:clamp(19px,2.5vw,25px);font-weight:750}
+.sub{color:var(--ink-3);font-size:13.5px;margin-top:7px;max-width:700px}
+
+.cue{border:1px solid var(--line);border-radius:12px;background:#fff;margin-top:16px;overflow:hidden}
+.cue-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;padding:10px 15px;background:#F4F8F5;border-bottom:1px solid var(--line)}
+.cue-h .t{font-family:var(--mono);font-size:12.2px;color:var(--green-d);font-weight:600}
+.cue-h .n{font-size:12.6px;color:var(--ink-3)}
+.cue-b{display:grid;grid-template-columns:1fr 1fr;gap:0}
+@media(max-width:760px){.cue-b{grid-template-columns:1fr}}
+.cell{padding:13px 15px 15px;position:relative}
+.cell+.cell{border-left:1px solid var(--line)}
+@media(max-width:760px){.cell+.cell{border-left:0;border-top:1px dashed var(--line)}}
+.cell .lang{font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:5px}
+.cell p{font-size:14.6px;line-height:1.8}
+.cell.zh p{font-size:15px;letter-spacing:.01em}
+.opt{margin:10px 15px 14px;padding:9px 12px;border-left:3px solid #D9C7A0;background:var(--amber-l);border-radius:0 8px 8px 0;font-size:13px;color:#6B5A32}
+.opt b{color:var(--amber);font-weight:600}
+.opt .zh{color:#6B5A32}
+
+.deck-cue .cue-h .n{font-weight:600;color:var(--ink)}
+.points{margin:0 0 2px;padding-left:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.points li{font-size:12.2px;color:var(--ink-2);background:#F4F8F5;border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;margin-top:14px;overflow:hidden}
+.qa h3{font-size:14.6px;padding:12px 15px;background:#F4F8F5;border-bottom:1px solid var(--line)}
+.qa .num{font-family:var(--mono);font-size:11.5px;color:var(--green);margin-right:8px}
+.qa .b{display:grid;grid-template-columns:1fr 1fr}
+@media(max-width:760px){.qa .b{grid-template-columns:1fr}}
+.qa .b>div{padding:12px 15px 14px;font-size:14px;line-height:1.78}
+.qa .b>div+div{border-left:1px solid var(--line)}
+.qa .lang{font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:4px}
+@media(max-width:760px){.qa .b>div+div{border-left:0;border-top:1px dashed var(--line)}}
+
+.tbl{width:100%;border-collapse:collapse;margin-top:14px;font-size:13.2px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.tbl th,.tbl td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line)}
+.tbl th{background:#F4F8F5;font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.tbl tr:last-child td{border-bottom:0}
+.tbl code{font-family:var(--mono);font-size:12px;color:var(--green-d)}
+
+footer{border-top:1px solid var(--line);padding:26px 0 46px;color:var(--ink-3);font-size:12.5px}
+
+@media print{
+  :root{--cream:#fff}
+  header{position:static;border-bottom:1px solid #ccc;backdrop-filter:none;background:#fff}
+  .hd nav{display:none}
+  body{font-size:10.5pt;line-height:1.55}
+  .hero{padding:10px 0 6px}
+  section{border-top:1px solid #ddd;padding:14px 0;break-inside:auto}
+  .cue{break-inside:avoid;box-shadow:none;background:#fff}
+  .cue-h{background:#f3f3f3}
+  .qa{break-inside:avoid}
+  footer{display:none}
+  a{color:inherit}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <div class="brand"><span class="logo">F</span><span>FoodMind · script</span></div>
+    <nav>
+      <a href="#video">Video 8 cuts</a>
+      <a href="#deck">Deck 12 slides</a>
+      <a href="#short">30 s version</a>
+      <a href="#qa">Q&amp;A</a>
+      <a href="index.html">← case page</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <span class="eyebrow">Bilingual script · EN / 中文</span>
+  <h1>Read it off the video, then walk the deck.</h1>
+  <p class="lede">Every block is paired: English on the left, Chinese on the right. Timecodes match
+  <code class="mono">media/demo_en.mp4</code> (2:12.7); slide numbers match <code class="mono">deck.html</code> (12 slides).
+  Pace used throughout is about 145 words per minute, or roughly 4 Chinese characters a second.</p>
+
+  <div class="usage">
+    <div class="u"><b>Narrating over the video</b>Each block opens with the timecode to watch for. Eight cuts, eight blocks.</div>
+    <div class="u"><b>Presenting the deck</b>One block per slide, on-screen points listed first, then the spoken lines.</div>
+    <div class="u"><b>Adding subtitles</b><code>demo_en.srt</code>, <code>demo_zh.srt</code>, <code>demo_bilingual.srt</code>, <code>demo_bilingual.vtt</code> — 25 cues, from 00:01.4 to 02:12.5.</div>
+    <div class="u"><b>Printing a handout</b>Print this page: columns stay side by side, cards avoid page breaks.</div>
+  </div>
+</div>
+
+<section id="video">
+  <div class="wrap">
+    <div class="shead"><span class="snum">A</span><h2>The demo video, segment by segment</h2></div>
+    <p class="sub">8 chapters · 2:12.7 · 1280×904. Lines marked <b>＋</b> are optional — drop them if you run long.</p>
+
+    <div class="cue">
+      <div class="cue-h"><span class="t">00:00 – 00:10</span><span class="n">Opening · Step 1 cover frame</span></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>This is FoodMind, a delivery assistant that remembers what you have eaten. It does not ask where to buy. It answers what to eat today.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>这是 FoodMind，一个记得你吃过什么的点外卖助手。它不问你去哪里买，它只回答今天吃什么。</p></div>
+      </div>
+    </div>
+
+    <div class="cue">
+      <div class="cue-h"><span class="t">00:10 – 00:30</span><span class="n">Voice input becomes a structured request</span></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>One sentence is enough. Lunch is undecided, budget is thirty to forty, and I have had too much spice lately. Speech becomes text, and the agent extracts occasion, budget band, taste and a nutrition goal. Note the budget is a band, not one number.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>一句话就够了。午饭还没想好，预算三十到四十，最近辣的吃太多了。语音变成文字，Agent 从中抽出场景、预算区间、口味和营养目标。注意，预算是区间，不是一个数。</p></div>
+      </div>
+      <div class="opt"><b>＋</b> Thirty to forty, not thirty-five — the lower bound protects quality, the upper bound protects your wallet.<br>
+      <span class="zh">三十到四十，不是三十五——下限保品质，上限保钱包。</span></div>
+    </div>
+
+    <div class="cue">
+      <div class="cue-h"><span class="t">00:30 – 00:50</span><span class="n">The memory: 68 orders · 60 days · 31 dishes</span></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Then it reads your memory: sixty-eight orders across sixty days, thirty-one distinct dishes. Sichuan and Hunan is thirty-four percent, but you have had it three times in the last seven days, so spice fatigue is already inside the formula. It will not simply push spicy food again.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>然后它去读你的记忆：六十天、六十八单、三十一种菜。川湘菜占三成四，但最近七天已经吃了三次，所以辣度疲劳已经算进公式里了。它不会再把辣的推给你。</p></div>
+      </div>
+      <div class="opt"><b>＋</b> Six labels, each printing its own evidence — heavy oil 0.62, night eating seven orders, a vegetable gap of twenty percent.<br>
+      <span class="zh">六个标签，每个都带着判断依据——重油 0.62、夜宵七单、蔬菜缺口两成。</span></div>
+    </div>
+
+    <div class="cue">
+      <div class="cue-h"><span class="t">00:50 – 01:11</span><span class="n">Two perception paths · ambient and active</span></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>What it sees is not a web page, it is a phone screen. On the left, ambient sensing reads screens in the background: broad coverage, incomplete fields. On the right, active sensing drives the phone itself: six screens, thirteen dishes, prices and distances filled in.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>它看到的不是一个网页，而是一块手机屏幕。左边是伴随感知，在后台读屏：覆盖面广，但字段残缺。右边是主动感知，直接驱动手机：六屏、十三个菜品，价格和距离都补齐了。</p></div>
+      </div>
+      <div class="opt"><b>＋</b> Nine of eleven reads survive deduplication, thirty-six percent complete — that is why the second path exists.<br>
+      <span class="zh">十一次读屏去重后剩九条，完整度三成六——这就是为什么还需要第二条通路。</span></div>
+    </div>
+
+    <div class="cue">
+      <div class="cue-h"><span class="t">01:11 – 01:29</span><span class="n">Ranking, live · 36 candidates, 6 factors</span></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Thirty-six candidates scored live on six factors. Switch to nutrition first and the quinoa shrimp bowl jumps to the top. Switch to cheapest and the order changes again. Anything outside your budget band is cut, not quietly ranked lower.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>三十六道候选，六个因子实时打分。切到营养优先，藜麦虾仁碗立刻跳到第一。切到省钱优先，排序又变了。预算区间之外的直接剔除，而不是悄悄排在后面。</p></div>
+      </div>
+    </div>
+
+    <div class="cue">
+      <div class="cue-h"><span class="t">01:29 – 01:45</span><span class="n">Price comparison, last</span></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Only after you choose does it compare prices. For the same dish, each platform's payable price is split into item, discount, delivery and packaging. The cheapest is marked on the spot, so you never do that arithmetic yourself.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>你选定之后，它才去比价。同一道菜，每个平台的实付价拆成商品、优惠、配送、包装四项。最低价当场标出来，这笔账不用你自己算。</p></div>
+      </div>
+    </div>
+
+    <div class="cue">
+      <div class="cue-h"><span class="t">01:45 – 01:58</span><span class="n">One tap, and the next ranking differs</span></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Tap like when you are done. The Cantonese preference moves from sixty to sixty-three point six percent, written into the local database, and the next ranking changes immediately.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>吃完点个喜欢。粤菜偏好从六成走到六成三，写进本地数据库，下一次排序立刻不同。</p></div>
+      </div>
+    </div>
+
+    <div class="cue">
+      <div class="cue-h"><span class="t">01:58 – 02:13</span><span class="n">Boundaries · closing frame</span></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Every simulated figure is labelled at the source, nothing pretends to be a live platform feed. The comparison is real, the algorithm is real, the preference learning is real. The decision stays with you.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>每个模拟数字都标了来源，没有假装成平台的实时数据。比价是真的、算法是真的、偏好学习是真的。决策权始终留给你。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="deck">
+  <div class="wrap">
+    <div class="shead"><span class="snum">B</span><h2>The deck, slide by slide</h2></div>
+    <p class="sub">12 slides, about 25 seconds each — roughly 5 minutes if you take the optional lines.</p>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 01 · Cover</span><span class="t">“It never asks where to buy”</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>title</li><li>positioning line</li><li>4 chips: Skill + MCP · SQLite · dual perception · 6 computed steps</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>FoodMind is a personal food butler. It remembers what you ate, it sees what is actually around you, and only then does it compare prices. The whole demo runs today, on your laptop.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>FoodMind 是一个私人饮食管家。它记得你吃过什么，看得清附近真实有什么，最后才去比价。整个演示今天就能跑起来，就在你的笔记本上。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 02 · Problem</span><span class="t">Three things, no single app</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>your history</li><li>nearby supply</li><li>today's gap</li><li>the ten-minute loop</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Three things decide this meal: your history, the nearby supply, and today's nutrition gap. No single app holds all three. So the loop becomes: open three apps, scroll, compare by feel, order the same few dishes — ten minutes a day, and the sixty-day trend gets worse.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>决定这一餐的有三件事：你的历史、附近的真实供给、今天的营养缺口。没有任何一个 App 同时具备。于是流程变成：打开三个 App、滑动、凭感觉比较、又点了老几样——每天十分钟，六十天的趋势越来越差。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 03 · Insight</span><span class="t">Conversion versus trajectory</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>what ranking rewards</li><li>what the user needs</li><li>our bet</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>The feed optimises conversion. The more fried and spicy you order, the more it pushes. What you need is a decision that holds last month's taste, last week's fatigue and today's nutrition gap at once — and then a price check, not a price hunt.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>信息流优化的是转化率：你越点重油重辣，它越推重油重辣。你真正需要的，是一个能同时装下上月口味、上周疲劳和今天营养缺口的决定——然后是比价，而不是找价。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 04 · The loop</span><span class="t">Six steps, all computed</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>01 intent</li><li>02 memory</li><li>03 perception</li><li>04 ranking</li><li>05 compare</li><li>06 learn</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Six steps: intent, memory, perception, ranking, comparison, learning. Every number on screen is computed — none of it is written into the copy. The MCP layer exposes the same pipeline as eight tools, so an agent can run it without the UI.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>六步：意图、记忆、感知、排序、比价、学习。屏幕上每个数字都是算出来的，没有一个是写死的文案。同一套链路通过 MCP 以八个工具暴露，Agent 不用界面也能跑。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 05 · Memory</span><span class="t">What six weeks actually say</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>68 orders</li><li>34% Sichuan-Hunan</li><li>47 / 100</li><li>U_c formula</li><li>labels with evidence</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Sixty-eight orders, sixty days, thirty-one distinct dishes, fifty-four percent repeats. Sichuan and Hunan is thirty-four percent — and three of the last seven orders, so fatigue is already inside the formula. Health score forty-seven out of a hundred: vegetables in twenty percent of main meals, three point three grams of fibre a day.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>六十八单、六十天、三十一种菜，复购五成四。川湘菜占三成四，而且最近七单里有三单，所以疲劳已经进了公式。结构健康分四十七：正餐里含蔬菜的只有两成，膳食纤维每天三点三克。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 06 · Algorithm</span><span class="t">Explainable weighting</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>history · score · diversity · price factor</li><li>weight table, 4 modes</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Preference is a weighted sum, not a label: long-term taste, the last seven days, a conflict term for this request, minus a fatigue penalty. Switching mode swaps the whole weight vector, so re-ranking is instant and reproducible — no patched-up ifs.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>偏好是一个加权和，不是标签：长期口味、近七天、与本次需求的冲突项，再减去疲劳惩罚。切换模式是整组权重一起换，所以重排即时且可复现——不是打补丁的 if。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 07 · Budget as a band</span><span class="t">“Around 35” ≠ “under 35”</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>5 parse modes</li><li>why it matters</li><li>live effect: 12 of 36 in band, 1 cut</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>“Around thirty-five” and “under thirty-five” are different constraints. A single number forces the price factor to chase the minimum: you get cheap, not right. A band rewards the inside and still filters absurd outliers — at the default band, twelve of thirty-six candidates qualify and one is cut above the cap.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>“三十五左右”和“不超过三十五”是两种不同的约束。一个数字会逼着价格因子去追最低价：你得到的是便宜，不是合适。区间奖励带内、也过滤离谱的越界——默认区间下三十六道里十二道合格，一道因超上限被剔除。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 08 · Perception</span><span class="t">Two senses, deliberately different</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>ambient: 11 reads → 9 unique, 36% complete</li><li>active: 8 actions · 6 screens · 13 dishes → 6</li><li>sweep, then complete</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Ambient sensing reads screens in the background: zero friction, spans apps, but ratings and distance are usually missing. Active sensing drives the phone itself: eight actions, six screens, thirteen dishes, six fields each — precise, but intrusive. So we sweep first, then complete.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>伴随感知在后台读屏：零打扰、能跨 App，但通常缺评分和距离。主动感知直接驱动手机：八个动作、六屏、十三个菜品、每条六个字段——精确，但有打扰。所以先扫面，再补齐。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 09 · Recommendation</span><span class="t">Ranking you can take apart</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>factors on every card</li><li>then, and only then, price</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Every card exposes its factors: score, where the price sits in your band, the kcal range, protein and fibre, and the two or three reasons that moved it up. Then — and only then — the same dish across three platforms, with the gap to your band stated in yuan.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>每张卡片都摊开自己的因子：分数、价格在区间里的位置、热量区间、蛋白与纤维，以及把它顶上去的两三条理由。然后——也只有然后——才去比同一道菜在三个平台的价，并把与预算带的差额写成具体金额。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 10 · Feedback</span><span class="t">One tap, different next ranking</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>60.0% → 63.6% (like)</li><li>60.0% → 54.5% (dislike)</li><li>posterior → weight → score</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>One like moves Cantonese from sixty to sixty-three point six percent, written into the local database. That posterior feeds the history weight, history feeds the score, and Step 4 reorders on the next render. Confirmed meals write into nutrition from the same record, so the health view and the ranking are not two separate storylines.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>一次“喜欢”把粤菜从六成推到六成三点六，写进本地库。这个后验喂给历史权重，历史权重喂给分数，Step 4 下一次渲染就重排。确认食用的餐也写进营养，用的是同一条记录——健康视图和排序不是两条各自为政的故事线。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 11 · Reality check</span><span class="t">Real / mock / not built</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>Real: intent, profile, ranking, nutrition, payable, Bayesian</li><li>Mock: orders, quotes, perception sessions</li><li>Optional: vision parsing</li><li>Not built: ordering</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>The first question this demo gets is “is this real”. So: intent parsing, profile, ranking, nutrition, payable price and the Bayesian update are computed live — twenty-eight assertions cover them. The orders, quotes, ambient events and the phone session are mock, from a fixed seed, labelled in the UI. Screenshot parsing becomes real with a vision key. Ordering is deliberately not built.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>这个演示最常被问的是“这是真的吗”。所以：意图解析、画像、排序、营养、实付价、贝叶斯更新都是实时算的，二十八条断言覆盖它们。订单、报价、伴随事件和手机会话是 Mock，固定种子生成，界面上逐处标注。截图解析配了视觉模型就是真的。下单我们刻意不做。</p></div>
+      </div>
+    </div>
+
+    <div class="cue deck-cue">
+      <div class="cue-h"><span class="n">Slide 12 · Next</span><span class="t">What two more weeks would buy</span></div>
+      <div class="cell" style="padding-top:12px"><ul class="points"><li>live perception</li><li>real quotes</li><li>privacy by design</li><li>two-command reproduce</li></ul></div>
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>Two more weeks buys three things: Appium on a real device instead of recorded sessions, real coupons and dynamic delivery pricing, and per-account memory with dish fields only — export and erase on demand. Meanwhile it runs from two commands, and the whole thing is MIT licensed.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>再给两周，能做三件事：用 Appium 上真机，替掉预录会话；接入真实优惠券与动态配送价；把记忆按账户隔离，只留餐品字段，可导出、可清除。眼下它两条命令就能跑，全部 MIT 许可。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="short">
+  <div class="wrap">
+    <div class="shead"><span class="snum">C</span><h2>30-second version</h2></div>
+    <p class="sub">No video, no slides — the whole pitch in two sentences.</p>
+    <div class="cue">
+      <div class="cue-b">
+        <div class="cell en"><span class="lang">EN</span><p>FoodMind answers one question: what to eat today. It reads sixty days of your own orders, sees the real nearby supply through two perception paths, and ranks by six explainable factors inside a budget band. Price comparison comes last, because price is the cheapest thing to compute and the worst thing to start with.</p></div>
+        <div class="cell zh"><span class="lang">中文</span><p>FoodMind 只回答一个问题：今天吃什么。它读你自己六十天的订单，用两条感知通路看清附近真实供给，在预算区间内按六个可解释因子排序。比价放在最后——因为价格是最容易算、也最不该拿来做起点的那件事。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="qa">
+  <div class="wrap">
+    <div class="shead"><span class="snum">D</span><h2>Q&amp;A, paired</h2></div>
+    <p class="sub">Eight questions judges actually ask, with answers you can read off the page.</p>
+
+    <div class="qa">
+      <h3><span class="num">01</span>Is this real, or is it a mock?</h3>
+      <div class="b">
+        <div><span class="lang">EN</span>The algorithms are real and reproducible: intent parsing, profile statistics, fatigue, ranking, nutrition estimates, payable price, Bayesian updates. What is mocked is the input side — sixty-eight orders, thirty-six nearby dishes, the three-platform quotes and the phone session — all generated from a fixed seed and labelled on screen. Twenty-eight self-test assertions cover the real half.</div>
+        <div><span class="lang">中文</span>算法是真的、可复现的：意图解析、画像统计、疲劳、排序、营养估算、实付价、贝叶斯更新。被 Mock 的是输入侧——六十八单、三十六道附近菜、三平台报价、手机会话——都是固定种子生成，界面上逐处标注。二十八条自检断言覆盖真实的那一半。</div>
+      </div>
+    </div>
+
+    <div class="qa">
+      <h3><span class="num">02</span>Why not just use the platform's recommendation?</h3>
+      <div class="b">
+        <div><span class="lang">EN</span>Because it optimises conversion, not your sixty-day trajectory. It cannot see your other two apps, and it has no reason to tell you that you have eaten Sichuan food three times this week.</div>
+        <div><span class="lang">中文</span>因为它优化的是转化率，不是你的六十天趋势。它看不到你另外两个 App，也没有理由告诉你这周已经吃了三次川菜。</div>
+      </div>
+    </div>
+
+    <div class="qa">
+      <h3><span class="num">03</span>How do you get phone-screen data, and is it legal?</h3>
+      <div class="b">
+        <div><span class="lang">EN</span>Ambient sensing only extracts dish fields — name, price, rating, distance — never raw screen text, and nothing leaves the device. Active sensing needs an accessibility or automation permission the user grants explicitly, and it is the user's own phone and own account. In the demo both are recorded sessions, watermarked as simulated; real devices would use Appium or an accessibility service.</div>
+        <div><span class="lang">中文</span>伴随感知只提取餐品字段——名称、价格、评分、距离——不留原文，也不出本机。主动感知需要用户显式授权的无障碍或自动化权限，操作的是用户自己的手机和账号。演示里两条都是预录会话，打了仿真水印；真机走 Appium 或无障碍服务。</div>
+      </div>
+    </div>
+
+    <div class="qa">
+      <h3><span class="num">04</span>Why is the budget a band and not a number?</h3>
+      <div class="b">
+        <div><span class="lang">EN</span>“Around thirty-five” and “under thirty-five” are different constraints, and collapsing them into one number makes the price factor chase the minimum — you get cheap, not right. A band lets the system reward the inside and still cut absurd outliers.</div>
+        <div><span class="lang">中文</span>“三十五左右”和“不超过三十五”是两种约束，压成一个数会让价格因子去追最低价——得到便宜，不是合适。区间既能奖励带内，也能剔除离谱的越界。</div>
+      </div>
+    </div>
+
+    <div class="qa">
+      <h3><span class="num">05</span>What happens with a brand-new user, no history?</h3>
+      <div class="b">
+        <div><span class="lang">EN</span>The profile falls back to priors: fifty-fifty cuisine preference, no fatigue, and the ranking leans on rating, distance and the request itself. Every confirmed meal and every like starts moving the posterior within one session.</div>
+        <div><span class="lang">中文</span>画像回落到先验：菜系偏好五五开、没有疲劳，排序靠评分、距离和本次需求。每一次确认食用、每一个“喜欢”，都会在一次会话内把后验推动起来。</div>
+      </div>
+    </div>
+
+    <div class="qa">
+      <h3><span class="num">06</span>Does it place the order for me?</h3>
+      <div class="b">
+        <div><span class="lang">EN</span>No, deliberately. It ends at a decision and a price, and hands both back. Payment and ordering stay with the user — that is a product boundary, not a missing feature.</div>
+        <div><span class="lang">中文</span>不做，是刻意的。它停在“决定 + 价格”，然后交回给你。支付和下单留在用户手里——这是产品边界，不是缺失的功能。</div>
+      </div>
+    </div>
+
+    <div class="qa">
+      <h3><span class="num">07</span>Why two perception paths instead of one?</h3>
+      <div class="b">
+        <div><span class="lang">EN</span>They fail differently. Ambient is cheap and wide but incomplete — thirty-six percent of fields. Active is precise but intrusive and needs permission. Sweeping first and completing second keeps the cost where the decision is.</div>
+        <div><span class="lang">中文</span>它们的失败方式不同。伴随便宜、面广，但字段只有三成六；主动精确，但打扰且要权限。先扫面、再补齐，把成本花在真正要做决定的那一刻。</div>
+      </div>
+    </div>
+
+    <div class="qa">
+      <h3><span class="num">08</span>What would two more weeks buy?</h3>
+      <div class="b">
+        <div><span class="lang">EN</span>Real device control instead of recorded sessions, real coupons and dynamic delivery pricing with per-item same-dish verification, and multi-account memory isolation. The ranking engine and the composition layer would not change.</div>
+        <div><span class="lang">中文</span>真机控制替掉预录会话、真实优惠券与动态配送价并逐项校验同款、记忆按账户隔离。排序引擎和整个编排层不用改。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="files">
+  <div class="wrap">
+    <div class="shead"><span class="snum">E</span><h2>Subtitle files</h2></div>
+    <p class="sub">Generated from the same table as Part A by <code class="mono">scripts/make_subtitles.py</code> — the script and the subtitles cannot drift apart.</p>
+    <table class="tbl">
+      <thead><tr><th>File</th><th>Content</th><th>Cues</th><th>Span</th></tr></thead>
+      <tbody>
+        <tr><td><code>media/demo_en.srt</code></td><td>English only</td><td class="mono">25</td><td class="mono">00:01.4 → 02:12.5</td></tr>
+        <tr><td><code>media/demo_zh.srt</code></td><td>Chinese only</td><td class="mono">25</td><td class="mono">00:01.4 → 02:12.5</td></tr>
+        <tr><td><code>media/demo_bilingual.srt</code></td><td>English line above the Chinese line</td><td class="mono">25</td><td class="mono">00:01.4 → 02:12.5</td></tr>
+        <tr><td><code>media/demo_bilingual.vtt</code></td><td>Same content as WebVTT, for browsers</td><td class="mono">25</td><td class="mono">00:01.4 → 02:12.5</td></tr>
+      </tbody>
+    </table>
+    <p class="sub" style="margin-top:12px">Re-record the video, then run <code class="mono">python3 scripts/make_subtitles.py</code> to regenerate all four.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    FoodMind · bilingual script · <a href="index.html">case page</a> · <a href="deck.html">deck</a> ·
+    <a href="media/demo_en.mp4">demo video</a> · MIT licensed
+  </div>
+</footer>
+
+</body>
+</html>

@@ -240,5 +240,7 @@ falls back to a boxed glyph.
 - `docs/media/demo_en.mp4` — 2:13 walkthrough, English narration and captions
 - `docs/media/demo.mp4` — same walkthrough with Chinese narration
 - `DEMO_SCRIPT.md` — 2.5–3 minute live demo script (English); `DEMO_SCRIPT.zh.md` for Chinese
+- `submission/SCRIPT.md` — bilingual (EN / 中文) script aligned to the video timecodes and the deck slides
+- `docs/media/demo_*.srt`, `demo_bilingual.vtt` — bilingual subtitles, rebuilt by `scripts/make_subtitles.py`
 
 MIT licensed.

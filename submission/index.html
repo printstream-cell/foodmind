@@ -119,6 +119,8 @@ video{width:100%;display:block;border-radius:12px;background:#000;border:1px sol
 .ch.on .c{color:var(--ink);font-weight:600}
 .code{background:#0E2A1E;color:#B9E3CC;border-radius:12px;padding:16px 18px;font-family:var(--mono);font-size:12.8px;line-height:1.9;margin-top:16px;overflow-x:auto}
 .code .cm{color:#729084}
+.tr-en{display:block;line-height:1.6}
+.tr-zh{display:block;margin-top:7px;padding-top:7px;border-top:1px dashed var(--line);color:var(--ink-3);font-size:12.8px;line-height:1.7}
 .tr{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:12px}
 .tr .th{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12.5px;color:var(--ink-3)}
 .tr p{margin-top:8px;font-size:13.3px;color:var(--ink-2);min-height:46px}
@@ -323,6 +325,7 @@ P_c      = a / (a + b)   prior a=6, b=4 → 60%</pre>
         <div class="player">
           <video id="vid" controls preload="metadata" poster="media/shots/01_step1.png">
             <source src="media/demo_en.mp4" type="video/mp4" />
+          <track kind="subtitles" src="media/demo_bilingual.vtt" srclang="zh" label="EN / 中文" />
           </video>
         </div>
         <div class="tr">
@@ -410,6 +413,8 @@ P_c      = a / (a + b)   prior a=6, b=4 → 60%</pre>
       <div class="flinks">
         <a href="deck.html">Pitch deck</a>
         <a href="media/demo_en.mp4">Demo video (MP4)</a>
+        <a href="script.html">Bilingual script</a>
+        <a href="media/demo_bilingual.srt">Subtitles (SRT)</a>
         <a href="#run">Run locally</a>
         <a href="../docs/screenshots/03_step2.png">Raw screenshots</a>
       </div>
@@ -421,22 +426,28 @@ P_c      = a / (a + b)   prior a=6, b=4 → 60%</pre>
 <script>
 const CHAPTERS = [
   { t: 1.4, cap: "It never asks where to buy, only what to eat today",
-    say: "This is FoodMind, a delivery assistant that remembers what you have eaten. It does not ask where to buy. It answers what to eat today." },
+    say: "This is FoodMind, a delivery assistant that remembers what you have eaten. It does not ask where to buy. It answers what to eat today." ,
+    zh: "这是 FoodMind，一个记得你吃过什么的点外卖助手。它不问你去哪里买，只回答今天吃什么。" },
   { t: 10.8, cap: "Voice in → occasion / budget band / taste / goal",
-    say: "One sentence is enough. Lunch is undecided, budget is thirty to forty, and I have had too much spice lately. Speech becomes text, and the agent extracts occasion, budget band, taste and a nutrition goal. Note the budget is a band, not one number." },
+    say: "One sentence is enough. Lunch is undecided, budget is thirty to forty, and I have had too much spice lately. Speech becomes text, and the agent extracts occasion, budget band, taste and a nutrition goal. Note the budget is a band, not one number." ,
+    zh: "一句话就够：午饭没想好，预算三十到四十，最近辣的吃太多。语音转文字，Agent 抽出场景、预算区间、口味和营养目标。注意预算是一个区间。" },
   { t: 30.0, cap: "It reads your memory: 68 orders / 60 days / 31 dishes",
-    say: "Then it reads your memory: sixty-eight orders across sixty days, thirty-one distinct dishes. Sichuan and Hunan is thirty-four percent, but you have had it three times in the last seven days, so spice fatigue is already inside the formula. It will not simply push spicy food again." },
+    say: "Then it reads your memory: sixty-eight orders across sixty days, thirty-one distinct dishes. Sichuan and Hunan is thirty-four percent, but you have had it three times in the last seven days, so spice fatigue is already inside the formula. It will not simply push spicy food again." ,
+    zh: "然后读你的记忆：六十天、六十八单、三十一种菜。川湘占三成四，但最近七天吃了三次，辣度疲劳已经进了公式，不会再把辣的推给你。" },
   { t: 50.3, cap: "Ambient = passive screen reading | Active = agent on the phone",
-    say: "What it sees is not a web page, it is a phone screen. On the left, ambient sensing reads screens in the background: broad coverage, incomplete fields. On the right, active sensing drives the phone itself: six screens, thirteen dishes, prices and distances filled in." },
+    say: "What it sees is not a web page, it is a phone screen. On the left, ambient sensing reads screens in the background: broad coverage, incomplete fields. On the right, active sensing drives the phone itself: six screens, thirteen dishes, prices and distances filled in." ,
+    zh: "它看到的是手机屏幕，不是网页。左边伴随感知在后台读屏：面广、字段残缺；右边主动感知直接驱动手机：六屏十三个菜品，价格和距离都补齐。" },
   { t: 71.3, cap: "36 candidates · 6 factors scored live · switch mode, re-rank",
-    say: "Thirty-six candidates scored live on six factors. Switch to nutrition first and the quinoa shrimp bowl jumps to the top. Switch to cheapest and the order changes again. Anything outside your budget band is cut, not quietly ranked lower." },
+    say: "Thirty-six candidates scored live on six factors. Switch to nutrition first and the quinoa shrimp bowl jumps to the top. Switch to cheapest and the order changes again. Anything outside your budget band is cut, not quietly ranked lower." ,
+    zh: "三十六道候选按六个因子实时打分。切营养优先，藜麦虾仁碗跳到第一；切省钱优先，排序又变。区间外的直接剔除。" },
   { t: 89.0, cap: "Compare only after you choose: item / promo / delivery / packaging",
-    say: "Only after you choose does it compare prices. For the same dish, each platform's payable price is split into item, discount, delivery and packaging. The cheapest is marked on the spot, so you never do that arithmetic yourself." },
+    say: "Only after you choose does it compare prices. For the same dish, each platform's payable price is split into item, discount, delivery and packaging. The cheapest is marked on the spot, so you never do that arithmetic yourself." ,
+    zh: "你选定之后才比价：同一道菜，三个平台的实付价拆成商品、优惠、配送、包装，最低价当场标出。" },
   { t: 105.5, cap: "One tap on like: preference 60% → 63.6%, written locally",
-    say: "Tap like when you are done. The Cantonese preference moves from sixty to sixty-three point six percent, written into the local database, and the next ranking changes immediately." },
+    say: "Tap like when you are done. The Cantonese preference moves from sixty to sixty-three point six percent, written into the local database, and the next ranking changes immediately." ,
+    zh: "吃完点喜欢，粤菜偏好从六成到六成三点六，写进本地库，下一次排序立刻不同。" },
   { t: 118.3, cap: "Every mock figure is labelled; the decision stays with you",
-    say: "Every simulated figure is labelled at the source, nothing pretends to be a live platform feed. The comparison is real, the algorithm is real, the preference learning is real. The decision stays with you." }
-];
+    say: "Every simulated figure is labelled at the source, nothing pretends to be a live platform feed. The comparison is real, the algorithm is real, the preference learning is real. The decision stays with you." }];
 
 const vid = document.getElementById('vid');
 const box = document.getElementById('chapters');
@@ -464,7 +475,10 @@ function sync() {
   CHAPTERS.forEach((c, i) => { if (t >= c.t - 0.2) idx = i; });
   const btns = box.querySelectorAll('.ch');
   btns.forEach((b, i) => b.classList.toggle('on', i === idx));
-  if (vid.currentTime > 0.2) cur.textContent = CHAPTERS[idx].say;
+  if (vid.currentTime > 0.2) {
+    cur.innerHTML = '<span class="tr-en">' + CHAPTERS[idx].say + '</span>' +
+                    '<span class="tr-zh">' + CHAPTERS[idx].zh + '</span>';
+  }
 }
 vid.addEventListener('timeupdate', sync);
 vid.addEventListener('loadedmetadata', sync);

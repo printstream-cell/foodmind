@@ -8,6 +8,7 @@ Three fields the form asks for, plus everything needed to reproduce them.
 | Pitch deck URL | https://foodmind-demo.app.workbuddy.host/deck.html?sharecode=OZLFUSIVSE |
 | Demo video URL | https://foodmind-demo.app.workbuddy.host/media/demo_en.mp4?sharecode=OZLFUSIVSE |
 
+Bilingual script (EN / 中文): https://foodmind-demo.app.workbuddy.host/script.html?sharecode=OZLFUSIVSE
 Landing page for both links: https://foodmind-demo.app.workbuddy.host/?sharecode=OZLFUSIVSE
 (file `index.html`; the deck and the player are one click away, all assets are relative paths)
 
@@ -95,6 +96,20 @@ from a browser or exported to PDF with the browser's print dialog.
 - Eight chapters, timestamps in `docs/media/demo_en.json`, mirrored in the landing page player
 - Recorded from the running app with Playwright; narration synthesised locally; frames composited with ffmpeg
 - Chapter starts: 1.4 · 10.8 · 30.0 · 50.3 · 71.3 · 89.0 · 105.5 · 118.3
+
+## 4. Bilingual script and subtitles
+
+`submission/SCRIPT.md` and `submission/script.html` pair every line: English on the left, Chinese on
+the right, aligned to the video's eight timecodes and the deck's twelve slides, plus eight paired Q&A
+answers. Subtitles are generated from the same table by `scripts/make_subtitles.py`, so the written
+script and the subtitle files cannot drift apart:
+
+| File | Content |
+| --- | --- |
+| `docs/media/demo_en.srt` | English only, 25 cues |
+| `docs/media/demo_zh.srt` | Chinese only, 25 cues |
+| `docs/media/demo_bilingual.srt` | English above Chinese |
+| `docs/media/demo_bilingual.vtt` | WebVTT, also attached to the player in the landing page |
 
 ## Publishing
 
