@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FoodMind — pitch deck</title>
+<style>
+:root{
+  --ink:#0E2A1E; --ink-2:#33513F; --ink-3:#6B8177;
+  --green:#14804A; --green-d:#0B5C36; --green-l:#E9F4EE;
+  --cream:#FBFAF5; --line:#DDE6DF; --amber:#9A6B14; --amber-l:#FBF1DC;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#0B1F16;color:var(--ink);font-family:var(--sans);overflow:hidden}
+.deck{position:fixed;inset:0;display:grid;place-items:center}
+.slide{position:absolute;inset:0;display:none;place-items:center;padding:0}
+.slide.on{display:grid}
+.canvas{width:min(100vw,calc(100vh * 16 / 9));height:min(100vh,calc(100vw * 9 / 16));background:var(--cream);
+  display:flex;flex-direction:column;padding:clamp(26px,3.4vw,54px) clamp(30px,4vw,66px);position:relative;overflow:hidden}
+.slide.on .canvas{animation:fade .32s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.top{display:flex;align-items:center;gap:10px;font-size:clamp(10px,1vw,12px);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.top .dot{width:9px;height:9px;border-radius:3px;background:var(--green)}
+.top b{color:var(--ink);letter-spacing:0;text-transform:none;font-size:clamp(11px,1.1vw,13px)}
+h1{font-size:clamp(26px,4.2vw,54px);line-height:1.1;letter-spacing:-.03em;margin:0}
+h2{font-size:clamp(20px,2.8vw,34px);line-height:1.18;letter-spacing:-.02em;margin:0}
+.kicker{font-size:clamp(11px,1.15vw,13px);letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-weight:700}
+p{margin:0;color:var(--ink-2);font-size:clamp(12px,1.35vw,17px);line-height:1.62}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.foot{position:absolute;left:clamp(30px,4vw,66px);right:clamp(30px,4vw,66px);bottom:clamp(16px,1.8vw,26px);
+  display:flex;justify-content:space-between;font-size:clamp(9px,.95vw,11.5px);color:#8CA396;border-top:1px solid var(--line);padding-top:9px}
+
+/* cover */
+.cover{justify-content:center;gap:clamp(14px,1.8vw,24px)}
+.cover h1{font-size:clamp(30px,4.8vw,62px);max-width:16ch}
+.cover h1 em{font-style:normal;color:var(--green)}
+.cover .sub{max-width:46ch}
+.pillrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pill{font-size:clamp(9px,1vw,12px);border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px;color:var(--ink-2)}
+.pill b{color:var(--ink)}
+.bigmark{position:absolute;right:-6%;bottom:-14%;width:44%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#DDF0E5,#F4FAF6 65%,#FBFAF5 75%);z-index:-1}
+
+/* generic */
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(12px,1.6vw,22px);min-height:0}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1vw,14px)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,18px)}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:clamp(12px,1.4vw,20px)}
+.card h3{font-size:clamp(12px,1.35vw,17px);margin:0 0 6px;font-weight:700}
+.card p{font-size:clamp(10px,1.15vw,14px);line-height:1.55}
+.num{font-family:var(--mono);font-size:clamp(22px,3vw,40px);font-weight:600;letter-spacing:-.02em;line-height:1}
+.num small{font-size:clamp(10px,1.1vw,13px);font-weight:400;color:var(--ink-3);margin-left:5px}
+.lbl{font-size:clamp(10px,1.1vw,13px);color:var(--ink-2);font-weight:600;margin-top:6px}
+.hint{font-size:clamp(9px,1vw,12px);color:var(--ink-3);margin-top:3px}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(7px,.9vw,12px)}
+.step{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(10px,1.1vw,15px)}
+.step .no{font-family:var(--mono);font-size:clamp(8px,.9vw,11px);color:var(--green);letter-spacing:.08em}
+.step h4{margin:4px 0 4px;font-size:clamp(11px,1.2vw,15px)}
+.step p{font-size:clamp(9px,1.02vw,12.5px);line-height:1.5}
+
+.dark{background:#0E2A1E;border-radius:14px;padding:clamp(14px,1.7vw,24px);color:#DDEAE2}
+.dark pre{margin:0;font-family:var(--mono);font-size:clamp(9px,1.05vw,13px);line-height:1.95;color:#B9E3CC;white-space:pre}
+.dark .cm{color:#7A9587}
+
+table{width:100%;border-collapse:collapse;font-size:clamp(9px,1.03vw,13px)}
+th{text-align:left;font-size:clamp(8px,.9vw,11px);text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);
+  font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line);background:#F3F7F4}
+td{padding:6px 8px;border-bottom:1px solid var(--line);color:var(--ink)}
+td.mono{font-family:var(--mono)}
+.tbl{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(12px,1.6vw,22px);align-items:center}
+.shot{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;padding:5px}
+.shot img{width:100%;display:block;border-radius:6px}
+.phone{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#0E2A1E;padding:5px}
+.phone img{width:100%;display:block;border-radius:12px}
+
+.tag{display:inline-block;font-size:clamp(8px,.9vw,11px);padding:2px 8px;border-radius:6px;font-weight:600}
+.t-real{background:var(--green-l);color:var(--green-d)}
+.t-mock{background:var(--amber-l);color:var(--amber)}
+.t-none{background:#F1EFE9;color:#7A6A5A}
+
+/* chrome */
+.nav{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:14px;
+  padding:10px;background:linear-gradient(to top,rgba(11,31,22,.95),rgba(11,31,22,0));z-index:20}
+.nav button{appearance:none;border:1px solid #2C4A38;background:#12281D;color:#CFE6D8;font:inherit;font-size:12px;
+  padding:5px 12px;border-radius:8px;cursor:pointer}
+.nav button:hover{background:#1A3527}
+.dots{display:flex;gap:6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#33523F;cursor:pointer;display:block}
+.dots i.on{background:#3FBF7B}
+.count{color:#8CA396;font-family:var(--mono);font-size:11.5px;min-width:44px;text-align:center}
+.hintkey{color:#5E7A6A;font-size:11px}
+@media(max-width:760px){.hintkey{display:none}}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+<section class="slide on">
+  <div class="canvas cover">
+    <div class="bigmark"></div>
+    <div class="top"><span class="dot"></span><b>FoodMind</b><span>· hackathon build · 2026</span></div>
+    <h1>It never asks where to buy.<br>It answers <em>what to eat today</em>.</h1>
+    <p class="sub">A personal food butler that remembers what you ate, sees what is around you, and only then compares prices across three platforms.</p>
+    <div class="pillrow">
+      <span class="pill"><b>OpenClaw</b> Skill + <b>MCP</b> tools</span>
+      <span class="pill"><b>SQLite</b> local memory</span>
+      <span class="pill"><b>Ambient + active</b> GUI perception</span>
+      <span class="pill"><b>6</b> steps, all computed</span>
+    </div>
+    <div class="foot"><span>Case page · submission/index.html</span><span>01 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>Problem</b></div>
+    <div class="body">
+      <h2>Three things decide this meal. No single app holds all three.</h2>
+      <div class="row3">
+        <div class="card"><div class="num">your history</div><div class="lbl">Split across Meituan, Ele.me, Shangou</div><div class="hint">Nobody can answer "have I been eating too spicy"</div></div>
+        <div class="card"><div class="num">nearby supply</div><div class="lbl">Prices, promos, delivery windows</div><div class="hint">Changes hourly; only visible inside each app</div></div>
+        <div class="card"><div class="num">today's gap</div><div class="lbl">Fibre, vegetables, oil, salt</div><div class="hint">Never surfaced at the moment of choice</div></div>
+      </div>
+      <p>So the loop becomes: open three apps, scroll, compare by feel, order the same few dishes. Ten minutes a day, and the 60-day trend gets worse.</p>
+    </div>
+    <div class="foot"><span>Problem</span><span>02 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>Insight</b></div>
+    <div class="body">
+      <h2>The feed optimises conversion. Nobody optimises your 60-day trajectory.</h2>
+      <div class="row2">
+        <div class="card"><h3>What ranking rewards</h3><p>Clicks and order value. The more fried and spicy you order, the more it pushes — short-term satisfaction compounds into long-term imbalance.</p></div>
+        <div class="card"><h3>What the user needs</h3><p>A decision that holds last month's taste, last week's fatigue and today's nutrition gap at once — then a price check, not a price hunt.</p></div>
+      </div>
+      <div class="dark"><pre>Our bet: <span class="cm">personal memory + real nearby supply + nutrition</span> in one loop,
+and <span class="cm">price comparison stays a last, cheap step</span> — not the entry point.</pre></div>
+    </div>
+    <div class="foot"><span>Insight</span><span>03 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>The loop</b></div>
+    <div class="body">
+      <h2>Six steps. Every number computed, none written into the copy.</h2>
+      <div class="steps">
+        <div class="step"><div class="no">01</div><h4>Intent</h4><p>Voice or text → occasion, budget band, taste, goal. Five budget-parse modes.</p></div>
+        <div class="step"><div class="no">02</div><h4>Memory</h4><p>68 orders → L, S, fatigue F, blended U_c, six persona labels, health score.</p></div>
+        <div class="step"><div class="no">03</div><h4>Perception</h4><p>Ambient screen reads widen the pool; an agent fills the missing fields.</p></div>
+        <div class="step"><div class="no">04</div><h4>Ranking</h4><p>Six weighted factors, budget-band price factor, same-cuisine penalty.</p></div>
+        <div class="step"><div class="no">05</div><h4>Compare</h4><p>Same dish, three platforms, payable = item − promo + delivery + packaging.</p></div>
+        <div class="step"><div class="no">06</div><h4>Learn</h4><p>Likes update a Beta posterior in SQLite; Step 4 scores move immediately.</p></div>
+      </div>
+      <p>Data flows one way, and every step states whether it is real or mocked.</p>
+    </div>
+    <div class="foot"><span>The loop</span><span>04 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>Memory</b></div>
+    <div class="body">
+      <h2>What six weeks of orders actually say</h2>
+      <div class="row3">
+        <div class="card"><div class="num">68<small>orders</small></div><div class="hint">60 days · 31 distinct dishes · 54% repeats</div></div>
+        <div class="card"><div class="num">34<small>%</small></div><div class="lbl">Sichuan &amp; Hunan share</div><div class="hint">3 of the last 7 orders — spice fatigue triggered</div></div>
+        <div class="card"><div class="num">47<small>/100</small></div><div class="lbl">Structure health score</div><div class="hint">Vegetables 20% of main meals · 3.3 g fibre/day</div></div>
+      </div>
+      <div class="row2">
+        <div class="dark"><pre>U_c = 0.5·L_c + 0.3·S_c + 0.2·C_c − 0.15·F_c
+<span class="cm">L long-term · S last 7 days · C conflict with this request · F fatigue</span></pre></div>
+        <div class="card"><h3>Labels come with evidence</h3><p>Heavy oil 0.62/1.0 · night eating 7 orders · breakfast routine 22% · diet-aware 9% · vegetable gap · price-aware at ¥26.9. Each one prints its threshold, not a vibe.</p></div>
+      </div>
+    </div>
+    <div class="foot"><span>Memory</span><span>05 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>Algorithm</b></div>
+    <div class="body">
+      <h2>Explainable weighting, switchable as a set</h2>
+      <div class="split">
+        <div class="dark"><pre>history = clip(0.90 · U_c · (0.55 + 0.75·P_c))
+score   = 100 · Σ w_i · f_i
+final   = score · (1 − 0.10 · n_same_cuisine)
+price_f = 1.0 in band | 0.92 below | 1 − over/width
+P_c     = a/(a+b)  prior 6/4 → 60%</pre></div>
+        <div class="tbl">
+          <table>
+            <thead><tr><th>Mode</th><th>Taste</th><th>Hist.</th><th>Rating</th><th>Dist.</th><th>Price</th><th>Nutr.</th></tr></thead>
+            <tbody>
+              <tr><td>Taste first</td><td class="mono">34%</td><td class="mono">26%</td><td class="mono">10%</td><td class="mono">4%</td><td class="mono">10%</td><td class="mono">16%</td></tr>
+              <tr><td>Balanced</td><td class="mono">22%</td><td class="mono">24%</td><td class="mono">14%</td><td class="mono">10%</td><td class="mono">12%</td><td class="mono">18%</td></tr>
+              <tr><td>Nutrition</td><td class="mono">10%</td><td class="mono">12%</td><td class="mono">10%</td><td class="mono">6%</td><td class="mono">10%</td><td class="mono">52%</td></tr>
+              <tr><td>Cheapest</td><td class="mono">12%</td><td class="mono">12%</td><td class="mono">10%</td><td class="mono">8%</td><td class="mono">48%</td><td class="mono">10%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p>Switching mode re-ranks instantly because the weights are parameters, not branches in code.</p>
+    </div>
+    <div class="foot"><span>Algorithm</span><span>06 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>Budget as a band</b></div>
+    <div class="body">
+      <h2>"Around 35" and "under 35" are not the same constraint</h2>
+      <div class="split">
+        <div class="tbl">
+          <table>
+            <thead><tr><th>User says</th><th>Parsed</th><th>Mode</th></tr></thead>
+            <tbody>
+              <tr><td>30-40 / 30 to 40 / 30~40</td><td class="mono">¥30–40</td><td class="mono">range</td></tr>
+              <tr><td>around 35 / 35-ish</td><td class="mono">¥30–40</td><td class="mono">around ±5</td></tr>
+              <tr><td>no more than 25 / at most 30</td><td class="mono">¥18–25</td><td class="mono">cap ×0.72</td></tr>
+              <tr><td>at least 40</td><td class="mono">¥40–60</td><td class="mono">floor ×1.5</td></tr>
+              <tr><td>not mentioned</td><td class="mono">¥25–35</td><td class="mono">default</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <div class="card"><h3>Why it matters</h3><p>A single number forces the price factor to chase the minimum — you get cheap, not right. A band rewards the inside and still filters absurd outliers.</p></div>
+          <div class="card" style="margin-top:10px"><h3>Live effect</h3><p>Default ¥30–40: 12 of 36 candidates in band, 1 filtered above the cap. Drag to ¥18–26: 14 selectable, 22 filtered, ranking recomputed.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span>Budget as a band</span><span>07 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>Perception</b></div>
+    <div class="body">
+      <h2>Two senses, deliberately different</h2>
+      <div class="split">
+        <div class="row2">
+          <div class="card"><h3>Ambient · screen reading</h3><p>11 reads → 9 unique, 36% complete. Zero friction, spans apps, but ratings and distance are usually missing.</p></div>
+          <div class="card"><h3>Active · agent on the phone</h3><p>8 actions, 6 screens, 13 dishes → 6 unique, 6 fields each. Precise, but intrusive and needs permission.</p></div>
+          <div class="card" style="grid-column:1 / -1"><h3>So: sweep, then complete</h3><p>Ambient widens the candidate pool during the day; active fills the key fields at the moment of decision. Both normalise into one candidate schema, so Step 4 never cares which path produced a dish.</p></div>
+        </div>
+        <div class="phone"><img src="media/active_session.gif" alt="Agent operating a delivery app, replay" /></div>
+      </div>
+      <p class="hint">The replay above is a pre-recorded session on a simulated phone; screens carry a "simulated UI" watermark. Live device control needs Appium or an accessibility service.</p>
+    </div>
+    <div class="foot"><span>Perception</span><span>08 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>Recommendation</b></div>
+    <div class="body">
+      <h2>Ranking you can take apart</h2>
+      <div class="split">
+        <div class="shot"><img src="media/shots/05_step4.png" alt="Recommendation screen" /></div>
+        <div>
+          <div class="card"><h3>Every card exposes its factors</h3><p>Score, price position in the band, estimated kcal range, protein and fibre, and the two or three reasons that moved it up.</p></div>
+          <div class="card" style="margin-top:10px"><h3>Then, and only then, price</h3><p>Same dish check → payable on three platforms → cheapest and fastest flagged, with the gap to your band stated in yuan.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span>Recommendation</span><span>09 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>Feedback</b></div>
+    <div class="body">
+      <h2>One tap, and the next ranking is different</h2>
+      <div class="split">
+        <div class="dark"><pre>prior      a=6, b=4      → P = 60.0%
+one like   a=7, b=4      → P = 63.6%
+one dislike a=6, b=5      → P = 54.5%
+
+<span class="cm">P feeds history weight; history feeds score;
+score reorders Step 4 on the next render.</span></pre></div>
+        <div class="shot"><img src="media/shots/09_after_feedback_recs.png" alt="Ranking after feedback" /></div>
+      </div>
+      <p>Confirmed meals also write into nutrition, so the health view and the ranking share the same record — not two separate storylines.</p>
+    </div>
+    <div class="foot"><span>Feedback</span><span>10 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>Reality check</b></div>
+    <div class="body">
+      <h2>What is real, what is mocked, what we refuse to build</h2>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>Capability</th><th>Status</th><th>Note</th></tr></thead>
+          <tbody>
+            <tr><td>Intent, budget band, profile, ranking, nutrition, payable, Bayesian update</td><td><span class="tag t-real">Real</span></td><td>Computed live from 68 mock orders; 27 assertions cover it</td></tr>
+            <tr><td>Voice input</td><td><span class="tag t-mock">Preset</span></td><td>Preset clip + known transcript until an ASR key is set</td></tr>
+            <tr><td>Active perception, ambient events, quotes, history</td><td><span class="tag t-mock">Mock</span></td><td>Fixed seed and recorded sessions; labelled in the UI</td></tr>
+            <tr><td>Screenshot parsing</td><td><span class="tag t-real">Optional</span></td><td>Genuine with a vision key</td></tr>
+            <tr><td>Automatic ordering</td><td><span class="tag t-none">Not built</span></td><td>Decision and payment stay with the user</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="foot"><span>Reality check</span><span>11 / 12</span></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="canvas">
+    <div class="top"><span class="dot"></span><b>Next</b></div>
+    <div class="body">
+      <h2>What two more weeks would buy</h2>
+      <div class="row3">
+        <div class="card"><div class="num">01</div><div class="lbl">Live perception</div><div class="hint">Appium / accessibility control on a real device; drop the simulated screens.</div></div>
+        <div class="card"><div class="num">02</div><div class="lbl">Real quotes</div><div class="hint">Coupons and dynamic delivery pricing; per-item same-dish verification.</div></div>
+        <div class="card"><div class="num">03</div><div class="lbl">Privacy by design</div><div class="hint">Per-account memory, dish fields only, export and erase on demand.</div></div>
+      </div>
+      <p>Reproduce it in three commands: <span class="mono">pip install -r requirements.txt &amp;&amp; streamlit run app.py</span>. Self-tests: <span class="mono">python3 selftest.py</span>.</p>
+      <div class="pillrow"><span class="pill">Case page: index.html</span><span class="pill">Demo video: media/demo_en.mp4</span><span class="pill">MIT licensed</span></div>
+    </div>
+    <div class="foot"><span>Next</span><span>12 / 12</span></div>
+  </div>
+</section>
+
+</div>
+
+<div class="nav">
+  <button type="button" id="prev">← Prev</button>
+  <div class="dots" id="dots"></div>
+  <span class="count mono" id="count">1 / 12</span>
+  <button type="button" id="next">Next →</button>
+  <span class="hintkey">← → keys · click dots · F for fullscreen</span>
+</div>
+
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+const dots = document.getElementById('dots');
+const count = document.getElementById('count');
+let i = 0;
+
+slides.forEach((_, k) => {
+  const d = document.createElement('i');
+  d.addEventListener('click', () => go(k));
+  dots.appendChild(d);
+});
+
+function go(k) {
+  i = Math.max(0, Math.min(slides.length - 1, k));
+  slides.forEach((s, n) => s.classList.toggle('on', n === i));
+  [...dots.children].forEach((d, n) => d.classList.toggle('on', n === i));
+  count.textContent = (i + 1) + ' / ' + slides.length;
+  const f = slides[i].querySelector('.foot span:last-child');
+  if (f) f.textContent = String(i + 1).padStart(2, '0') + ' / ' + slides.length;
+  history.replaceState(null, '', '#' + (i + 1));
+}
+
+document.getElementById('next').addEventListener('click', () => go(i + 1));
+document.getElementById('prev').addEventListener('click', () => go(i - 1));
+window.addEventListener('keydown', e => {
+  if (['ArrowRight', 'PageDown', ' ', 'n'].includes(e.key)) { e.preventDefault(); go(i + 1); }
+  if (['ArrowLeft', 'PageUp', 'p'].includes(e.key)) { e.preventDefault(); go(i - 1); }
+  if (e.key === 'Home') go(0);
+  if (e.key === 'End') go(slides.length - 1);
+  if (e.key === 'f' || e.key === 'F') {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else document.documentElement.requestFullscreen();
+  }
+});
+document.getElementById('deck').addEventListener('click', e => {
+  if (e.target.closest('.nav') || e.target.closest('a')) return;
+  go(i + (e.clientX > window.innerWidth * 0.62 ? 1 : 0));
+});
+
+const start = parseInt((location.hash || '#1').slice(1), 10);
+go(Number.isFinite(start) ? start - 1 : 0);
+</script>
+</body>
+</html>

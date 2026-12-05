@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FoodMind — an AI food butler that answers "what to eat today"</title>
+<meta name="description" content="FoodMind: personal dietary memory + ambient/active GUI perception + three-platform price comparison. Hackathon case page: how the loop works, what is real, what is mocked." />
+<style>
+:root{
+  --ink:#0E2A1E; --ink-2:#33513F; --ink-3:#6B8177;
+  --green:#14804A; --green-d:#0B5C36; --green-l:#E9F4EE;
+  --cream:#FBFAF5; --card:#FFFFFF; --line:#DDE6DF;
+  --amber:#9A6B14; --amber-l:#FBF1DC;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:15.5px;line-height:1.72;-webkit-font-smoothing:antialiased}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;line-height:1.25;letter-spacing:-0.015em}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+header{position:sticky;top:0;z-index:50;background:rgba(251,250,245,.9);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:22px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em}
+.logo{width:26px;height:26px;border-radius:8px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+.brand small{display:block;font-weight:400;font-size:11.5px;color:var(--ink-3);letter-spacing:0}
+nav{display:flex;gap:18px;margin-left:auto;font-size:13.5px}
+nav a{color:var(--ink-2)}
+nav a:hover{color:var(--green);text-decoration:none}
+@media(max-width:940px){nav{display:none}}
+
+.hero{padding:64px 0 34px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--green-d);background:var(--green-l);border:1px solid #CFE4D8;padding:4px 10px;border-radius:999px}
+.hero h1{font-size:clamp(32px,4.8vw,54px);margin:20px 0 0;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--green)}
+.lede{margin-top:18px;max-width:650px;color:var(--ink-2);font-size:16.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:12.5px;color:var(--ink-2);border:1px solid var(--line);background:#fff;padding:4px 10px;border-radius:999px}
+.chip b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:10px;font-weight:600;font-size:14px;border:1px solid transparent}
+.btn-p{background:var(--green);color:#fff}
+.btn-p:hover{background:var(--green-d);text-decoration:none}
+.btn-s{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-s:hover{border-color:var(--green);color:var(--green);text-decoration:none}
+.shot{margin:44px 0 0;border:1px solid var(--line);border-radius:16px;background:#fff;padding:10px;box-shadow:0 18px 44px -26px rgba(14,42,30,.35)}
+.shot img{width:100%;display:block;border-radius:10px}
+.shot figcaption{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--ink-3);padding:8px 4px 2px}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+.shead{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.snum{font-family:var(--mono);font-size:12px;color:var(--green);letter-spacing:.06em}
+.shead h2{font-size:clamp(22px,3vw,30px);font-weight:750}
+.sub{color:var(--ink-3);max-width:740px;margin-top:8px;font-size:14.5px}
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px}
+@media(max-width:820px){.grid3,.grid2{grid-template-columns:1fr}}
+
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px}
+.stat .v{font-family:var(--mono);font-size:30px;font-weight:600;letter-spacing:-.02em}
+.stat .v small{font-size:14px;font-weight:400;color:var(--ink-3);margin-left:4px}
+.stat .k{font-size:13px;color:var(--ink-2);margin-top:6px;font-weight:600}
+.stat .n{font-size:12.5px;color:var(--ink-3);margin-top:4px}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font-size:16px;font-weight:700}
+.card p{color:var(--ink-2);font-size:13.8px;margin-top:8px}
+
+.loop{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+@media(max-width:820px){.loop{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.step .no{font-family:var(--mono);font-size:11.5px;color:var(--green);letter-spacing:.08em}
+.step h4{font-size:15.5px;margin-top:6px;font-weight:700}
+.step p{font-size:13.4px;color:var(--ink-2);margin-top:7px}
+.step .tag{margin-top:11px;display:inline-block;font-size:11.5px;color:var(--green-d);background:var(--green-l);border-radius:6px;padding:2px 8px}
+
+.dark{background:#0E2A1E;color:#DDEAE2;border-radius:16px;padding:26px 26px 22px;margin-top:26px;overflow:hidden}
+.dark h3{color:#fff;font-size:15px;font-weight:650}
+.dark pre{margin:14px 0 0;font-family:var(--mono);font-size:12.6px;line-height:2.05;color:#B9E3CC;overflow-x:auto}
+.dark .cm{color:#7E9A8B}
+.dark .note{color:#8FA898;font-size:12.4px;margin-top:16px;border-top:1px solid #22452F;padding-top:14px;line-height:1.7}
+
+table{width:100%;border-collapse:collapse;font-size:13.6px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3);font-weight:600;background:#F5F8F5}
+td.mono{font-family:var(--mono);font-size:12.8px}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px;margin-top:18px}
+
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+@media(max-width:820px){.compare{grid-template-columns:1fr}}
+.pbox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;border-top:3px solid var(--green)}
+.pbox.alt{border-top-color:var(--amber)}
+.pbox h4{font-size:15.5px}
+.pbox .kv{display:grid;grid-template-columns:84px 1fr;gap:6px 10px;margin:14px 0 0;font-size:13.2px}
+.pbox .kv dt{color:var(--ink-3)}
+.pbox .kv dd{margin:0;color:var(--ink)}
+.media-row{display:grid;grid-template-columns:266px 1fr;gap:24px;align-items:start;margin-top:28px}
+@media(max-width:820px){.media-row{grid-template-columns:1fr}}
+.phone{background:#0E2A1E;border-radius:26px;padding:10px;box-shadow:0 20px 40px -24px rgba(14,42,30,.5)}
+.phone img{width:100%;display:block;border-radius:18px}
+
+.vrow{display:grid;grid-template-columns:1.55fr 1fr;gap:22px;align-items:start;margin-top:26px}
+@media(max-width:900px){.vrow{grid-template-columns:1fr}}
+video{width:100%;display:block;border-radius:12px;background:#000;border:1px solid var(--line)}
+.player{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px}
+.chapters{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 6px;max-height:392px;overflow:auto}
+.ch{display:grid;grid-template-columns:56px 1fr;gap:10px;padding:8px 12px;border-radius:8px;cursor:pointer;font-size:13.1px;align-items:baseline;border:0;background:transparent;text-align:left;width:100%;font-family:inherit;color:inherit}
+.ch:hover{background:#F3F8F4}
+.ch .t{font-family:var(--mono);font-size:11.8px;color:var(--green)}
+.ch .c{color:var(--ink-2)}
+.ch.on{background:var(--green-l)}
+.ch.on .c{color:var(--ink);font-weight:600}
+.code{background:#0E2A1E;color:#B9E3CC;border-radius:12px;padding:16px 18px;font-family:var(--mono);font-size:12.8px;line-height:1.9;margin-top:16px;overflow-x:auto}
+.code .cm{color:#729084}
+.tr{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:12px}
+.tr .th{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12.5px;color:var(--ink-3)}
+.tr p{margin-top:8px;font-size:13.3px;color:var(--ink-2);min-height:46px}
+
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+@media(max-width:820px){.gal{grid-template-columns:1fr}}
+.gal figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px}
+.gal img{width:100%;display:block;border-radius:8px}
+.gal figcaption{font-size:12.2px;color:var(--ink-3);padding:7px 4px 2px;display:flex;justify-content:space-between;gap:10px}
+
+.pill{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:6px;white-space:nowrap;font-weight:600}
+.p-real{background:var(--green-l);color:var(--green-d)}
+.p-mock{background:var(--amber-l);color:var(--amber)}
+.p-none{background:#F3F1EC;color:#7A6A5A}
+
+.road{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+@media(max-width:820px){.road{grid-template-columns:1fr}}
+.road .card .q{font-family:var(--mono);font-size:11.5px;color:var(--ink-3)}
+
+footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--ink-3);font-size:13px}
+.fgrid{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between}
+.flinks{display:flex;flex-wrap:wrap;gap:16px}
+.flinks a{color:var(--ink-2)}
+.fine{max-width:720px;margin-top:18px;line-height:1.8;font-size:12.4px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <div class="brand"><span class="logo">F</span><span>FoodMind<small>Personal food butler</small></span></div>
+    <nav>
+      <a href="#problem">Problem</a>
+      <a href="#loop">The loop</a>
+      <a href="#algo">Algorithm</a>
+      <a href="#perception">Perception</a>
+      <a href="#demo">Demo</a>
+      <a href="#bounds">Boundaries</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <span class="eyebrow">Hackathon demo · runnable &amp; interactive</span>
+  <h1>It never asks where to buy.<br>It answers <em>what to eat today</em>.</h1>
+  <p class="lede">FoodMind folds personal dietary memory, nearby supply and nutrition structure into a single decision loop: understand you first, see what is actually around you, compare prices last. Six steps — and every like you tap changes the next ranking.</p>
+  <div class="chips">
+    <span class="chip"><b>OpenClaw</b> Skill</span>
+    <span class="chip"><b>MCP</b> server · 7 tools</span>
+    <span class="chip"><b>SQLite</b> local memory</span>
+    <span class="chip"><b>3</b> platforms, same-dish compare</span>
+    <span class="chip"><b>68</b> deterministic mock orders</span>
+  </div>
+  <div class="cta">
+    <a class="btn btn-p" href="#demo">Watch the 2-minute demo</a>
+    <a class="btn btn-s" href="deck.html">Open the pitch deck</a>
+    <a class="btn btn-s" href="#run">Run it locally</a>
+  </div>
+
+  <figure class="shot">
+    <img src="media/shots/05_step4.png" alt="FoodMind step 4: recommendation with budget band" />
+    <figcaption>
+      <span>Step 4 · Recommendation — budget band ¥30–40, 36 candidates scored live</span>
+      <span class="mono">1280 × 800</span>
+    </figcaption>
+  </figure>
+</div>
+
+<section id="problem">
+  <div class="wrap">
+    <div class="shead"><span class="snum">01</span><h2>Delivery apps solve "where to buy". You are stuck on "what to eat".</h2></div>
+    <p class="sub">That decision needs three things at once: your history, the real nearby supply, and today's nutrition gap. No single app has all three — so you swipe across three platforms for ten minutes and order the same few dishes again.</p>
+    <div class="grid3">
+      <div class="stat"><div class="v">31<small>dishes / 60 days</small></div><div class="k">Repetition fatigue</div><div class="n">68 orders touched only 31 dishes; 54% were repeats</div></div>
+      <div class="stat"><div class="v">20<small>%</small></div><div class="k">Vegetable coverage, lunch &amp; dinner</div><div class="n">3.3 g fibre per day · health score 47/100</div></div>
+      <div class="stat"><div class="v">¥26.9</div><div class="k">Average ticket</div><div class="n">Clustered in ¥25–35: price-aware, not price-only</div></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>The platform knows your orders, not your body</h3><p>Ranking optimises conversion: the more fried and spicy you order, the more it pushes. Short-term satisfaction compounds into long-term imbalance — and nobody is optimising for the 60-day trajectory.</p></div>
+      <div class="card"><h3>Your memory is split across three apps</h3><p>Meituan, Ele.me and Taobao Shangou each hold a slice. None can answer "have I been eating too spicy lately", and none tells you what the next meal should cover.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="loop">
+  <div class="wrap">
+    <div class="shead"><span class="snum">02</span><h2>Six steps, each one computed</h2></div>
+    <p class="sub">Every number on screen comes from code, not from copy. Anything tagged "real" below is reproducible with the self-test script in the repository.</p>
+    <div class="loop">
+      <div class="step"><div class="no">STEP 01</div><h4>Intent</h4><p>Voice or text in; occasion, budget band, taste and goal out. Budget parsing handles ranges, "around", caps, floors and fallback.</p><span class="tag">Rule engine, LLM optional</span></div>
+      <div class="step"><div class="no">STEP 02</div><h4>Dietary memory</h4><p>68 orders yield long-term L, short-term S, fatigue F and blended U_c, then six evidence-backed persona labels and a health score.</p><span class="tag">SQLite + Bayesian</span></div>
+      <div class="step"><div class="no">STEP 03</div><h4>GUI perception</h4><p>Ambient screen-reading widens the candidate pool; an agent operating the phone fills the missing fields. Both paths normalise into one pool.</p><span class="tag">Recorded session + events</span></div>
+      <div class="step"><div class="no">STEP 04</div><h4>Recommendation</h4><p>Six weighted factors, budget-band scoring, same-cuisine diversity penalty. Switching taste / balanced / nutrition / cheap re-ranks instantly.</p><span class="tag">Parameterised weights</span></div>
+      <div class="step"><div class="no">STEP 05</div><h4>Price comparison</h4><p>Same-dish check, then payable = item − promo + delivery + packaging per platform; lowest and fastest flagged, plus whether it lands in your band.</p><span class="tag">Payable-price model</span></div>
+      <div class="step"><div class="no">STEP 06</div><h4>Health &amp; feedback</h4><p>Only confirmed meals enter nutrition; likes and dislikes update a Beta posterior in SQLite and move Step 4 scores on the spot.</p><span class="tag">a/(a+b) online update</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="algo">
+  <div class="wrap">
+    <div class="shead"><span class="snum">03</span><h2>Preference is not a label. It is explainable weighting.</h2></div>
+    <p class="sub">Long-term taste would drown a single request, so a conflict term C_c is subtracted directly; fatigue F penalises cuisines you just ate. Weights switch as a set per mode instead of patching a few ifs.</p>
+
+    <div class="dark">
+      <h3>Core formulas</h3>
+      <pre>U_c      = 0.50·L_c + 0.30·S_c + 0.20·C_c − 0.15·F_c   <span class="cm"># C_c ∈ [−1,1], conflicts are negative</span>
+history  = clip(0.90 · U_c · (0.55 + 0.75·P_c))        <span class="cm"># P_c from local Beta posterior</span>
+score    = 100 · Σ w_i·f_i                              <span class="cm"># taste/history/rating/distance/price/nutrition</span>
+final    = score · (1 − 0.10 · n_same_cuisine)          <span class="cm"># diversity constraint</span>
+price_f  = 1.0 in band | 0.92 below lower | 1 − over/width
+payable  = item − promo + delivery + packaging
+P_c      = a / (a + b)   prior a=6, b=4 → 60%</pre>
+      <div class="note">Example: at the default band of ¥30–40, 12 of 36 candidates land inside and 1 is filtered above the cap. Drag the slider to ¥18–26 and only 14 remain selectable, 22 filtered — ranking recomputed live.</div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Mode</th><th>Taste</th><th>History</th><th>Rating</th><th>Distance</th><th>Price</th><th>Nutrition</th></tr></thead>
+        <tbody class="mono">
+          <tr><td style="font-family:var(--sans)">Taste first</td><td>34%</td><td>26%</td><td>10%</td><td>4%</td><td>10%</td><td>16%</td></tr>
+          <tr><td style="font-family:var(--sans)">Balanced</td><td>22%</td><td>24%</td><td>14%</td><td>10%</td><td>12%</td><td>18%</td></tr>
+          <tr><td style="font-family:var(--sans)">Nutrition first</td><td>10%</td><td>12%</td><td>10%</td><td>6%</td><td>10%</td><td>52%</td></tr>
+          <tr><td style="font-family:var(--sans)">Cheapest</td><td>12%</td><td>12%</td><td>10%</td><td>8%</td><td>48%</td><td>10%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:34px;font-size:16px">Why the budget is a band, not a number</h3>
+    <p class="sub">"Around 35" and "no more than 35" are different constraints. A band lets the system express both a quality floor and a spending cap — and lets the price factor reward the inside instead of chasing the minimum.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>What the user says</th><th>Parsed as</th><th>Mode</th></tr></thead>
+        <tbody>
+          <tr><td>30-40 / 30 to 40 / 30~40</td><td class="mono">¥30–40</td><td class="mono">range</td></tr>
+          <tr><td>around 35 / 35-ish / just over 35</td><td class="mono">¥30–40</td><td class="mono">around (±5)</td></tr>
+          <tr><td>no more than 25 / at most 30</td><td class="mono">¥18–25</td><td class="mono">cap (×0.72)</td></tr>
+          <tr><td>at least 40</td><td class="mono">¥40–60</td><td class="mono">floor (×1.5)</td></tr>
+          <tr><td>no budget mentioned</td><td class="mono">¥25–35</td><td class="mono">default</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="perception">
+  <div class="wrap">
+    <div class="shead"><span class="snum">04</span><h2>Two perception paths: one widens the pool, one fills the gaps</h2></div>
+    <p class="sub">They are not two skins on the same thing. Ambient sensing is zero-friction but incomplete; active sensing is precise but needs permissions and attention. So sweep first, then complete.</p>
+    <div class="compare">
+      <div class="pbox">
+        <h4>Active · an agent operates the phone</h4>
+        <dl class="kv">
+          <dt>Trigger</dt><dd>When the user is actually deciding</dd>
+          <dt>Coverage</dt><dd>8 actions / 6 screens / 13 dishes → 6 unique</dd>
+          <dt>Fields</dt><dd>6 per dish; spice and ingredients filled from the local catalog</dd>
+          <dt>Cost</dt><dd>Intrusive; needs accessibility or automation permission</dd>
+          <dt>Role</dt><dd>Completes key fields before the decision</dd>
+        </dl>
+      </div>
+      <div class="pbox alt">
+        <h4>Ambient · passive screen reading</h4>
+        <dl class="kv">
+          <dt>Trigger</dt><dd>Everyday browsing the user does anyway</dd>
+          <dt>Coverage</dt><dd>11 reads / 9 unique / spans apps</dd>
+          <dt>Fields</dt><dd>36% average completeness; ratings and distance often missing</dd>
+          <dt>Cost</dt><dd>Zero friction, but partial and repetitive</dd>
+          <dt>Role</dt><dd>Widens the pool before the decision</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="media-row">
+      <div class="phone"><img src="media/active_session.gif" alt="Animated replay of an agent operating a food delivery app" /></div>
+      <div>
+        <h3 style="font-size:16px">9-second capture replay</h3>
+        <p class="sub" style="margin-top:8px">Launch, confirm location, open nearby food, filter by category, scroll the list, enter a store, extract fields, go back — every action carries coordinates and timing on a session timeline. The screens in the replay are simulated and watermarked "simulated UI".</p>
+        <div class="tbl-wrap" style="margin-top:16px">
+          <table>
+            <thead><tr><th>Session</th><th>Value</th></tr></thead>
+            <tbody>
+              <tr><td>Session ID</td><td class="mono">MT-2026-12-04-1132</td></tr>
+              <tr><td>Driver</td><td class="mono">Open-AutoGLM + accessibility service</td></tr>
+              <tr><td>Actions / elapsed</td><td class="mono">8 steps · 41.6 s</td></tr>
+              <tr><td>Output</td><td class="mono">6 dishes · 6 fields each</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="sub" style="margin-top:12px;font-size:12.6px">This is a pre-recorded capture session, not live phone control; a real device needs Appium or an accessibility service. Only the vision path with an uploaded screenshot is genuine parsing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="wrap">
+    <div class="shead"><span class="snum">05</span><h2>Six steps in one take</h2></div>
+    <p class="sub">A screen recording of the real UI with English narration: full frame on top, caption band below, so nothing is covered. Click a chapter to jump; the transcript follows playback.</p>
+    <div class="vrow">
+      <div>
+        <div class="player">
+          <video id="vid" controls preload="metadata" poster="media/shots/01_step1.png">
+            <source src="media/demo_en.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="tr">
+          <div class="th"><strong>Narration transcript</strong><span class="mono" id="tc">00:00 / 02:13</span></div>
+          <p id="cur">Press play — the transcript follows the video.</p>
+        </div>
+      </div>
+      <div>
+        <div class="chapters" id="chapters"></div>
+        <div class="code" id="run">
+          <span class="cm"># run locally (Python 3.10+)</span><br>
+          cd foodmind<br>
+          python3 -m pip install -r requirements.txt<br>
+          streamlit run app.py  <span class="cm"># → http://localhost:8501</span>
+        </div>
+        <p class="sub" style="margin-top:10px;font-size:12.4px">The database and demo data are created on first run; the sidebar reset returns to a clean state. The interface ships in Chinese for the first market — narration and all submission material are in English.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="wrap">
+    <div class="shead"><span class="snum">06</span><h2>Every step can be reproduced</h2></div>
+    <p class="sub">27 algorithm assertions, 8 MCP protocol requests and a headless six-step walkthrough — all runnable from a plain command line, no browser needed.</p>
+    <div class="grid3">
+      <div class="stat"><div class="v">27/27</div><div class="k">Pipeline assertions</div><div class="n">Five budget modes, dual perception, Bayesian update, media assets</div></div>
+      <div class="stat"><div class="v">8/8</div><div class="k">MCP requests</div><div class="n">initialize / tools/list / tools/call all pass</div></div>
+      <div class="stat"><div class="v">6</div><div class="k">step UI walkthrough</div><div class="n">AppTest runs all six steps: pick → compare → feedback</div></div>
+    </div>
+    <div class="gal">
+      <figure><img src="media/shots/01b_step1_voice.png" alt="Voice input" loading="lazy"><figcaption><span>Step 1 · Voice input, one-tap parse of a preset clip</span><span class="mono">01</span></figcaption></figure>
+      <figure><img src="media/shots/03_step2.png" alt="Dietary memory" loading="lazy"><figcaption><span>Step 2 · Memory: 4 metrics, 6 labels, radar / heatmap / trend</span><span class="mono">02</span></figcaption></figure>
+      <figure><img src="media/shots/04_step3.png" alt="Active perception" loading="lazy"><figcaption><span>Step 3 · Active perception: replay GIF, timeline, per-screen shots</span><span class="mono">03</span></figcaption></figure>
+      <figure><img src="media/shots/04b_step3_ambient.png" alt="Ambient perception" loading="lazy"><figcaption><span>Step 3 · Ambient perception: screen-read events and completeness</span><span class="mono">04</span></figcaption></figure>
+      <figure><img src="media/shots/05_step4.png" alt="Recommendation" loading="lazy"><figcaption><span>Step 4 · Recommendation: budget-band ruler and factor breakdown</span><span class="mono">05</span></figcaption></figure>
+      <figure><img src="media/shots/06_step5.png" alt="Price comparison" loading="lazy"><figcaption><span>Step 5 · Three-platform comparison with payable breakdown</span><span class="mono">06</span></figcaption></figure>
+      <figure><img src="media/shots/07_step6.png" alt="Health record" loading="lazy"><figcaption><span>Step 6 · Today's intake, 7-day coverage and gaps</span><span class="mono">07</span></figcaption></figure>
+      <figure><img src="media/shots/09_after_feedback_recs.png" alt="After feedback" loading="lazy"><figcaption><span>Back to Step 4 after feedback: Cantonese 60% → 63.6%, ranking shifts</span><span class="mono">08</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="bounds">
+  <div class="wrap">
+    <div class="shead"><span class="snum">07</span><h2>Real, mock, and deliberately not built</h2></div>
+    <p class="sub">The first question a hackathon demo gets is "is this real?". So each module states its status, and the UI labels data sources in place. Nothing simulated is passed off as live.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Capability</th><th>Status</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Intent + budget band</td><td><span class="pill p-real">Real</span></td><td>Rule engine; LLM switchable</td></tr>
+          <tr><td>Profile / fatigue / labels / ranking / nutrition / payable / Bayesian</td><td><span class="pill p-real">Real</span></td><td>Computed live from 68 mock orders; parameterised, not a static list</td></tr>
+          <tr><td>Voice input</td><td><span class="pill p-mock">Preset</span></td><td>Preset clip + known transcript unless an ASR key is configured</td></tr>
+          <tr><td>Active perception · agent on phone</td><td><span class="pill p-mock">Recorded</span></td><td>Process and artefacts are inspectable, but not live device control</td></tr>
+          <tr><td>Ambient perception · screen reading</td><td><span class="pill p-mock">Mocked</span></td><td>Modelled on real partial reads; no private content</td></tr>
+          <tr><td>Orders / merchants / quotes</td><td><span class="pill p-mock">Mock</span></td><td>Fixed seed, reproducible</td></tr>
+          <tr><td>Screenshot parsing</td><td><span class="pill p-real">Optional real</span></td><td>Genuine once a vision model is configured</td></tr>
+          <tr><td>Real ordering on platforms</td><td><span class="pill p-none">Not built</span></td><td>Decision and payment stay with the user</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="next">
+  <div class="wrap">
+    <div class="shead"><span class="snum">08</span><h2>What comes next</h2></div>
+    <div class="road">
+      <div class="card"><div class="q">Q1</div><h3>Live perception</h3><p>Swap the recorded session for Appium or accessibility-service control, and simulated screens for real page fields.</p></div>
+      <div class="card"><div class="q">Q2</div><h3>Real quotes</h3><p>Wire in platform coupons and dynamic delivery pricing; same-dish checks must verify store, name and spec line by line.</p></div>
+      <div class="card"><div class="q">Q3</div><h3>Multi-user &amp; privacy</h3><p>Isolate local memory per account; read only dish fields, never raw screen text; export and erase on demand.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand" style="font-size:14px"><span class="logo" style="width:22px;height:22px;font-size:11px">F</span><span>FoodMind</span></div>
+        <div class="fine">Data is a deterministic mock (seed 20261204) built to exercise the decision loop. It does not impersonate platform data and is not medical advice.</div>
+      </div>
+      <div class="flinks">
+        <a href="deck.html">Pitch deck</a>
+        <a href="media/demo_en.mp4">Demo video (MP4)</a>
+        <a href="#run">Run locally</a>
+        <a href="../docs/screenshots/03_step2.png">Raw screenshots</a>
+      </div>
+    </div>
+    <div class="fine mono" style="margin-top:20px;color:#93A79B">MIT License · 2026 · FoodMind</div>
+  </div>
+</footer>
+
+<script>
+const CHAPTERS = [
+  { t: 1.4, cap: "It never asks where to buy, only what to eat today",
+    say: "This is FoodMind, a delivery assistant that remembers what you have eaten. It does not ask where to buy. It answers what to eat today." },
+  { t: 10.8, cap: "Voice in → occasion / budget band / taste / goal",
+    say: "One sentence is enough. Lunch is undecided, budget is thirty to forty, and I have had too much spice lately. Speech becomes text, and the agent extracts occasion, budget band, taste and a nutrition goal. Note the budget is a band, not one number." },
+  { t: 30.0, cap: "It reads your memory: 68 orders / 60 days / 31 dishes",
+    say: "Then it reads your memory: sixty-eight orders across sixty days, thirty-one distinct dishes. Sichuan and Hunan is thirty-four percent, but you have had it three times in the last seven days, so spice fatigue is already inside the formula. It will not simply push spicy food again." },
+  { t: 50.3, cap: "Ambient = passive screen reading | Active = agent on the phone",
+    say: "What it sees is not a web page, it is a phone screen. On the left, ambient sensing reads screens in the background: broad coverage, incomplete fields. On the right, active sensing drives the phone itself: six screens, thirteen dishes, prices and distances filled in." },
+  { t: 71.3, cap: "36 candidates · 6 factors scored live · switch mode, re-rank",
+    say: "Thirty-six candidates scored live on six factors. Switch to nutrition first and the quinoa shrimp bowl jumps to the top. Switch to cheapest and the order changes again. Anything outside your budget band is cut, not quietly ranked lower." },
+  { t: 89.0, cap: "Compare only after you choose: item / promo / delivery / packaging",
+    say: "Only after you choose does it compare prices. For the same dish, each platform's payable price is split into item, discount, delivery and packaging. The cheapest is marked on the spot, so you never do that arithmetic yourself." },
+  { t: 105.5, cap: "One tap on like: preference 60% → 63.6%, written locally",
+    say: "Tap like when you are done. The Cantonese preference moves from sixty to sixty-three point six percent, written into the local database, and the next ranking changes immediately." },
+  { t: 118.3, cap: "Every mock figure is labelled; the decision stays with you",
+    say: "Every simulated figure is labelled at the source, nothing pretends to be a live platform feed. The comparison is real, the algorithm is real, the preference learning is real. The decision stays with you." }
+];
+
+const vid = document.getElementById('vid');
+const box = document.getElementById('chapters');
+const cur = document.getElementById('cur');
+const tc = document.getElementById('tc');
+
+const fmt = s => {
+  s = Math.max(0, Math.floor(s || 0));
+  return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+};
+
+CHAPTERS.forEach((c, i) => {
+  const b = document.createElement('button');
+  b.className = 'ch';
+  b.type = 'button';
+  b.innerHTML = '<span class="t">' + fmt(c.t) + '</span><span class="c">' + c.cap + '</span>';
+  b.addEventListener('click', () => { vid.currentTime = c.t + 0.1; vid.play(); });
+  box.appendChild(b);
+});
+
+function sync() {
+  const t = vid.currentTime || 0;
+  tc.textContent = fmt(t) + ' / ' + fmt(vid.duration || 0);
+  let idx = 0;
+  CHAPTERS.forEach((c, i) => { if (t >= c.t - 0.2) idx = i; });
+  const btns = box.querySelectorAll('.ch');
+  btns.forEach((b, i) => b.classList.toggle('on', i === idx));
+  if (vid.currentTime > 0.2) cur.textContent = CHAPTERS[idx].say;
+}
+vid.addEventListener('timeupdate', sync);
+vid.addEventListener('loadedmetadata', sync);
+</script>
+</body>
+</html>
